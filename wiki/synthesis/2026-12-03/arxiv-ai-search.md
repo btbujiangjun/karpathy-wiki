@@ -9,7 +9,7 @@ tags: [arxiv, search, ai, llm, recommendation, advertising, ctr, sequential-mode
 
 # arXiv AI Search Report — 2026-12-03
 
-**Recent window:** arXiv submissions **2026-11-26 → 2026-12-03** (8 days; run date 2026-12-03; `websearch` unavailable in this environment → arXiv Export API). **37 curated papers** across AI/LLMs (9), Recommendation (8), Sequential Modeling (6), Advertising (4), CTR (2, see note), Games (8). Freshest in-window submissions are dated **2026-12-02**; nothing newer was returned (arXiv feed updated 2026-12-03T01:51Z). Primary categories span `cs.AI`, `cs.CL`, `cs.LG`, `cs.IR`, `cs.GT`, `cs.MA`, `stat.ML` (and noted others).
+**Recent window:** arXiv submissions **2026-11-26 → 2026-12-03** (8-day inclusive window; run date 2026-12-03; `websearch` unavailable in this environment → arXiv Export API). **37 curated papers** across AI/LLMs (9), Recommendation (8), Sequential Modeling (6), Advertising (4), CTR (2, see note), Games (8). Freshest in-window submissions are dated **2026-12-02**; nothing newer was returned (arXiv feed updated 2026-12-03T01:51Z). Primary categories span `cs.AI`, `cs.CL`, `cs.LG`, `cs.IR`, `cs.GT`, `cs.MA`, `stat.ML` (and noted others).
 
 ## Method
 
@@ -19,7 +19,7 @@ Queried the arXiv Export API (`https://export.arxiv.org/api/query`, `sortBy=subm
 
 ## CTR coverage note
 
-**No dedicated CTR-prediction paper was submitted in the strict 7-day window (2026-11-26→2026-12-03).** A strict keyword sweep (`click-through rate`/`click through rate`/`CTR`/`click prediction`/`conversion rate`) returns only spurious matches (e.g. "Capability Transfer", "Complex Table Reasoning", quantum "state conversion") and one ads paper referencing click-through-rate heterogeneity ([[#Convergence of Pacing Dynamics in Second-Price Auction Markets]]). CTR-adjacent papers in-window appear under **Advertising** (ad ranking, pacing) and **Recommendation** (generative recommendation, ranking). For coverage, the **freshest dedicated CTR papers just outside the strict window** (submitted 2026-11-18/19; also already covered in prior wiki reports) are included under **CTR**, clearly dated:
+**No dedicated CTR-prediction paper was found in the strict window (2026-11-26→2026-12-03) in this scan (~930 in-window papers; strict keyword sweep; sibling `arxiv-paper-check` 2026-12-03 independently reports CTR 0 in its strict-24h scan).** A strict keyword sweep (`click-through rate`/`click through rate`/`CTR`/`click prediction`/`conversion rate`) returns only spurious matches (e.g. "Capability Transfer", "Complex Table Reasoning", quantum "state conversion") and one ads paper referencing click-through-rate heterogeneity ([[#Convergence of Pacing Dynamics in Second-Price Auction Markets]]). CTR-adjacent papers in-window appear under **Advertising** (ad ranking, pacing) and **Recommendation** (generative recommendation, ranking). For coverage, the **freshest dedicated CTR papers just outside the strict window** (submitted 2026-11-18/19; also already covered in prior wiki reports) are included under **CTR**, clearly dated:
 - **DNA: Unlocking Depth Scaling in CTR Models** — submitted 2026-11-19 (freshest dedicated CTR).
 - **X-split Argus: Learning Reusable History Tokens for Efficient CTR Prediction** — submitted 2026-11-18.
 A wider 14-day sweep (2026-11-15→2026-12-03) confirms no additional strictly-recent dedicated CTR-prediction paper; next-nearest are `Lost in the Funnel` (2611.22595, 2026-11-17, CTR miscalibration) and `CutAgent` (2611.22418, 2026-11-17, High-CTR ads; not full-text reviewed).
@@ -324,8 +324,30 @@ A wider 14-day sweep (2026-11-15→2026-12-03) confirms no additional strictly-r
 
 ## CTR (click-through rate)
 
-> ⚠️ **No strictly-recent (in-window) dedicated CTR-prediction paper.** See [[#CTR coverage note]]. Freshest available dedicated CTR papers (submitted just before the window; dated honestly; already noted in prior wiki reports):
+> ⚠️ **No strictly-recent (in-window) dedicated CTR-prediction paper found in this scan.** See CTR coverage note above. Freshest available dedicated CTR papers (submitted just before the window; dated honestly; already noted in prior wiki reports):
 
+
+### DNA: Unlocking Depth Scaling in CTR Models
+- **arXiv:** [2611.25659v1](https://arxiv.org/abs/2611.25659v1) · **Submitted:** 2026-11-19 · **Category:** cs.IR (all: cs.IR)
+- **Authors:** Caiyuan Li; Wenjie Wu; Yuheng Huang; Xiao Zhou; Silu Zhou; Ke Chen; Zinan Zhao; Xinrui Zeng; Hanmo Xu; Chaoqun Song; Hua Zong; Zongyuan Wu; Hongbin Zhou; Huimin Yi; Zhixuan Zhang; Dan Ou; Haihong Tang
+- **Institution/Company:** Alibaba Group (Taobao search; DNA-4 deployed)
+- **arXiv comment:** 10 pages, 5 figures
+- **Abstract:** Long user behavior sequences are among the strongest signals for click-through rate (CTR) prediction. Cross-attention makes these sequences practical for industrial ranking by keeping compute linear in sequence length. Yet the gains from stacking cross-attention layers taper off: on Taobao search, growing a cross-attention stack from 16 to 28 layers adds only 0.02 percentage points (pt) of AUC. We argue that the key-value side is the bottleneck. Each layer projects the same behavior sequence into keys and values, so adding depth gives the model more reads of a fixed sequence. We propose DNA (Dual-stream Nexus Attention), which lets the sequence itself evolve with depth. At each layer, the request representation (the search query, user features and scene) first reads the sequence. Each behavior token then attends to the updated request representation and uses what it reads to update itself, so the next layer reads a sequence shaped by the current request. The update runs once per request, all candidates share the resulting sequence, and both the reads and the update keep linear complexity in sequence length. At comparable forward FLOPs, DNA improves AUC over cross-attention stacks by 0.08 to 0.26 pt and keeps improving in the depth range where those stacks level off. DNA-4 is deployed in Taobao search. In an online A/B test against the production model, it improves CTR by 0.8% and GMV by 0.5%.
+- **Key innovations:**
+  - DNA (Dual-stream Nexus Attention) for CTR: let the behavior sequence itself evolve with depth instead of re-reading a fixed KV sequence per layer.
+  - Per layer: request (query+user+scene) reads sequence; each behavior token attends to updated request and updates itself; shared across candidates; linear complexity; runs once per request.
+  - Stacking cross-attention 16→28 layers on Taobao adds only +0.02pt AUC; DNA +0.08–0.26pt at equal FLOPs; keeps improving past plateau; DNA-4 deployed Taobao; online +0.8% CTR, +0.5% GMV.
+
+### X-split Argus: Learning Reusable History Tokens for Efficient CTR Prediction
+- **arXiv:** [2611.24283v1](https://arxiv.org/abs/2611.24283v1) · **Submitted:** 2026-11-18 · **Category:** cs.IR (all: cs.IR)
+- **Authors:** Alexander Ploshkin; Nikita Stepanov; Alexey Pismenny; Viacheslav Ovchinnikov; Nikolay Savushkin
+- **Institution/Company:** **Not stated** in arXiv metadata / page-1; authors Alexander Ploshkin, Nikita Stepanov, Alexey Pismenny, Viacheslav Ovchinnikov, Nikolay Savushkin
+- **arXiv comment:** Alexander Ploshkin, Nikita Stepanov and Alexey Pismenny contributed equally to this work
+- **Abstract:** Accurate click-through rate (CTR) prediction depends on user representations that capture both persistent preferences and recent intent, yet processing extensive behavioral histories for every ranking request is costly under production compute and latency constraints. We present X-split ARGUS, a framework for ad ranking whose history compressor and online ranker are trained end to end. The compressor encodes past interactions into a compact set of tokens that are computed offline and reused across candidates, while the online ranker scores ads through cross-attention to these tokens and representations of recent events. Training combines an autoregressive loss for click feedback with distillation of candidate-specific click logits from a larger teacher that scores each candidate using the uncompressed history. The number of compressed history tokens and the length of recent history can be adjusted to fit serving compute and latency budgets. Offline evaluation shows a 0.81% relative reduction in normalized entropy (NE) compared with the production baseline. Deployment in a large-scale real-time bidding system increases online inference cost by 15% relative to the production baseline. An online A/B test against this baseline yields relative gains of 4.65% in a business metric reflecting the monetary value of conversions generated for advertisers and 2.96% in clicks.
+- **Key innovations:**
+  - X-split Argus (X-split ARGUS) CTR/ad-ranking: history compressor + online ranker trained end-to-end.
+  - Compressor encodes past interactions into compact tokens recomputed OFFLINE + reused across candidates; online ranker cross-attends to tokens + recent events; autoregressive click loss + distillation of candidate-specific click logits from a larger teacher; tunable token count + recent-history length.
+  - −0.81% relative normalized entropy vs production; large-scale real-time bidding +15% inference cost; online A/B +4.65% conversion-value metric +2.96% clicks.
 
 ## Games
 
