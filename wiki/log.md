@@ -10447,3 +10447,16 @@
 - **Wording conflict checked**: `RRC` （量子资源译名） vs **Range Resources （天然气 E&P）**; `PRU` US Prudential Financial vs UK Prudential plc; `Centene`/`Okta`/`Waters` transliterations non-official; **no contradictions** with committed page.
 - **No `raw/` changes.** No new page added by me (avoided clobber). `wiki/index.md` already has committed entry (Synthesis line ~458); `wiki/log.md` appended (this entry).
 - Git: user requested `cd /Users/admin/Documents/work/opensource/karpathy-wiki && git add -A && git commit -m "feat: wq101-alpha-daily 2026-12-02" && git push`; `git add -A` sweeps pre-existing + sibling concurrent edits; see result.
+
+## [2026-12-03] synthesis | arxiv-daily
+- Created `wiki/synthesis/2026-12-03/arxiv-daily.md` (35 papers; AI/LLMs ×8, Recommendation ×8, Sequential ×5, CTR ×4, Advertising ×4, Games ×6; 1 cross-listed; verbatim abstracts, key innovations my summary, best-effort affiliations not inferred, metrics author-reported).
+- Source: arXiv Export Atom API (`export.arxiv.org/api/query`); categories cs.AI/cs.CL/cs.LG/cs.IR/cs.GT/cs.MA/cs.CV/stat.ML/cs.CY/econ.GN/econ.TH + keyword sweeps; window submitted 2026-11-26→2026-12-02; ~1,128 scanned, 1,085 new; latest batch 2026-12-02; no 2026-12-03 announcement at fetch.
+- Honest notes: no strictly-new CTR-prediction paper in 7-day window (CTR section = freshest previously-reported + dated); advertising thin; no 2026-12-03 listing; no full-text numeric verification.
+- Updated `wiki/index.md` Synthesis. No `raw/` changes.
+
+## [2026-12-03] synthesis | arxiv-paper-check (2026-12-03)
+- Report: `wiki/synthesis/2026-12-03/arxiv-paper-check.md` — AI & CTR paper check for 2026-12-03: strict trailing-24h scan `[2026-12-02T02:22Z, 2026-12-03T02:22Z]`; **8 new AI (`cat:cs.AI`)** papers + **0 CTR** + 1 non-AI/non-CTR `cs.IR`; total new in window = 9. Picks: AI `2612.03069` SC2SE, `2612.03088` PQCImplement-Bench, `2612.03065` AscendInfraBench, `2612.03059` PluralCBM, `2612.03019` RobotZero; CTR none.
+- Method: arXiv Export API `https://export.arxiv.org/api/query`, `sortBy=submittedDate`, server-side `submittedDate:[202612020000 TO 202612040000]` + client-side `<published> >= cutoff`; **AI=`cat:cs.AI`**; **CTR** no arXiv "CTR" category + `cat:cs.IR` + keyword sweeps `all:"click-through rate"`, `all:"click through rate"`, `ti:CTR`, `abs:CTR`, `all:"CTR prediction"`, `all:"click prediction"`, `all:"click-through prediction"`, `all:"conversion rate" AND all:"click"`; `cat:cs.AI` has 24 submissions on 2026-12-02, **8 strictly within 24h**; no `websearch`; abstract/metadata screening only; metrics author-reported; no full-text; no affiliations invented; no duplicate paper pages created (`2612.03069` also in sibling `wiki/synthesis/2026-12-03/arxiv-daily.md`); `raw/` untouched.
+- Updated: `wiki/index.md` (Synthesis table new `arxiv-paper-check` 2026-12-03 entry), `wiki/log.md` (this entry).
+- New pages: `wiki/synthesis/2026-12-03/arxiv-paper-check.md`.
+- Contradictions/flags: 0 CTR; honest note strict-24h vs looser arXiv announcement reading; no contradictions with existing wiki; no full-text numeric verification; `sources: [arxiv.org]`.
