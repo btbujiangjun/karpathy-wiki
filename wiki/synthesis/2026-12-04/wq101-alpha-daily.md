@@ -81,12 +81,12 @@ tags: [wq101-alpha-daily, worldquant, alphas, factor-investing, momentum, revers
 | **A1** | 动量 | `Rank(Correlation(Delay(close,1), close, 10))` | `rank( corr(close.shift(1), close, window=10) )`；10 日收盘**自相关**后横截面 rank | 用户称"动量"，但**机制=正自相关/趋势顺滑**；**高 p = corr 值高（顺滑，涨/跌皆可）**，**方向涨跌不由此判定**；非官方 #1（见 §3.4） |
 | **A6** | 动量 | `Correlation(open, volume, 10)` | `corr(open, volume, window=10)` | 用户称"动量"但**机制=corr(open,volume)**；**+ = 开盘价与成交量正相关**；高 p = open & volume 同向（**非简单放量上涨**）；**未加 −1**（官方有 −1，见 §3.4） |
 | **A12** | 量价背离 | `sign(delta(volume,1)) * (-1 * delta(close,1))` | `sign(vol_t − vol_{t-1}) · (−(close_t − close_{t-1}))` | **+ = (放量下跌：Δvol↑&Δclose↓) 或 (缩量上涨：Δvol↓&Δclose↑)**；**− = (放量上涨) 或 (缩量下跌)**；短反转压力，**看符号+Δvol+Δclose 三者** |
-| **A19** | 均值回复 | `-1 * rank((stddev(abs((close - open)), 5) + (close - open) + rank(correlation(close, open, 10))))` | `−1 · rank( stddev(|close−open|,5) + (close−open) + rank(corr(close,open,10)) )`（见 §3.3 括号说明） | **用户称"均值回复"**；输出 ∈(−1,0]；**高 p = inner 最低** = **当日 close<open（今日跌）+ 5日低波(stddev(|c−o|,5)小)+ corr(c,o)低**；**注：5日项是 |c−o| 幅度而非方向；非"5日超跌"**；非官方 #19（见 §3.4） |
+| **A19** | 均值回复 | `-1 * rank((stddev(abs((close - open)), 5) + (close - open) + rank(correlation(close, open, 10))))` | `−1 · rank( stddev(|close−open|,5) + (close−open) + rank(corr(close,open,10)) )`（见 §3.3 括号说明） | **用户称"均值回复"**；输出 ∈[−1,0)；**高 p = inner 最低** = **当日 close<open（今日跌）+ 5日低波(stddev(|c−o|,5)小)+ corr(c,o)低**；**注：5日项是 |c−o| 幅度而非方向；非"5日超跌"**；非官方 #19（见 §3.4） |
 | **A30** | 波动率 | `((-1 * rank(((2 * scale(rank(((((close - low) - (high - close)) / (high - low)) * volume))) - scale(rank(delta(close, 3)))))) * sum(volume, 5))` | `(−1 · rank( 2·scale(rank(X)) − scale(rank(Y)) )) · sum(volume,5)`；**X=((close−low)−(high−close))/(high−low) · volume = (2c−h−l)/(h−l)·v**；**Y=delta(close,3)**（见 §3.3） | **用户称"波动率"**；输出=(−1·rank(...))·sum(vol,5)；**高 p=横截面相对强**；**结构性解读复杂（rank/scale 嵌套 + sumvol 放大），不下单一方向断言**；非官方 #30（见 §3.4） |
 | **A41** | 趋势强度 | `(((high * low)^0.5) - vwap)` | `sqrt(high·low) − vwap`；**vwap ≈ (high+low+close)/3**（见 §3.5） | **用户称"趋势强度"**；机制=**几何均价 sqrt(H·L) 高于 vwap/典型价**；**高 p=横截面相对强（非绝对趋势）**；**vwap 近似**（见 §3.5）；非真 VWAP |
 | **A53** | 反转 | `-1 * Delta((((close - low) - (high - close)) / (close - low)), 9)` | `−1 · delta( pressure, 9 )`；**pressure=((close−low)−(high−close))/(close−low)=(2c−h−l)/(c−l)** | **用户称"反转"**；机制=**−1·Δ(pressure,9)**；**+ ⇔ pressure_t < pressure_{t−9}**；**高 p=横截面相对强；"反转向上"为 WorldQuant 高=多解读，非此处回测证实**；`close==low`→NaN |
 
-> **"匹配因子"读法**：每只股票报 **匹配的 WorldQuant Alpha 因子（1–2 个核心因子）** = 当前百分位最高的 1–2 个因子；**方向**=alpha 符号/百分位方向；**强度**=横截面百分位 `p`（强 ≥0.85 / 中强 0.70–0.85 / 中 0.50–0.70 / 弱 <0.50）。**注意**：WorldQuant 中 A1/A19/A30 输出本身已含 rank；复合时**再做一次 `rank(输出)`**（单调、保序，ties 处理略有差异）。
+> **"匹配因子"读法**：每只股票报 **匹配的 WorldQuant Alpha 因子（1–2 个核心因子）** = 当前百分位最高的 1–2 个因子；**方向**=alpha 符号/百分位方向；**强度**=横截面百分位 `p`（强 ≥0.85 / 中强 0.70–0.85 / 中 0.50–0.70 / 弱 <0.50）。**注意**：**A1=rank(...) 输出；A19=−1·rank(...) 输出；A30=(−1·rank(...))·sum(volume,5)（含 rank 但被 sumvol 缩放，非纯 rank 输出）**；复合时**统一再做一次 `rank(输出)`**（对 A1/A19 单调保序，ties 略变；对 A30 非单调保序）。
 
 ### 3.3 公式括号说明（诚实标注）
 
@@ -403,7 +403,7 @@ score10    = round(1 + 9 · composite, 1)             # 1..10
 5. **VWAP 近似 (H+L+C)/3**（A41，非真 VWAP）；**复权价**（与官方原始价不同）；**stddev ddof=1**；**除零/NaN 剔除**；**rank ties-average**；**scale**。
 6. **与官方 WorldQuant 101 差异**（§3.4）：**A1 简化**；**A6 无 −1**；**A19 变体 + 原文括号不闭合**；**A30 变体（无 /sum(vol,20)）+ 原文括号不闭合**；**A41 vwap 近似**。→ **数值不可与官方 101 实盘管线直接比较**。
 7. **用户未给权重**；本报告 **等权 1/7**（与前次加权不同）；**score10 仅排序**。
-8. **A12/A19 方向与百分位区分**；**A1/A19/A30 输出已 rank 再 rank**（保序但 ties 略变）；**A19 混合美元量纲 + rank 量纲**（官方同）。
+8. **A12/A19 方向与百分位区分**；**A1/A19 输出已 rank 再 rank**（保序但 ties 略变）；**A30 (−rank)·sumvol 再 rank**（非纯rank，非保序）；**A19 混合美元量纲 + rank 量纲**（官方同）。
 
 **个股特有（见各条）**：
 - **高杠杆**：**TRGP D/E501、VG D/E317、CCK D/E175、EPD D/E113、WCN D/E124、CLH D/E108、ULTA D/E95、DGX D/E80、OKE D/E88、OVV D/E44、AFG D/E43** → **利率/再融资风险**（10Y~5.08%、BoA 3 加息；**纯因子不含资产负债表**）。
