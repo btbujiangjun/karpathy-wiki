@@ -410,7 +410,7 @@ score10    = round(1 + 9 · composite, 1)             # 1..10
 - **亏损/高波**：NTRA（−PE, β1.5）、PRAX（−PE, **β2.84**, +111%）→ **falling knife / 二元事件**。
 - **高估值**：RBC PE47、WCN PE40、CLH/VRSN PE29/35、KEYS PE34、TRGP PE27、SNY PE27、DGX PE27、VRSN PE35 → **估值不便宜**。
 - **并购**：WCN（MRF 收购）、TRGP（Kinetik $13.3B）→ **整合/杠杆**。
-- **分红**：SNY 4.43%、EPD 5.93%、OKE 4.69%、AFG 2.46%、NEM/AEM/EPD/TRGP…**分红可持续性 + MLP 税务（K-1/UBTI）**。
+- **分红**：SNY 4.43%、EPD 5.93%、OKE 4.69%、AFG 2.46%、NEM/AEM/TRGP…**分红可持续性** + **部分 LP/MLP（EPD/TRGP 等）K-1/UBTI 税务（具体以主体为准；OKE/VG/WCN/NEM/AEM 为公司非 MLP；Nasdaq=Utilities 口径≠MLP）**。
 - **商品贝塔**：能源/黄金 → **金价/油价/加息**；**巨灾（AFG）**；**工业周期（RBC/RS/KEYS）**；**消费（ULTA/CCK）**；**医保/监管（医疗）**；**专利（SNY）**；**域名/SSL 竞争（VRSN）**。
 - **ADR**：SNY（巴黎+纽约，汇率/双市场流动性）。
 - **板块口径**：Nasdaq vs Yahoo 不一致；**板块≠同质**。
