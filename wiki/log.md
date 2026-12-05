@@ -4,6 +4,13 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-05] synthesis | investment-daily (2026-12-05)
+- Report: `wiki/synthesis/2026-12-05/investment-daily.md` — 投资热点日报（周六休市，全部为 **2026-12-04 周五收盘**）。核心主线 = **AI 交易三重打击**：① OpenAI 年化营收约 **$500 亿**停滞、未达内部目标（WSJ）；② 英伟达推迟 10-Q、承认内控"重大缺陷"、调查前销售负责人与超微电脑高管关系、黄仁勋国会质询+芯片转运中国调查；③ 甲骨文债务担忧，2023 年来首次收于 $100 下方。美股纳指 −2.37%、NVDA −7.81%、AMD −8.01%、AVGO −7.82%、ORCL −9.44%、CRWV −12.23% vs SNOW +3.38%；港股 HSI −1.17%、HSTECH −1.38%、**MiniMax 00100.HK +17.2%**（M4 2.74T/昇腾 950DT）；A 股上证 −1.24%、创业板 −4.48%、中际旭创 −9.12%、新易盛 −8.24% vs 中微 +1.81%；中概金龙 −1.20%；AI 主题（MiniMax M4、DeepSeek 昇腾推理、Gemini 4 Neon、ChatGPT 12 亿周活、Anthropic 暂停训练 6 周、高盛 AI capex $2T）。
+- Method: `websearch` 不可用 → 新浪 `hq.sinajs.cn`（美股指数/港股）、腾讯 `qt.gtimg.cn`（美股/中概 ADR）、东财 `push2.eastmoney.com`（A 股/指数）、东财 `searchapi.eastmoney.com`（代码检索）、Google News RSS（中英文 28 组查询）、HN Algolia、OpenAI News RSS。
+- Updated: `wiki/index.md`（Sources 表 + Synthesis 表新增条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-05/investment-daily.md`。
+- Contradictions/flags: VIX 未取得（Yahoo `Edge: Too Many Requests`）；燧原 688801 收盘价未取得；BEKE/ZK 显示 0.00% 可能为无成交/延迟；Anthropic 代码未核验；新闻多为标题级；不构成投资建议。
+
 ## [2026-11-25] synthesis | wq101-alpha-daily (2026-11-25)
 - Report: `wiki/synthesis/2026-11-25/wq101-alpha-daily.md` — WorldQuant 101 Alpha 美股 Top 20 精选（Yahoo Finance quote 页面，U.S. markets closed；市场概览 + 板块轮动 + 逐股因子解读 + 综合评分 + 排名表与板块汇总）。
 - Method: Yahoo Finance `finance.yahoo.com/quote/{symbol}` 页面（At close: 2026-11-24）取 Previous Close/Open/Day's Range/Volume/Market Cap（intraday）+ YTD 收益作动量代理；7 因子简化代理（#1/#41 为主，#12/#19 等作辅助）；因子 f = 10·tanh(|A|/5)，综合 = clip(round(5 + mean(top-2 f)), 0, 10)。
