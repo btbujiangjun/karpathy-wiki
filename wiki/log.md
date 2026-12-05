@@ -4,6 +4,14 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-05] synthesis | wq101-alpha-daily (2026-12-05)
+- Report: `wiki/synthesis/2026-12-05/wq101-alpha-daily.md` — WorldQuant 101 Alpha 美股 Top 20 精选（数据基准 2026-12-04 收盘，周六休市）。市场：S&P 500 7,297.07 −1.47%、Nasdaq 24,186.78 −2.37%、Dow 50,760.79 −0.77%、VIX 21.67 +17.39%、10Y 5.02%；AI 交易三重打击（NVDA 10-Q 延期+内控重大缺陷+国会调查 → NVDA −7.81%；OpenAI 营收停滞；ORCL −9.44% 债务担忧）；防御轮动（医疗/必需消费/电信上涨）。
+- Method: `websearch` 不可用 → `webfetch` StockAnalysis.com 个股 Statistics 页（S&P Global 数据）+ Yahoo Finance Markets + CNBC 交叉核对；7 因子（#1/#6/#12/#19/#30/#41/#53）基于 RSI/50-200 日均线/52 周涨跌/Beta/当日量价的定性代理；综合评分 = 0.35因子 + 0.25趋势 + 0.20基本面 + 0.20风险折价的定性合成。无逐日 OHLCV → 非公式级回测。
+- Top 20：LLY 9.1/JNJ 8.6/COST 8.5/WMT 8.4/VZ 8.3/XOM 8.1/JPM 8.0/AAPL 7.9/MSFT 7.8/GOOGL 7.7/MRK 7.6/ABBV 7.6/UNH 7.5/KO 7.5/V 7.4/PM 7.4/AMGN 7.3/RTX 7.2/MCD 7.1/TMO 7.0；板块 Healthcare 7 / Staples 4 / Comm 2 / Tech 2 / Financials 2 / Energy 1 / Industrials 1 / Cons Disc 1。
+- Updated: `wiki/index.md`（Synthesis 表新增条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-05/wq101-alpha-daily.md`。
+- Contradictions/flags: 因子为定性代理、非公式计算；标 † 个股仅有当日价格/涨跌/市值；单日数据噪声大；NVDA 因治理/审计风险列入观察名单而非 Top 20；**不构成投资建议**。
+
 ## [2026-12-05] synthesis | investment-daily (2026-12-05)
 - Report: `wiki/synthesis/2026-12-05/investment-daily.md` — 投资热点日报（周六休市，全部为 **2026-12-04 周五收盘**）。核心主线 = **AI 交易三重打击**：① OpenAI 年化营收约 **$500 亿**停滞、未达内部目标（WSJ）；② 英伟达推迟 10-Q、承认内控"重大缺陷"、调查前销售负责人与超微电脑高管关系、黄仁勋国会质询+芯片转运中国调查；③ 甲骨文债务担忧，2023 年来首次收于 $100 下方。美股纳指 −2.37%、NVDA −7.81%、AMD −8.01%、AVGO −7.82%、ORCL −9.44%、CRWV −12.23% vs SNOW +3.38%；港股 HSI −1.17%、HSTECH −1.38%、**MiniMax 00100.HK +17.2%**（M4 2.74T/昇腾 950DT）；A 股上证 −1.24%、创业板 −4.48%、中际旭创 −9.12%、新易盛 −8.24% vs 中微 +1.81%；中概金龙 −1.20%；AI 主题（MiniMax M4、DeepSeek 昇腾推理、Gemini 4 Neon、ChatGPT 12 亿周活、Anthropic 暂停训练 6 周、高盛 AI capex $2T）。
 - Method: `websearch` 不可用 → 新浪 `hq.sinajs.cn`（美股指数/港股）、腾讯 `qt.gtimg.cn`（美股/中概 ADR）、东财 `push2.eastmoney.com`（A 股/指数）、东财 `searchapi.eastmoney.com`（代码检索）、Google News RSS（中英文 28 组查询）、HN Algolia、OpenAI News RSS。
@@ -10598,3 +10606,13 @@
 - Updated: `wiki/index.md`（Sources 表新增 2026-12-05 tech-report-digest 条目）, `wiki/log.md`（本条）。
 - New pages: `wiki/synthesis/2026-12-05/tech-report-digest.md`。
 - Contradictions/flags: 无 2026-12-04→05 新报告；NVIDIA `2612.02850` 为 12-01 发布、今日补录（非今日新发布）；`id_list` 14 ID 无版本变化；Microsoft Phi HF 卡 “Paper 2511.19663” 仍与实际 arXiv 内容（Fara-7B）不符，官方 TR 为 `2603.03975`；Meta/Mistral/xAI/z.ai/qwen.ai/Baichuan 站点抓取失败（超时/transport error/404/空响应），沿用 12-04 基线并如实标注；参数/训练数据未公开者已标注；指标均为厂商自报。
+
+## [2026-12-05] synthesis | arxiv-daily (2026-12-05)
+- Report: `wiki/synthesis/2026-12-05/arxiv-daily.md` (type: synthesis) — arXiv Daily Report 2026-12-05; **28 papers new to the wiki**: AI/LLMs ×8, Recommendation ×5, Advertising ×3, CTR ×1, Sequential Modeling ×5, Games ×6; per paper title, authors, institution/company, verbatim abstract, key innovations (my summary), arXiv/PDF links.
+- Window/method: query 2026-12-05 (Saturday; arXiv no weekend announcement; newest batch = 2026-12-04 listing, submissions through **2026-12-03**). Export API lanes `cs.AI/cs.CL/cs.IR/cs.LG/cs.GT/cs.MA` + keyword sweeps (advertising, CTR/click prediction, sequential recommendation/modeling, recommender, games), `submittedDate` desc, 200/lane, 11 lanes → **1,892 unique**; kept 2026-11-28→12-03; dedup against **7,619** arXiv IDs already in wiki (recent synthesis + index/log); 28 selected.
+- Affiliations: PDF page-1 extraction (pypdf; arXiv HTML had no affiliation markup); 2 papers **not stated on arXiv** (`2612.06243`, `2612.05500`); `2612.06276` per-author mapping only partially recoverable; nothing invented.
+- Honest flags: abstracts verbatim; key innovations my summary; metrics author-reported, not reproduced; no full-text audit; **CTR thin** (×1, ad-auction calibration) and **Advertising thin** (×3, one is search-ads labeling); weekend batch overlaps yesterday's announcement but all 28 papers were absent from the wiki before this report.
+- Updated: `wiki/index.md` (Sources table new 2026-12-05 arxiv-daily row), `wiki/log.md` (this append-only entry).
+- New pages: `wiki/synthesis/2026-12-05/arxiv-daily.md`.
+- Contradictions: none.
+- Temp files: only under `/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/arxiv-2026-12-05/` (deleted after use); no `raw/` changes.
