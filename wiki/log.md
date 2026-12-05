@@ -10583,3 +10583,11 @@
 - Updated: `wiki/index.md`（Synthesis 表新增 2026-12-05 arxiv-paper-check 条目）, `wiki/log.md`（本条）。
 - New pages: `wiki/synthesis/2026-12-05/arxiv-paper-check.md`。
 - Contradictions/flags: 0 papers; abstract/metadata-level screening (no full text); metrics author-reported; no arXiv "CTR" category; no `raw/` changes.
+
+## [2026-12-05] synthesis | tech-report-digest (2026-12-05)
+- Report: `wiki/synthesis/2026-12-05/tech-report-digest.md` — LLM 技术报告速览，覆盖 19 家目标机构最新一手 Tech Report/Technical Report/System Card/Model Card（窗口核验至 2026-12-05；前一日基线 `wiki/synthesis/2026-12-04/tech-report-digest.md`）。
+- Window findings: **本窗口（2026-12-04→05）无新首发**（与 sibling `arxiv-paper-check` 2026-12-05 的 strict-24h 0 篇互证）；**补录 NVIDIA Nemotron 3.5 Embed and Rerank 技术报告（arXiv `2612.02850`，2026-12-01）**——8B/1B open-weight embedding + reranking，多语言文本检索 + 视觉文档检索，retrieval-aware pruning + knowledge distillation，RTEB / ViDoRe v3（single-vector）/ ViDoRe v3.1 rerank 自报 SOTA（榜单口径 as of 2026-11-30），权重可商用；非生成式 LLM。
+- Method: `websearch` 不可用（“Web search cancelled”）→ 等价 HTTPS 抓取（`webfetch` + `curl`）：arXiv Export API `submittedDate:[202611300000 TO 202612052359]` + “technical report/system card/model card” 关键词 + 机构名 sweep（HTTP 429 退避重试）+ `id_list` 复核 14 个既有 ID；OpenAI News、Anthropic Newsroom、DeepSeek 官网、Kimi Research、Google DeepMind Gemini 页、Apple ML Research、AWS Nova、StepFun、InternLM GitHub、ByteDance Seed、NVIDIA Technical Blog、Microsoft Phi HF 卡、01.AI。
+- Updated: `wiki/index.md`（Sources 表新增 2026-12-05 tech-report-digest 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-05/tech-report-digest.md`。
+- Contradictions/flags: 无 2026-12-04→05 新报告；NVIDIA `2612.02850` 为 12-01 发布、今日补录（非今日新发布）；`id_list` 14 ID 无版本变化；Microsoft Phi HF 卡 “Paper 2511.19663” 仍与实际 arXiv 内容（Fara-7B）不符，官方 TR 为 `2603.03975`；Meta/Mistral/xAI/z.ai/qwen.ai/Baichuan 站点抓取失败（超时/transport error/404/空响应），沿用 12-04 基线并如实标注；参数/训练数据未公开者已标注；指标均为厂商自报。
