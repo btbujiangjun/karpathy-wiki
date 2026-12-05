@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/8RqwABwGTREoWMJNuamV9A4AQQY</id>
+  <title>arXiv Query: search_query=(all:"sequential recommendation" OR all:"sequential modeling" OR all:"sequence modeling" OR all:"session-based recommendation") AND submittedDate:"202611280000 TO 202612052359"&amp;id_list=&amp;start=0&amp;max_results=1</title>
+  <updated>2026-12-05T02:40:31Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(all:%22sequential+recommendation%22+OR+(all:%22sequential+modeling%22+OR+(all:%22sequence+modeling%22+OR+all:%22session-based+recommendation%22)))+AND+submittedDate:%22202611280000+TO+202612052359%22&amp;start=0&amp;max_results=1&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>14</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.40045v1</id>
+    <title>Explainability-Guided History Distillation for Efficient Sequential Recommendation</title>
+    <updated>2026-11-29T20:23:16Z</updated>
+    <link href="https://arxiv.org/abs/2611.40045v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.40045v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sequential recommendation models, spanning self-attention based Transformer architectures to state-space models, rely on processing complete interaction histories, incurring inference costs that scale with sequence length. While efficient attention variants and heuristic truncation mitigate this computational footprint, they overlook internal model attribution signals and neglect the efficiency gains achievable by distilling the raw interaction sequence itself. To bridge this gap, we propose explainability-driven sequence distillation, a retraining-free framework that leverages post-hoc attribution methods to score each interaction's predictive contribution. By retaining only the highest-scoring positions, our framework compresses user histories offline, enabling shorter sequences to accelerate online inference without altering underlying model parameters. Across four dataset configurations and four architectural paradigms, including autoregressive, bidirectional, state-space, and long-sequence backbones, Integrated Gradient-based sequence distillation preserves or improves ranking quality while substantially reducing inference GFLOPs, outperforming recency-based truncation by an average of 11.5% across all evaluated settings. Crucially, even on benchmarks with extreme temporal recency bias, our approach matches or exceeds recency truncation in the performance-efficiency trade-off, an advantage that widens under noisy input sequences. These findings demonstrate that post-hoc explainability, traditionally restricted to model interpretation, serves as a general, retraining-free principle for distilling raw input contexts and reducing online serving costs in sequential recommendation.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-29T20:23:16Z</published>
+    <arxiv:comment>LIGHT Workshop @ NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Akash Pandey</name>
+    </author>
+    <author>
+      <name>Addrish Roy</name>
+    </author>
+    <author>
+      <name>Kanisha Shah</name>
+    </author>
+    <author>
+      <name>Akshat Shreemali</name>
+    </author>
+    <author>
+      <name>Dwipam Katariya</name>
+    </author>
+    <author>
+      <name>Swapnil Shinde</name>
+    </author>
+    <author>
+      <name>Amanda Ding</name>
+    </author>
+    <author>
+      <name>Kalanand Mishra</name>
+    </author>
+    <author>
+      <name>Pranab Mohanty</name>
+    </author>
+  </entry>
+</feed>

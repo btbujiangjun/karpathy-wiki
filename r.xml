@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/C9fgpP/t28MbZrrZabC+GxB4VEU</id>
+  <title>arXiv Query: search_query=(all:"click-through rate" OR all:"click through rate" OR all:CTR OR all:CVR) AND submittedDate:"202611280000 TO 202612052359"&amp;id_list=&amp;start=0&amp;max_results=1</title>
+  <updated>2026-12-05T02:40:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(all:%22click-through+rate%22+OR+(all:%22click+through+rate%22+OR+(all:CTR+OR+all:CVR)))+AND+submittedDate:%22202611280000+TO+202612052359%22&amp;start=0&amp;max_results=1&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>1</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.05056v1</id>
+    <title>Beyond Pointwise Calibration: How Relative CTR Errors Shape Ad Auction Outcomes</title>
+    <updated>2026-12-03T06:01:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.05056v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.05056v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Calibrated click-through-rate (CTR) predictions enter ad auctions through bid-weighted scores, so global probability accuracy gives an incomplete view of ranking and pricing performance. Organizing elementary ranking and second-price cost-per-click (CPC) identities around differential log errors between competing ads shows explicitly how distortions in predicted CTR ratios drive winner flips and same-winner price errors. Controlled equal-RMSE shapes and simulated comparisons of fitted calibrators across different true CTR functions show that similar global RMSE can yield substantially different auction outcomes. For example, at the same global RMSE $0.001$ on a smooth nonlinear CTR curve, step isotonic regression (PAV) requires roughly 13 times more samples than a monotone B-spline while still incurring about 1.7 times higher winner-flip rates and CPC errors.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-03T06:01:11Z</published>
+    <arxiv:primary_category term="stat.AP"/>
+    <author>
+      <name>Dongyue Xie</name>
+    </author>
+  </entry>
+</feed>

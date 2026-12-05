@@ -10575,3 +10575,11 @@
 - Updated: `wiki/index.md`（Synthesis 表新增 2026-12-04 wq101-alpha-daily 条目）, `wiki/log.md`（本条）。
 - New pages: `wiki/synthesis/2026-12-04/wq101-alpha-daily.md`。
 - Contradictions/flags: **用户公式 vs 官方101差异+原文括号不闭合**明示；**Dec-4未收盘**；**as-of Dec-3 vs Dec-4盘前事件时点差**；**VWAP近似非真**；**市值/基本面/事件≠因子时点**；**各源板块/市值口径差异**；**CN译名非官方**；**A12 p≠方向+Δvol≠volR20**；**A19非5日超跌**；**A1非方向**；**A30不下单一断言**；**A53不保证反转向上(未回测)**；**等权 vs 前次加权**；**纯因子≠基本面安全/质量**；不构成投资建议。 no raw/ changes.
+
+## [2026-12-05] synthesis | arxiv-paper-check (2026-12-05)
+- Report: `wiki/synthesis/2026-12-05/arxiv-paper-check.md` — AI & CTR paper check for 2026-12-05: **0 new AI/CTR papers in the strict last-24h window (2026-12-04T02:36Z → 2026-12-05T02:36Z); arXiv quiet**; newest available `published` 2026-12-03T18:59Z.
+- Method: arXiv Export API (`https://export.arxiv.org/api/query`): server-side `submittedDate` range checks — `(cat:cs.AI OR cat:cs.LG OR all:"click-through rate")` → 0; `cat:cs.IR` → 0; sanity check `cat:cs.AI` on 2026-12-03 → 225 (date filter verified); freshest context via unfiltered sorted queries (`cat:cs.AI`, `cat:cs.IR`, `all:"click-through rate"`). No `websearch`.
+- Freshest-available context (NOT new, all 2026-12-03): AI `2612.06167` Waiting for Gödel (self-improvement editor vs target), `2612.06322` Agentic Geometric Perception (15/16 settings, up to 5.8×), `2612.06312` WDDQ (<50 GPU-h Minecraft world model), `2612.06243` watermarking undermines UQ + echoed-salt generation, `2612.06157` MedLean (Lean 4 + Z3 medical verification); CTR `2612.05056` relative CTR errors shape ad auction outcomes, `2612.04785` CURE (+56% CTR online A/B; already covered by 2026-12-04 digests).
+- Updated: `wiki/index.md`（Synthesis 表新增 2026-12-05 arxiv-paper-check 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-05/arxiv-paper-check.md`。
+- Contradictions/flags: 0 papers; abstract/metadata-level screening (no full text); metrics author-reported; no arXiv "CTR" category; no `raw/` changes.
