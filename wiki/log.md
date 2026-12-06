@@ -10651,3 +10651,11 @@
 - Updated: `wiki/index.md`（Sources 表 + Synthesis 表新增 2026-12-06 tech-report-digest 条目）, `wiki/log.md`（本条，append-only at file end）。
 - New pages: `wiki/synthesis/2026-12-06/tech-report-digest.md`。
 - Contradictions/flags: 无窗口内新报告，故无新增矛盾；Microsoft Phi HF 卡 “Paper 2511.19663” 仍与实际 arXiv 内容（Fara-7B）不符，官方 TR 为 `2603.03975`；`research.meta.ai`/`ai.meta.com`/`mistral.ai`/`x.ai` curl 超时 exit 28，`z.ai`/`qwen.ai`/`www.baichuan-ai.com` webfetch 空响应（curl 仅 JS 壳），沿用 2026-12-05 基线并如实标注；参数/训练数据未公开者已标注；指标均为厂商自报，未独立复现；临时文件仅在 opencode temp 目录，未改 `raw/`。
+
+## [2026-12-06] synthesis | investment-daily (2026-12-06)
+- Report: `wiki/synthesis/2026-12-06/investment-daily.md` — 投资热点日报（**周日休市，无新交易日；行情全部为 2026-12-04 周五收盘，12-06 重新抓取核验，与 12-05 报告同收盘日**）。核心主线延续 **AI 交易三重打击**：OpenAI 年化营收约 $500 亿停滞（WSJ，BeInCrypto 12-05 复述近两月未增长）、英伟达推迟 10-Q+内控重大缺陷+国会质询记录公开（Barron's 12-05）、甲骨文债务担忧跌破 $100。美股纳指 −2.37%、NVDA −7.81%、AMD −8.01%、AVGO −7.82%、ORCL −9.44%、CRWV −12.23% vs SNOW +3.38%；港股 HSI −1.17%、HSTECH −1.38%、**MiniMax 00100.HK +17.2%（盘中近 +48%，M4/昇腾 950DT）**；A 股上证 −1.24%、创业板 −4.48%、中际旭创 −9.12%、新易盛 −8.24% vs 中微 +1.81%；中概 BIDU −4.68%、NIO −4.00% vs NTES +0.62%。
+- Weekend increments (12-05→06): Tesla×Intel AI 芯片代工磋商（Terafab 应急，标题级）、Tesla FSD 中国仅部分批准（Bloomberg/Electrek 12-04，Yahoo 12-06 复盘）、OpenAI×Anthropic 后量子迁移提前至 2027 H1 + 八巨头加密警告（新浪/Yahoo 12-06）、Fed 年末最后决议+11 月 CPI 下周来袭、11 月非农 −6,000（预期 +9 万，新浪引述）、恒生科技 30→50 扩容 12-07 生效、A 股"算力向光转移"/CPO 回购底部标题、Anthropic 投资者 Tallinn 倡议训练暂停（与公司暂停口径分列）。
+- Method: `websearch` 不可用 → 新浪 `hq.sinajs.cn`（港股/A 股/燧原补价）、腾讯 `qt.gtimg.cn`（美股/中概 ADR/港股）、Google News RSS（10 组查询，1 组超时已标注）、Yahoo Finance RSS、新浪滚动 API `feed.mix.sina.com.cn`（12-06 周末条目）。
+- Updated: `wiki/index.md`（Sources 表 + Synthesis 表新增 2026-12-06 investment-daily 条目）, `wiki/log.md`（本条，append-only at file end）。
+- New pages: `wiki/synthesis/2026-12-06/investment-daily.md`。
+- Contradictions/flags: **更正 12-05 报告**——燧原 688801 本轮补到 ¥415.01（−8.90%，新浪直连，前收 ¥455.58）；ZK 腾讯成交量 0、价格存疑，BEKE 有成交 281.99 万股、0.00% 为真实平盘（12-05 并列表述已更正）；VIX 可靠 12-04 值未取得（腾讯源为 11-27 旧快照已弃用）；金龙指数本轮未直连取得；周末新闻多为标题级（Tesla×Intel、PQC、Polymarket 概率、Optimus 占比均为媒体叙事非公告）；比亚迪匈牙利投产年份口径不一（Reuters/WSJ/Electrek 并列不裁决）；不构成投资建议。
