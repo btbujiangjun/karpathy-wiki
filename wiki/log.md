@@ -4,6 +4,14 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-06] synthesis | wq101-alpha-daily (2026-12-06)
+- Report: `wiki/synthesis/2026-12-06/wq101-alpha-daily.md` — WorldQuant 101 Alpha 美股 Top 20 精选（数据基准 2026-12-04 收盘，周日休市，与 12-05 报告同收盘日）。市场：S&P 500 7,297.07 −1.47%、Nasdaq 24,186.78 −2.37%、Dow 50,760.79 −0.77%、VIX 21.67 +17.39%、10Y 5.02%；AI 交易三重打击延续；周末增量：Fed 年末决议+11 月 CPI 下周、11 月非农 −6,000、NVDA 国会质询记录公布（标题级）。
+- Method: `websearch` 不可用 → Yahoo Finance chart API（1y 日线 OHLCV ×92 只，251 根，截至 2026-12-04，收盘价与 investment-daily 12-06 核验逐只一致）自算 ret5/10/20/60、RSI14、MA50/200、Beta60 vs SPY、量比、corr(open,volume,10)、#12/#41 代理；11 分项横截面百分位合成（动量 18% + #53 16% + #19 系 32% + #6 10% + 低波 10% + #12 8% + #41 6%）扣风险罚分加趋势项，再经 StockAnalysis 基本面复核（PG/HON/SNOW 逐页复核 + 核心股沿用 12-05 复核值）剔除 HON（52 周 −39.85%/FCF Payout 202%）、CMCSA/NFLX/IBM（#53 分母伪影/下跌趋势/ret10 +20.9% 放量暴涨）、SNOW（FPE 103、净利为负、盘后 −1.83%）。Alpha#53 原始值受 (close-low) 分母伪影影响者不引用。
+- Top 20：LLY 9.0/PG 8.7/JNJ 8.6/COST 8.5/WMT 8.4/AAPL 8.3/T 8.2/VZ 8.1/XOM 8.0/V 7.9/ABBV 7.8/MRK 7.8/GILD 7.7/MSFT 7.7/GOOGL 7.5/RTX 7.4/JPM 7.4/MA 7.3/UNH 7.3/DUK 7.2；板块 Healthcare 6 / Staples 3 / Comm 3 / Financials 3 / Tech 2 / Energy 1 / Industrials 1 / Utilities 1。备选 HD/KO/CVX/LMT；NVDA 因治理/审计风险继续只观察。
+- Updated: `wiki/index.md`（Sources 表 + Synthesis 表新增条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-06/wq101-alpha-daily.md`。
+- Contradictions/flags: 与 12-05 报告同收盘日，排名变化源于因子重算+复核剔除而非新交易日；RSI/Beta 为短窗自算口径与卖方页平滑值不同（已标注）；† 市值为量级估计；#30 未全公式复刻、#41 以典型价代 VWAP；**不构成投资建议**。
+
 ## [2026-12-05] synthesis | wq101-alpha-daily (2026-12-05)
 - Report: `wiki/synthesis/2026-12-05/wq101-alpha-daily.md` — WorldQuant 101 Alpha 美股 Top 20 精选（数据基准 2026-12-04 收盘，周六休市）。市场：S&P 500 7,297.07 −1.47%、Nasdaq 24,186.78 −2.37%、Dow 50,760.79 −0.77%、VIX 21.67 +17.39%、10Y 5.02%；AI 交易三重打击（NVDA 10-Q 延期+内控重大缺陷+国会调查 → NVDA −7.81%；OpenAI 营收停滞；ORCL −9.44% 债务担忧）；防御轮动（医疗/必需消费/电信上涨）。
 - Method: `websearch` 不可用 → `webfetch` StockAnalysis.com 个股 Statistics 页（S&P Global 数据）+ Yahoo Finance Markets + CNBC 交叉核对；7 因子（#1/#6/#12/#19/#30/#41/#53）基于 RSI/50-200 日均线/52 周涨跌/Beta/当日量价的定性代理；综合评分 = 0.35因子 + 0.25趋势 + 0.20基本面 + 0.20风险折价的定性合成。无逐日 OHLCV → 非公式级回测。
