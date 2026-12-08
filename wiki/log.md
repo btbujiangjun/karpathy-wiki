@@ -4,6 +4,14 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-08] synthesis | investment-daily (2026-12-08)
+- Report: `wiki/synthesis/2026-12-08/investment-daily.md` — 投资热点日报（美股/港股/A 股/中概股/中概新能源/AI）。
+- Data basis: 美股 = 2026-12-07 收盘；港股/A 股 = 2026-12-08 上午盘中快照（约 10:35/10:50 北京时间，非收盘）。`websearch` 不可用 → 新浪 `hq.sinajs.cn`（美股/ADR 个股）+ 腾讯 `qt.gtimg.cn`（美股指数、港股/A 股）+ Google News RSS + 新浪滚动 API `feed.mix.sina.com.cn`；Yahoo Finance RSS 本日返回错误页未用。
+- Key moves: 纳指 −1.49%/标普 −1.02%/道指 −0.67%（腾讯 `usIXIC/usINX/usDJI`，前收与 12-04 记录精确互证；新浪 `int_*` 返回过期点位已弃用；媒体"纳指跌超2%"为盘中口径）；**TSLA −10.36%**（特斯拉×SpaceX 合并谈判因价格终止，财新/驱动之家）、**NVDA −5.72%** 四连跌（四日约 −16%；股东起诉董事会、GPU 漏洞、国会拟收紧对华管制、高盛谨慎）、**MU −6.73%/SNDK −11.35%** 存储领跌 vs **META +3.98%/MSFT +1.90%/AAPL +1.04%/GOOGL +0.90%/AMZN +0.29%**（Mag 7 五涨）；港股 HSI +0.60%/HSTECH +0.54%（腾讯 +2.54%/小米 +3.47%/联想 +2.62%；智谱 −1.28%/MiniMax −2.30%/中芯 −0.87%/比亚迪 H −3.01%/蔚来 H −3.66%）；A 股 上证 +0.11%/深成 +0.56%/创业板 +0.17%/科创50 +0.49%（摩尔线程 +5.51%、天孚 +3.07%、佰维 +1.69% vs 燧原 −3.94%、中微 −1.75%、海光 −1.15%）；中概 ADR 逆势普涨（TCOM +6.11%/PDD +3.26%/JD +3.06%/BIDU +2.16%/BABA +1.24% vs NIO −1.25%）；AI 主题：MiniMax 开源 MFlashKV（SSD 承接 KV Cache，自报成本 −99%、延迟 14.2ms）、M4 旗舰、DeepSeek 否认新模型传闻、英伟达×微软×OpenAI agent 数据联盟（标题级）、政治局会议首提"稳市机制"+扩内需、全球大模型周调用量 −6.75%。
+- Updated: `wiki/index.md`（Sources 表 + Synthesis 表新增条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-08/investment-daily.md`。
+- Contradictions/flags: 美股指数两源冲突已裁决（新浪过期 vs 腾讯与历史收盘互证）；VIX 腾讯值仍为 2026-11-27 旧快照，未引用；极氪 ZK 26.73 / 0.00% 疑无成交，不当真实平盘；BYDDY、SOX 官方点位、A 股成交额/涨跌家数未取得；新闻多为标题级；不构成投资建议。
+
 ## [2026-12-08] synthesis | tech-report-digest (2026-12-08)
 - Report: `wiki/synthesis/2026-12-08/tech-report-digest.md` — LLM 技术报告速览（覆盖 19 家目标机构的最新一手 Tech Report / Technical Report / System Card / Model Card）。
 - Window finding: **2026-12-06 → 2026-12-08 未发现任一目标机构新增的一手模型技术报告/系统卡/模型卡**。arXiv `submittedDate` 窗口检查：`cat:cs.AI` = 0，技术报告关键词 = 0；sanity `cat:cs.AI` 2026-12-04 = 227。官网现场复核（12-08）：OpenAI、Anthropic、Google DeepMind、DeepSeek、Apple、AWS Nova、Kimi、ByteDance Seed、InternLM GitHub、xAI、Mistral、01.AI、StepFun 均无新模型条目；窗口内仅非模型发布（Anthropic Dec 4 Scaling laws 研究文章、InternLM `lmdeploy` Dec 8 / `xtuner` 等 Dec 7 工具链更新、OpenAI×Anthropic Dec 5 密码学联合声明）。
@@ -10735,3 +10743,12 @@
 - Updated: `wiki/index.md` (Sources table + Synthesis table new 2026-12-08 arxiv-daily rows), `wiki/log.md` (this append-only entry).
 - New pages: `wiki/synthesis/2026-12-08/arxiv-daily.md`.
 - Contradictions: none. Temp files only under `/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/arxiv-2026-12-08/` (deleted after use); no `raw/` changes.
+
+## [2026-12-08] synthesis | game-rl-daily (2026-12-08)
+- Report: `wiki/synthesis/2026-12-08/game-rl-daily.md` (type: synthesis) — Game RL & Game AI Bot Daily Digest 2026-12-08; **16 entries: 8 new to the wiki + 8 cross-listed ↺** across Game RL (Liar's Poker, Ad-Hoc Teamwork, LLM Poker Agents, X-Box), Game AI Bot (The Idea Gap, ZETA ↺), Game Foundation Models (Beyond Pixels, Onto, PokéWorld ↺), PCG (Stack more levels ↺), Game Benchmarks (MERLIN, CounterPlay ↺, GameStation ↺), Industry Game AI (GameHorizon Suite ↺), Related techniques (VIMC ↺, Recursive Collective Intelligence).
+- Method: arXiv Export API; 10 queries → 245 returned entries, heavily overlapping; game-relevant hits deduped by arXiv ID against `wiki/**/*.md`; freshest submission 2026-12-05 (no 2026-12-06/07/08 batch visible). `websearch` cancelled in this session → no live proceedings crawl; venue only from arXiv metadata/comments.
+- Affiliations: arXiv HTML author blocks; PDF p.1 (PyMuPDF) for `2611.32606` and `2612.08999`; none invented.
+- Honest flags: condensed abstracts (not verbatim); key innovations my summary; metrics author-reported, not reproduced; no full-text audit; PCG and industry sections are thin and filled with flagged cross-lists; no new classic-game paper was both fresh and absent from the wiki.
+- Updated: `wiki/index.md` (Sources table + Synthesis table new 2026-12-08 game-rl-daily rows), `wiki/log.md` (this append-only entry).
+- New pages: `wiki/synthesis/2026-12-08/game-rl-daily.md`.
+- Contradictions: none. Temp PDFs under `/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/` deleted after use; no `raw/` changes.
