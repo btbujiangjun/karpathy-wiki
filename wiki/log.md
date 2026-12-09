@@ -4,6 +4,15 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-09] synthesis | conference-digest (2026-12-09)
+- Report: `wiki/synthesis/2026-12-09/conference-digest.md` — Conference Digest 2026-12-09（ICML 2026、AAAI 2026、NeurIPS 2025、ICLR 2026、KDD 2026、CVPR 2026、ACL 2026、EMNLP 2025、SIGIR 2026、WWW 2026、CIKM 2025、RecSys 2025 + 一般近期 arXiv；30 篇编号条目 + 补充条目）。
+- Method: `websearch` cancelled → arXiv Export API（12 条主题/机构查询得 254 篇去重候选 + 8 条会议定向查询）+ `arxiv.org/abs` 逐条核验；最新批次 2026-12-08。
+- Venue highlights: ICML'26 P³A；ICLR'26 CaPPO（win rate +2–4、SRR +0.2–0.3）与 GAR-v2/GAR-Lite（75.0%、81.4%）；NeurIPS'25 Temporal GFNs；AAAI'26 WorldAgen；KDD'26 OMEGA/HRPO；CVPR'26 SpeeDiff（140x/61x、FID 1.50）+ DNF-SR 补充；ACL'26 RPO/SCS；SIGIR'26 adaptive sparsity/D-SCAN；WWW'26 GenAIR/MCLMR；SIGIR'26 Kuaishou LLM-Rec Challenge（OneReason）。
+- Company focus: ByteDance SepLRM/TM20K（ADSS +1.036%）/USDB/Contract-Guided Agent/SessionFarmer；Tencent Moira（GMV +1.96%）/SkillTide；Kuaishou REAL（+1.11% revenue）与 Explorer Challenge；Alibaba CurveK；其余 affiliation 未在 arXiv 元数据披露者如实标注，未臆测。
+- Updated: `wiki/index.md`（Sources 表首行新增 2026-12-09 conference-digest 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-09/conference-digest.md`。
+- Contradictions/flags: 与当日 sibling arxiv-ai-search/arxiv-paper-check 部分条目重叠（RecScale/RISE/LiveCast/Pokémon 等），本报告按会议+机构视角组织并注明来源；EMNLP 2025/CIKM 2025/RecSys 2025 本轮无可核验新条目（已于 2026-12-06 digest 覆盖，诚实标注）；NeurIPS 2026 条目为当前投稿标注；指标均为论文自报、摘要级证据，未做全文审计。
+
 ## [2026-12-08] synthesis | investment-daily (2026-12-08)
 - Report: `wiki/synthesis/2026-12-08/investment-daily.md` — 投资热点日报（美股/港股/A 股/中概股/中概新能源/AI）。
 - Data basis: 美股 = 2026-12-07 收盘；港股/A 股 = 2026-12-08 上午盘中快照（约 10:35/10:50 北京时间，非收盘）。`websearch` 不可用 → 新浪 `hq.sinajs.cn`（美股/ADR 个股）+ 腾讯 `qt.gtimg.cn`（美股指数、港股/A 股）+ Google News RSS + 新浪滚动 API `feed.mix.sina.com.cn`；Yahoo Finance RSS 本日返回错误页未用。
