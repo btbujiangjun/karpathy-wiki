@@ -4,6 +4,14 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-09] synthesis | game-rl-daily (2026-12-09)
+- Report: `wiki/synthesis/2026-12-09/game-rl-daily.md` — Game RL & Game AI Bot Daily Digest (15 entries: 11 new to wiki + 4 cross-listed ↺ from sibling 2026-12-09 digests).
+- Method: `websearch` unavailable ("Web search cancelled") → arXiv Export API topic queries + `submittedDate` windows 2026-12-01→09 / 2026-12-06→09 (91 unique in dated windows); whole-wiki dedup by arXiv base ID; affiliations from arXiv HTML author blocks (Battle Robots not stated; EdenLive explicit line blank, VAST footnote); condensed abstracts, metrics author-reported. **Visibility correction**: Dec 6/7/8 batches now visible (freshest `2612.12357`, 2026-12-08), vs 2026-12-08 digest's freshest=2026-12-05.
+- Highlights: Game RL — Pokémon VGC one-agent-many-teams BC+PPO/frozen self-play ↺, Pokémon search placement-not-accuracy (+9.8pp root prior, −28.0pp offline trap), Skat league 27M BC beats Fox ↺, chess Platonic convergence (strength not regime); Game AI Bot — Game2Bot frozen Lumine 2 zero-shot manipulation (90/70/50% LIBERO, zero demos/updates), LiveWorldBench real-time (3.7% pass, 60% pace failures); Foundation — CoWorld 415 view-hours multi-agent world model, Upshot consequence repair ↺; PCG — UniGameBench ↺ (99% launch/<60% checkpoints), classic PCGRL honest thin; Benchmarks — Battle Robots, Lab-Games, GameRecon (47.50 logic vs 60.03 control); Industry — EdenLive/VAST 720p >24FPS engine-decoupled rendering; Related — BATTLE two-timescale MARL ε-Nash, Google sample-efficient LLM self-play (tangential, no game env).
+- Updated: `wiki/index.md`（Sources 表首行 + Synthesis 表新增 2026-12-09 game-rl-daily 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-09/game-rl-daily.md`.
+- Contradictions/flags: none across entries; tangential exclusions listed in report coverage notes (ExactLLM, Sparse Equilibria, negotiation SOV, Algonauts, SpyCraft); no major-studio paper in Dec 5–8 window; no `raw/` changes.
+
 ## [2026-12-09] synthesis | investment-daily (2026-12-09)
 - Report: `wiki/synthesis/2026-12-09/investment-daily.md` — 投资热点日报（美股/港股/A 股/中概股/中概新能源/AI）。
 - Data basis: 美股 = 2026-12-08 收盘；港股 = 2026-12-09 上午盘中快照（腾讯约 10:35）；A 股 = 2026-12-09 上午盘中快照（腾讯约 10:50），非收盘。`websearch` 不可用（重试仍 cancelled）→ 腾讯 `qt.gtimg.cn`（美股指数/个股、ADR、港股、A 股）+ Google News RSS（8 组标题级）+ 新浪滚动 API 时间戳核验；新浪 `hq.sinajs.cn` 美股 `gb_*` 本轮返回空，未采用。
