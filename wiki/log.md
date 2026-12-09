@@ -4,6 +4,15 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-09] synthesis | tech-report-digest (2026-12-09)
+- Report: `wiki/synthesis/2026-12-09/tech-report-digest.md` — LLM 技术报告速览（覆盖 19 家目标机构的最新一手 Tech Report / Technical Report / System Card / Model Card）。
+- Window finding: **2026-12-08 → 2026-12-09 未发现任一目标机构新增的一手模型技术报告/系统卡/模型卡**。arXiv 全批次复扫：`cat:cs.AI` Dec6=106、Dec7=294、Dec8=21、Dec9=0（02:40Z 不可见，visibility lag）；Dec 8 批次 `cs.AI` 21 + `cs.CL` 6 + `cs.LG` 20 逐条筛查无目标报告；`all:"technical report"` Dec5→9 = 19 逐条筛查无目标旗舰，`system card` = 0，`model card` = 2（MedGemma 审计/Relay-Router，非一手）；sanity Dec4 = 229。官网现场复核（12-09）：OpenAI（Dec 8 漏洞响应/Millennium 合作非模型）、Anthropic（页面 Dec 9，最新模型仍 Nov 9 Fable/Mythos 5.2）、Google DeepMind（Gemini 4 Neon 仍最新）、DeepSeek（V4.1-Flash-1017 仍置顶）、Meta Blog（最新可见仍 Jul 27）、Mistral（Dec 3 Crash Dynamics 最新研究；Dec 2 GLM-5.4 Cloud 上线、Dec 1 Voxtral Transcribe 3 深挖已标注）、Apple、AWS Nova、Kimi（K3.1 Pro 仍最新）、ByteDance Seed（Seed Audio 1.5 Nov 30 仍最新博客）、InternLM GitHub（Dec 8 `xtuner`/`lmdeploy`/`Sage-SciPerception` 工具链更新）、xAI（Grok 4.7 仍最新）、01.AI、StepFun（Oct 15 文复核无新文）、NVIDIA Blog（Embed/Rerank Dec 1 仍最新 arXiv 报告；Super VL 后训练博客 Nov 30/修订 Dec 2 为教程文；Nemotron 3 Ultra NIM 文 Sep 10 旧文）均无新模型条目。
+- Method: `websearch` 不可用（四查询均 “Web search cancelled”）→ 等价 HTTPS 抓取（`webfetch` + `curl`）官方 Newsroom/Research/Blog/模型页与 GitHub 组织页；arXiv Export API 按 `submittedDate` 扫描 Dec5→9 关键词与 Dec1→9 机构名/标题 sweep（ByteDance=3、01.AI=0）。智谱中文页 `www.zhipuai.cn/zh/research/164` curl 200 复核可达（GLM-5.4 仍最新，无 5.5）。
+- Coverage: 19 家逐条（中英文标题、发布机构、模型名称/系列、发布日期、核心参数、主要创新点、arXiv/论文链接），六维关注（新架构 MoE/Mamba/Hybrid/Sparse/Loop、训练方法 pre/post/alignment/RL、Scaling Law、多模态、长上下文、reasoning）。未复核项：z.ai/blog 仍 404、qwen.ai/research 200 但 JS/SEO 壳不可读、baichuan-ai.com 200 但 JS 壳、research.meta.ai 未抓、Microsoft Phi 官方页未抓（HF 卡 200 仅确认 15B 描述）。
+- Updated: `wiki/index.md`（Sources 表首行 + Synthesis 表首行新增 2026-12-09 tech-report-digest 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-09/tech-report-digest.md`。
+- Contradictions/flags: **⚠️ 更正 2026-12-08 期计数**——其 “cs.AI Dec6–8 = 0、技术报告关键词 = 0” 系 arXiv visibility lag（Dec 6/7 批次当时不可见），今复查为 Dec6=106/Dec7=294/Dec8=21、Dec5→9 技术报告关键词=19，与 sibling `arxiv-ai-search`/`arxiv-paper-check` 今日口径一致；昨日“窗口内无新一手模型报告”结论经全批次复扫仍成立。**补录（非目标清单）MiniMax-M4 技术报告 `2612.11484`（2026-12-07，2.74T total/66B active/1M ctx，MSA2+MFlashKV SSD KV offload，scale-out-then-scale-in RL+MOPD，摘要级核验，训练数据未在摘要给出）**——Dec 6/7 批次今可见后补收，单列不计入 19 家结论。Dec 6/7 其余技术报告命中（CausalViT `2612.11463` abs 页无机构署名、OmniDeBERTa、TianMu-Video、Omni2Vec、Causilo 1.5）与 Dec 1 Xing-Audio4.0-ASR（`2612.01575`，机构未署名）经筛查不归属目标机构，未收。参数/训练数据未公开者如实标注；指标均为厂商自报，未独立复现。
+
 ## [2026-12-09] synthesis | conference-digest (2026-12-09)
 - Report: `wiki/synthesis/2026-12-09/conference-digest.md` — Conference Digest 2026-12-09（ICML 2026、AAAI 2026、NeurIPS 2025、ICLR 2026、KDD 2026、CVPR 2026、ACL 2026、EMNLP 2025、SIGIR 2026、WWW 2026、CIKM 2025、RecSys 2025 + 一般近期 arXiv；30 篇编号条目 + 补充条目）。
 - Method: `websearch` cancelled → arXiv Export API（12 条主题/机构查询得 254 篇去重候选 + 8 条会议定向查询）+ `arxiv.org/abs` 逐条核验；最新批次 2026-12-08。
