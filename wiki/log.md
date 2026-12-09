@@ -4,6 +4,15 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-09] synthesis | investment-daily (2026-12-09)
+- Report: `wiki/synthesis/2026-12-09/investment-daily.md` — 投资热点日报（美股/港股/A 股/中概股/中概新能源/AI）。
+- Data basis: 美股 = 2026-12-08 收盘；港股 = 2026-12-09 上午盘中快照（腾讯约 10:35）；A 股 = 2026-12-09 上午盘中快照（腾讯约 10:50），非收盘。`websearch` 不可用（重试仍 cancelled）→ 腾讯 `qt.gtimg.cn`（美股指数/个股、ADR、港股、A 股）+ Google News RSS（8 组标题级）+ 新浪滚动 API 时间戳核验；新浪 `hq.sinajs.cn` 美股 `gb_*` 本轮返回空，未采用。
+- Key moves: 三大指数深 V 收涨 纳指 +0.84%（24,026.10）/标普 +0.48%/道指 +0.63%（腾讯口径，前收与 12-08 报告互证；VIX 仍 12-07 旧快照弃用）；**MSFT +3.99%、SNOW +5.57%、PLTR +3.86%** 软件领涨 vs **NVDA −0.77% 五连跌**（跌幅 −7.81%→−5.72%→−0.77% 逐日收敛）、AMD −2.27%、SMCI −3.21%；TSLA −0.93% 跌幅收窄，SpaceX 标题涨超 5%（腾讯价未取得）；港股 HSI −0.70%/HSTECH −1.10% 全线飘绿（智谱 −4.54% vs MiniMax +0.18%、小米 +0.40%），恒科 30→50 扩容 12-07 生效后偏弱；A 股 上证 −0.57%/深成 −1.31%/创业板 −1.68%/科创50 +0.21%，**摩尔线程 +8.57%、海光 +5.45%、曙光 +3.93%、寒武纪 +2.46% vs 中际旭创 −4.08%/新易盛 −4.77%/天孚 −3.59%**；中概 ADR 涨多跌少但金龙仅 +0.06%（RLX +6.45%/BILI +3.78%/BZ +3.07%/PDD +2.85% vs **LI −6.21%**、BIDU −1.80%、TCOM −1.56%）；EV 跨市场同步走弱（理想 H −5.14%、比亚迪 H −3.82%、宁德 H −3.38% vs 宁德 A −0.45%）。
+- AI themes: 英伟达×微软×OpenAI agent 数据联盟多源标题发酵（未见官方公告，待验证）、Anthropic CEO「踩刹车」喊话标题级未核原文、摩尔线程 2 万卡 GPU 集群点亮标题级、DeepSeek 冲刺 IPO 标题级未证实、MiniMax MFlashKV 持续发酵但 A 股存储股本日回吐（江波龙 −1.88%）、Fed 年末决议（明晨）+ 美国 11 月 CPI（周四）+ 博通财报（周四凌晨）三连击临近。
+- Updated: `wiki/index.md`（Sources 表首行 + Synthesis 表新增 2026-12-09 investment-daily 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-09/investment-daily.md`。
+- Contradictions/flags: 港股午评类标题时点不一，未与 10:35 快照混用；ZK 极氪仍为 2026-12-07 09:30 旧快照（26.73/0.00%/量 0），连续三日存疑，不能当真实平盘；BYDDY、SPCX 腾讯收盘、SOX 点位、A 股成交额/涨跌家数、南向资金未取得；理想汽车 −6.21% 单日异动原因本轮未核实，不臆测；新闻多为标题级；不构成投资建议。
+
 ## [2026-12-09] synthesis | tech-report-digest (2026-12-09)
 - Report: `wiki/synthesis/2026-12-09/tech-report-digest.md` — LLM 技术报告速览（覆盖 19 家目标机构的最新一手 Tech Report / Technical Report / System Card / Model Card）。
 - Window finding: **2026-12-08 → 2026-12-09 未发现任一目标机构新增的一手模型技术报告/系统卡/模型卡**。arXiv 全批次复扫：`cat:cs.AI` Dec6=106、Dec7=294、Dec8=21、Dec9=0（02:40Z 不可见，visibility lag）；Dec 8 批次 `cs.AI` 21 + `cs.CL` 6 + `cs.LG` 20 逐条筛查无目标报告；`all:"technical report"` Dec5→9 = 19 逐条筛查无目标旗舰，`system card` = 0，`model card` = 2（MedGemma 审计/Relay-Router，非一手）；sanity Dec4 = 229。官网现场复核（12-09）：OpenAI（Dec 8 漏洞响应/Millennium 合作非模型）、Anthropic（页面 Dec 9，最新模型仍 Nov 9 Fable/Mythos 5.2）、Google DeepMind（Gemini 4 Neon 仍最新）、DeepSeek（V4.1-Flash-1017 仍置顶）、Meta Blog（最新可见仍 Jul 27）、Mistral（Dec 3 Crash Dynamics 最新研究；Dec 2 GLM-5.4 Cloud 上线、Dec 1 Voxtral Transcribe 3 深挖已标注）、Apple、AWS Nova、Kimi（K3.1 Pro 仍最新）、ByteDance Seed（Seed Audio 1.5 Nov 30 仍最新博客）、InternLM GitHub（Dec 8 `xtuner`/`lmdeploy`/`Sage-SciPerception` 工具链更新）、xAI（Grok 4.7 仍最新）、01.AI、StepFun（Oct 15 文复核无新文）、NVIDIA Blog（Embed/Rerank Dec 1 仍最新 arXiv 报告；Super VL 后训练博客 Nov 30/修订 Dec 2 为教程文；Nemotron 3 Ultra NIM 文 Sep 10 旧文）均无新模型条目。
