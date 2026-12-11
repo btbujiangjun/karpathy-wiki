@@ -4,6 +4,15 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-11] synthesis | investment-daily (2026-12-11)
+- Report: `wiki/synthesis/2026-12-11/investment-daily.md` — 投资热点日报（美股/港股/A 股/中概股/中概新能源/AI）。
+- Data basis: 美股 = 2026-12-10 收盘；港股 = 2026-12-11 上午盘中快照（腾讯约 10:35）；A 股 = 2026-12-11 上午盘中快照（腾讯约 10:50），非收盘。`websearch` 不可用（重试仍 cancelled）→ 腾讯 `qt.gtimg.cn`（美股指数/个股/ADR/SPCX/BYDDY、港股、A 股）+ Google News RSS（中英文标题级，含 CNBC/WSJ/Barron's/Investopedia/21财经/新华网/央视网/证券时报/财联社）；新浪源本轮未采用。
+- Key moves: **鹰派加息+CPI 粘性双杀：道指 −3.13%（49,148.59，单日跌约1,587点）/纳指 −3.03%/标普 −2.91%**（CNBC 称 11 月初以来最差单日；美联储 12-09 加息25bp、点阵图暗示2027再加息、巴克莱预计下次明年3月；11月CPI环比五个月来首降但趋势仍粘、固化加息预期，标题口径，精确数值未取得）；**NVDA −5.46%**（$125.57，逼近52周低点124.30，黄仁勋回归涨幅全回吐、国会听证抨击+10-Q罚款风险标题级，12-09报告「跌幅收敛」判断被推翻）、**AVGO +1.99% 逆势上涨**（Q4财报：AI收入+245%标题口径、200亿美元回购授权、日内冲高345.70后回落）；MSFT −3.56% 两日回吐12-08全部涨幅，META −0.28%/TSLA −0.33% 抗跌，AI硬件链 −5%~−10%（NBIS −9.87%/SNDK −8.55%/CRDO −7.92%/AMD −6.94%），软件股同步回吐（SNOW −4.40%/PLTR −4.00%），MU 12-09 +11%（回购锁定期到期催化，标题+推算互证）后12-10 −3.97%；**SPCX 腾讯本轮已核价 $139.22 +0.90%**；港股 HSI −1.55%/HSTECH −1.49%（**联想 −6.86%**、中芯 −4.51%、百度 −3.58% vs **MiniMax +6.55%**（累计反弹超110%标题、M4信通院榜前十唯一国产模型）、美团 +2.58%、智谱 +1.77%、蔚来H +5.99%/理想H +3.13%），中央经济工作会议定调明年工作（新华网/央视「六张网」标题）未对冲早盘外溢；A 股 上证 −1.21%/深成 −2.29%/创业板 −2.94%/科创50 −4.02%（12-10逾5100股上涨强势次日全线回吐：天孚 −7.41%/中微 −7.18%/北方华创 −6.46%/海光 −5.43% vs 宁德时代A +0.32% 独红、燧原 −0.58% 最抗跌）；中概 ADR 多数下跌但 **EV逆势 NIO +7.36%（放量约1.02亿股）/XPEV +7.15%/LI +1.43%**，与12-09「LI −6.21%领跌」两日镜像，NTES +0.99%/TCOM +1.14%/TME +0.98% 飘红 vs BIDU −3.95%/BABA −2.58%。
+- AI themes: Fed+CPI 双杀已落地（higher-for-longer）；博通定制芯片 vs 英伟达GPU叙事分化（36Kr客户付费质疑观点级）；IBM×AWS企业AI智能体联合团队标题级（与12-08英伟达×微软×OpenAI联盟同属待验证主题簇，两条均未见官方公告原文）；Oracle财报前瞻（花旗目标价下调至$270标题、12-14日期未独立核验，现价$96.76口径陈旧不作估值依据）；MiniMax M4技术细节以 sibling 12-09 tech-report-digest 补录为准。
+- Updated: `wiki/index.md`（Sources 表首行 + Synthesis 表新增 2026-12-11 investment-daily 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-11/investment-daily.md`.
+- Contradictions/flags: 个别评论标题「博通股价暴跌40%」与腾讯单日收盘+1.99%矛盾，已甄别为区间/观点口径并弃用该数字、仅引收盘价；XPEV ADR +7.15% vs H股 +0.66% 显著不一致已标注；联想 −6.86%、美团 +2.58%、蔚来 +7% 单日异动原因本轮未抓到公司级标题，未核实不臆测；CPI精确数值、点阵图原文、博通分部原文、NVDA听证/10-Q原文、A股成交额/涨跌家数、南向资金未取得；ZK极氪仍为09:30零成交旧快照连续四期存疑（仅日期滚动至12-10）；VIX仍11-27旧快照、SOX未返回，均未引用；BYDDY本轮已取得（$6.91 +1.47%）、SPCX已核价，缺口收窄；新闻多为标题级；港/A为上午快照非收盘；不构成投资建议。
+
 ## [2026-12-09] synthesis | game-rl-daily (2026-12-09)
 - Report: `wiki/synthesis/2026-12-09/game-rl-daily.md` — Game RL & Game AI Bot Daily Digest (15 entries: 11 new to wiki + 4 cross-listed ↺ from sibling 2026-12-09 digests).
 - Method: `websearch` unavailable ("Web search cancelled") → arXiv Export API topic queries + `submittedDate` windows 2026-12-01→09 / 2026-12-06→09 (91 unique in dated windows); whole-wiki dedup by arXiv base ID; affiliations from arXiv HTML author blocks (Battle Robots not stated; EdenLive explicit line blank, VAST footnote); condensed abstracts, metrics author-reported. **Visibility correction**: Dec 6/7/8 batches now visible (freshest `2612.12357`, 2026-12-08), vs 2026-12-08 digest's freshest=2026-12-05.
