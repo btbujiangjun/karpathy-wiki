@@ -10883,3 +10883,13 @@
 - Updated: `wiki/index.md`（Sources 表首行 + Synthesis 表首行新增 2026-12-11 tech-report-digest 条目）, `wiki/log.md`（本条，末尾追加）。
 - New pages: `wiki/synthesis/2026-12-11/tech-report-digest.md`。
 - Contradictions/flags: **⚠️ 更正 2026-12-09 期 “Dec 9 = 0”**——系其 02:40Z 复核时点 visibility lag，今全日 Dec9 cs.AI=242、Dec8 全日=257；两篇 Qwen 论文提交于 Dec9 10:33Z/18:28Z（在上期复核后），故上期结论在其时点成立、本期补收。Dec9–10 其余技术报告关键词命中（Xing-Audio `2612.14389` abs 页无机构署名、Frontier ASR 已含 Apple 条、VoxNexus/Alfa1 等）经筛查不归属目标旗舰，未收；cs.AI 复扫命中 *Kimi Delta Attention Inference on AMX CPUs* 为 KDA 推理实现论文、非 Moonshot 模型报告。参数/训练数据未公开者如实标注；指标均为厂商/作者自报，未独立复现。
+
+## [2026-12-12] synthesis | investment-daily (2026-12-12)
+- Report: `wiki/synthesis/2026-12-12/investment-daily.md` (type: synthesis) — 投资热点日报（美股/港股/A 股/中概/中概新能源/AI）；**周六休市，三市均为 2026-12-11 周五收盘**（腾讯时间戳美股 16:00–17:15 ET、港股 16:08 CST、A 股 15:14–15:16 CST），并更正上期港/A 上午盘中快照（恒指 −1.55%→收盘 −0.88%、上证 −1.21%→−0.65%、科创50 −4.02%→−2.82%、联想 −6.86%→−8.17%）。
+- Method: `websearch` 不可用（并行+单次重试均 `Web search cancelled`）→腾讯 `qt.gtimg.cn` 两轮全量抓取（美股指数/Mag7/AI 链/ADR/SPCX/BYDDY/DELL、港股指数/科技股含新增华虹 01347 与立讯 02475、A 股指数/AI 链）+ Google News RSS 两轮 20 组中英文定向查询（标题级）；价格/涨跌幅/量/高低点/时间戳逐字取自腾讯字段，前收与上期 12-10 收盘互证；临时=json/news 文件仅在会话 temp 目录。
+- Market: 美股纳指 +1.09%（23,587.96）/标普 +0.28%/道指 −0.31%，SOX 标题口径 +4.24%（腾讯 `usSOX` 未返回，三家标题互证）,油价重挫 5%~6%（美伊降级预期标题）；AVGO +8.72% 两日走完财报定价、META +5.85%（公司催化未核实）、MU +6.62%、AMD +3.15% vs NVDA +1.56%（日内 123.88 破 52 周低 124.30 后收回 $127.53、黄仁勋听证致歉+芯片「改售为租」多源标题无一手披露）、DELL −8.85% 逆势（原因未核实）；软件/neocloud 反弹日续跌 SNOW −5.15%/C3.ai −5.68%/CRWV −7.24%/NBIS −6.58%。
+- Key increment: **周五盘后纳指 100 年度调整官宣调入 Anthropic、调出 CoreWeave**（富途牛牛 12-12 01:33 GMT 标题）——CRWV 风险落地、NBIS 未被点名（11-30/12-03 风险标题仅作背景，不推断已剔除）；生效日/权重未取得。ORCL 财报 12-14 经 Morningstar（12-07）+StockTitan（12-11）双标题核验（更正上期「日期未核验」），与 MU 同周。
+- HK/A/ADR: 港股 MINIMAX +22.10%（21 财经：近两周五度单日涨超 10%；东方财富晚报转引 M4 密码学攻坚为公司自述转引、未核原文）、美团 +6.13% 午后刷新月内新高（公司催化未抓到）、智谱 +5.30% vs 联想 −8.17% 连续第二日重挫（两轮检索含英文均无公司标题，仅证券之星沽空居前描述，原因未核实）、华虹 −4.93%；A 股摩尔线程 +1.12%/燧原 +0.74%/中际旭创 +0.77% 为算力链仅有红盘 vs 设备/代工 −6% 级，财联社标题科创50 调样盘后生效（长鑫等 5 只调入）；中概 ADR 全线普涨（BIDU +6.94%/BZ +7.19%/LI +7.89%，金龙标题涨超 2%），与 H 股同日时段差已标注；EV 三日镜像后首次跨市场共振（比亚迪三地、宁德 A/H 同步翻红，无交付数据落地）。
+- Updated: `wiki/index.md`（Sources 表首行 + Synthesis 表首行新增 2026-12-12 investment-daily 条目）、`wiki/log.md`（本条，末尾追加）。
+- New pages: `wiki/synthesis/2026-12-12/investment-daily.md`。
+- Contradictions/flags: 无价格矛盾（前收互证一致）；**更正两项上期口径**——① 12-11 港/A 盘中快照以本期收盘替换；② ORCL「12-14 财报」由未核验升级为双标题核验。**缺口**：DELL/META/联想/美团异动一手披露未取得；NVDA 改售为租适用范围未核；Nasdaq-100 生效日/权重、NBIS 在列与否待官方名单；AMD×Waymo 单一来源（澎湃标题级，金额未见第二来源）；VIX 腾讯仍 2026-11-30 旧快照未引用、SOX 仅标题口径；ZK 极氪 09:30 旧快照连续第五期存疑（12-06/08/09/11/12）；本轮 AI 模型发布维度诚实地薄（未见旗舰一手标题）。新闻多为标题级、未读全文；不构成投资建议；无 `raw/` 改动。
