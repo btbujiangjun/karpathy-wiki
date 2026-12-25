@@ -1,0 +1,2382 @@
+{
+ "fetched_at_cst": "2026-12-25 (Apple RSS updated labels in each list, PT-07:00)",
+ "source": "Apple iTunes RSS (public, no key); Google Play has no public RSS - see report limitation",
+ "lists": {
+  "us_games_topfree": {
+   "updated": "2026-12-24T23:55:16-07:00",
+   "title": "iTunes Store: Top Free Applications in Games",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Tidy Room!",
+     "artist": "Circle Games",
+     "id": "6831317859"
+    },
+    {
+     "rank": 2,
+     "name": "Meowdoku!",
+     "artist": "Oakever Games",
+     "id": "6761760135"
+    },
+    {
+     "rank": 3,
+     "name": "Chess.com - Play and Learn",
+     "artist": "Chess.com",
+     "id": "329218549"
+    },
+    {
+     "rank": 4,
+     "name": "Roblox",
+     "artist": "Roblox Corporation",
+     "id": "431946152"
+    },
+    {
+     "rank": 5,
+     "name": "Tidy House: Clean Room Sort",
+     "artist": "Shycheese",
+     "id": "6829605223"
+    },
+    {
+     "rank": 6,
+     "name": "Meta Horizon",
+     "artist": "Meta Platforms, Inc.",
+     "id": "1366478176"
+    },
+    {
+     "rank": 7,
+     "name": "Base Demolish",
+     "artist": "Voodoo",
+     "id": "6797715356"
+    },
+    {
+     "rank": 8,
+     "name": "Magic Sort!",
+     "artist": "Grand Games A.Ş.",
+     "id": "6499209744"
+    },
+    {
+     "rank": 9,
+     "name": "Charades Guess Game · Guessly",
+     "artist": "smak apps",
+     "id": "6473058122"
+    },
+    {
+     "rank": 10,
+     "name": "Sort Streak: Color Puzzle",
+     "artist": "Oakever Games",
+     "id": "6812166638"
+    },
+    {
+     "rank": 11,
+     "name": "Vita Mahjong",
+     "artist": "Vita Studio",
+     "id": "6468921495"
+    },
+    {
+     "rank": 12,
+     "name": "Imposter Game - Party Edition",
+     "artist": "Sven Vucak",
+     "id": "6745120053"
+    },
+    {
+     "rank": 13,
+     "name": "Sled Surfers",
+     "artist": "Crazy Labs",
+     "id": "6744975195"
+    },
+    {
+     "rank": 14,
+     "name": "Block Out! - Color Sort Puzzle",
+     "artist": "Grand Games A.Ş.",
+     "id": "6752672568"
+    },
+    {
+     "rank": 15,
+     "name": "Bus Fever Party!",
+     "artist": "Lumi Games",
+     "id": "6746743297"
+    },
+    {
+     "rank": 16,
+     "name": "Block Blast！",
+     "artist": "Hungry Studio",
+     "id": "1617391485"
+    },
+    {
+     "rank": 17,
+     "name": "Slice Away! - Physics Puzzle",
+     "artist": "Pickcel Games",
+     "id": "6818054527"
+    },
+    {
+     "rank": 18,
+     "name": "Paper.io 2",
+     "artist": "Voodoo",
+     "id": "1423046460"
+    },
+    {
+     "rank": 19,
+     "name": "Fortnite",
+     "artist": "Epic Games Inc.",
+     "id": "6483539426"
+    },
+    {
+     "rank": 20,
+     "name": "Magic Tiles 3™: Piano Game",
+     "artist": "Amanotes Pte. Ltd.",
+     "id": "1443446174"
+    },
+    {
+     "rank": 21,
+     "name": "Charades - Family & Party Game",
+     "artist": "Dmytro Cheverda",
+     "id": "1453837845"
+    },
+    {
+     "rank": 22,
+     "name": "Township",
+     "artist": "Playrix",
+     "id": "638689075"
+    },
+    {
+     "rank": 23,
+     "name": "Shoot & Hide",
+     "artist": "Crazy Labs",
+     "id": "6747033069"
+    },
+    {
+     "rank": 24,
+     "name": "Word Tiles - Relaxing Puzzle",
+     "artist": "Agave Games",
+     "id": "6783815362"
+    },
+    {
+     "rank": 25,
+     "name": "HITSTER",
+     "artist": "Koninklijke Jumbo B.V",
+     "id": "1621483628"
+    },
+    {
+     "rank": 26,
+     "name": "Hole It 3D",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "6740699102"
+    },
+    {
+     "rank": 27,
+     "name": "MONOPOLY GO!",
+     "artist": "Scopely, Inc.",
+     "id": "1621328561"
+    },
+    {
+     "rank": 28,
+     "name": "Mahjong Blast",
+     "artist": "Nebula Studio",
+     "id": "6747492600"
+    },
+    {
+     "rank": 29,
+     "name": "Mahjong Clash: Win Real Cash",
+     "artist": "Aviagames Inc.",
+     "id": "6760530627"
+    },
+    {
+     "rank": 30,
+     "name": "Colorever: Gem Art Puzzle",
+     "artist": "Oakever Games",
+     "id": "6761757565"
+    },
+    {
+     "rank": 31,
+     "name": "Police Chief",
+     "artist": "VoyagerOne",
+     "id": "6757350661"
+    },
+    {
+     "rank": 32,
+     "name": "Word Search Explorer®",
+     "artist": "PlaySimple Games Pte Ltd",
+     "id": "1602508478"
+    },
+    {
+     "rank": 33,
+     "name": "Sand Blocks: Drop Puzzle",
+     "artist": "Rollic Games",
+     "id": "6757140488"
+    },
+    {
+     "rank": 34,
+     "name": "Tiny Ride",
+     "artist": "Crazy Labs",
+     "id": "6775941016"
+    },
+    {
+     "rank": 35,
+     "name": "Top Lords",
+     "artist": "GAME SPARK PTE. LTD.",
+     "id": "6767834940"
+    },
+    {
+     "rank": 36,
+     "name": "Gossip Harbor®: Merge & Story",
+     "artist": "Microfun Limited",
+     "id": "1623318294"
+    },
+    {
+     "rank": 37,
+     "name": "Cube Smash - Puzzle Game",
+     "artist": "Combo Games",
+     "id": "6786206777"
+    },
+    {
+     "rank": 38,
+     "name": "Subway Surfers",
+     "artist": "Sybo Games ApS",
+     "id": "512939461"
+    },
+    {
+     "rank": 39,
+     "name": "Amaze GO!™",
+     "artist": "Oakever Games",
+     "id": "6758326278"
+    },
+    {
+     "rank": 40,
+     "name": "Warline: Sniper Squad",
+     "artist": "Powerfantasy",
+     "id": "6742809194"
+    },
+    {
+     "rank": 41,
+     "name": "Find The Cat 2 - Spot It!",
+     "artist": "Agave Games",
+     "id": "6758662578"
+    },
+    {
+     "rank": 42,
+     "name": "Tidy Room Buster: Clean Puzzle",
+     "artist": "UNICO STUDIO",
+     "id": "6835926109"
+    },
+    {
+     "rank": 43,
+     "name": "Pullz: TCG Pack Opening",
+     "artist": "Delta Two Inc",
+     "id": "6768253096"
+    },
+    {
+     "rank": 44,
+     "name": "Among Us!",
+     "artist": "InnerSloth LLC",
+     "id": "1351168404"
+    },
+    {
+     "rank": 45,
+     "name": "AR Warzone: Laser Tag",
+     "artist": "Turbine Apps",
+     "id": "6848654139"
+    },
+    {
+     "rank": 46,
+     "name": "Yarn Loop: Knit Puzzle",
+     "artist": "Combo Games",
+     "id": "6755183085"
+    },
+    {
+     "rank": 47,
+     "name": "82-0.com™",
+     "artist": "Vaulty Studios Inc.",
+     "id": "6780195090"
+    },
+    {
+     "rank": 48,
+     "name": "Hexa Word!",
+     "artist": "Agave Plus",
+     "id": "6820968108"
+    },
+    {
+     "rank": 49,
+     "name": "Maze Out! - Tap Puzzle",
+     "artist": "Grand Games A.Ş.",
+     "id": "6762192889"
+    },
+    {
+     "rank": 50,
+     "name": "Mahjong Rumble: Win Real Cash",
+     "artist": "Aviagames Inc.",
+     "id": "6760377931"
+    }
+   ]
+  },
+  "us_casual_topfree": {
+   "updated": "2026-12-24T23:55:18-07:00",
+   "title": "iTunes Store: Top Free Applications in Casual",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Tidy Room!",
+     "artist": "Circle Games",
+     "id": "6831317859"
+    },
+    {
+     "rank": 2,
+     "name": "Meowdoku!",
+     "artist": "Oakever Games",
+     "id": "6761760135"
+    },
+    {
+     "rank": 3,
+     "name": "Tidy House: Clean Room Sort",
+     "artist": "Shycheese",
+     "id": "6829605223"
+    },
+    {
+     "rank": 4,
+     "name": "Magic Sort!",
+     "artist": "Grand Games A.Ş.",
+     "id": "6499209744"
+    },
+    {
+     "rank": 5,
+     "name": "Sort Streak: Color Puzzle",
+     "artist": "Oakever Games",
+     "id": "6812166638"
+    },
+    {
+     "rank": 6,
+     "name": "Block Out! - Color Sort Puzzle",
+     "artist": "Grand Games A.Ş.",
+     "id": "6752672568"
+    },
+    {
+     "rank": 7,
+     "name": "Bus Fever Party!",
+     "artist": "Lumi Games",
+     "id": "6746743297"
+    },
+    {
+     "rank": 8,
+     "name": "Block Blast！",
+     "artist": "Hungry Studio",
+     "id": "1617391485"
+    },
+    {
+     "rank": 9,
+     "name": "Slice Away! - Physics Puzzle",
+     "artist": "Pickcel Games",
+     "id": "6818054527"
+    },
+    {
+     "rank": 10,
+     "name": "Paper.io 2",
+     "artist": "Voodoo",
+     "id": "1423046460"
+    },
+    {
+     "rank": 11,
+     "name": "Magic Tiles 3™: Piano Game",
+     "artist": "Amanotes Pte. Ltd.",
+     "id": "1443446174"
+    },
+    {
+     "rank": 12,
+     "name": "Township",
+     "artist": "Playrix",
+     "id": "638689075"
+    },
+    {
+     "rank": 13,
+     "name": "Hole It 3D",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "6740699102"
+    },
+    {
+     "rank": 14,
+     "name": "Mahjong Clash: Win Real Cash",
+     "artist": "Aviagames Inc.",
+     "id": "6760530627"
+    },
+    {
+     "rank": 15,
+     "name": "Colorever: Gem Art Puzzle",
+     "artist": "Oakever Games",
+     "id": "6761757565"
+    },
+    {
+     "rank": 16,
+     "name": "Top Lords",
+     "artist": "GAME SPARK PTE. LTD.",
+     "id": "6767834940"
+    },
+    {
+     "rank": 17,
+     "name": "Gossip Harbor®: Merge & Story",
+     "artist": "Microfun Limited",
+     "id": "1623318294"
+    },
+    {
+     "rank": 18,
+     "name": "Cube Smash - Puzzle Game",
+     "artist": "Combo Games",
+     "id": "6786206777"
+    },
+    {
+     "rank": 19,
+     "name": "Subway Surfers",
+     "artist": "Sybo Games ApS",
+     "id": "512939461"
+    },
+    {
+     "rank": 20,
+     "name": "Amaze GO!™",
+     "artist": "Oakever Games",
+     "id": "6758326278"
+    }
+   ]
+  },
+  "us_puzzle_topfree": {
+   "updated": "2026-12-24T23:55:19-07:00",
+   "title": "iTunes Store: Top Free Applications in Puzzle",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Tidy Room!",
+     "artist": "Circle Games",
+     "id": "6831317859"
+    },
+    {
+     "rank": 2,
+     "name": "Meowdoku!",
+     "artist": "Oakever Games",
+     "id": "6761760135"
+    },
+    {
+     "rank": 3,
+     "name": "Tidy House: Clean Room Sort",
+     "artist": "Shycheese",
+     "id": "6829605223"
+    },
+    {
+     "rank": 4,
+     "name": "Magic Sort!",
+     "artist": "Grand Games A.Ş.",
+     "id": "6499209744"
+    },
+    {
+     "rank": 5,
+     "name": "Sort Streak: Color Puzzle",
+     "artist": "Oakever Games",
+     "id": "6812166638"
+    },
+    {
+     "rank": 6,
+     "name": "Block Out! - Color Sort Puzzle",
+     "artist": "Grand Games A.Ş.",
+     "id": "6752672568"
+    },
+    {
+     "rank": 7,
+     "name": "Bus Fever Party!",
+     "artist": "Lumi Games",
+     "id": "6746743297"
+    },
+    {
+     "rank": 8,
+     "name": "Block Blast！",
+     "artist": "Hungry Studio",
+     "id": "1617391485"
+    },
+    {
+     "rank": 9,
+     "name": "Slice Away! - Physics Puzzle",
+     "artist": "Pickcel Games",
+     "id": "6818054527"
+    },
+    {
+     "rank": 10,
+     "name": "Township",
+     "artist": "Playrix",
+     "id": "638689075"
+    },
+    {
+     "rank": 11,
+     "name": "Word Tiles - Relaxing Puzzle",
+     "artist": "Agave Games",
+     "id": "6783815362"
+    },
+    {
+     "rank": 12,
+     "name": "Hole It 3D",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "6740699102"
+    },
+    {
+     "rank": 13,
+     "name": "Mahjong Blast",
+     "artist": "Nebula Studio",
+     "id": "6747492600"
+    },
+    {
+     "rank": 14,
+     "name": "Mahjong Clash: Win Real Cash",
+     "artist": "Aviagames Inc.",
+     "id": "6760530627"
+    },
+    {
+     "rank": 15,
+     "name": "Colorever: Gem Art Puzzle",
+     "artist": "Oakever Games",
+     "id": "6761757565"
+    },
+    {
+     "rank": 16,
+     "name": "Word Search Explorer®",
+     "artist": "PlaySimple Games Pte Ltd",
+     "id": "1602508478"
+    },
+    {
+     "rank": 17,
+     "name": "Sand Blocks: Drop Puzzle",
+     "artist": "Rollic Games",
+     "id": "6757140488"
+    },
+    {
+     "rank": 18,
+     "name": "Gossip Harbor®: Merge & Story",
+     "artist": "Microfun Limited",
+     "id": "1623318294"
+    },
+    {
+     "rank": 19,
+     "name": "Cube Smash - Puzzle Game",
+     "artist": "Combo Games",
+     "id": "6786206777"
+    },
+    {
+     "rank": 20,
+     "name": "Amaze GO!™",
+     "artist": "Oakever Games",
+     "id": "6758326278"
+    }
+   ]
+  },
+  "us_card_topfree": {
+   "updated": "2026-12-24T23:55:20-07:00",
+   "title": "iTunes Store: Top Free Applications in Card",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Vita Mahjong",
+     "artist": "Vita Studio",
+     "id": "6468921495"
+    },
+    {
+     "rank": 2,
+     "name": "Charades - Family & Party Game",
+     "artist": "Dmytro Cheverda",
+     "id": "1453837845"
+    },
+    {
+     "rank": 3,
+     "name": "Pullz: TCG Pack Opening",
+     "artist": "Delta Two Inc",
+     "id": "6768253096"
+    },
+    {
+     "rank": 4,
+     "name": "Mahjong Rumble: Win Real Cash",
+     "artist": "Aviagames Inc.",
+     "id": "6760377931"
+    },
+    {
+     "rank": 5,
+     "name": "Solitaire Cash: Win Real Money",
+     "artist": "Papaya Gaming",
+     "id": "1446254576"
+    },
+    {
+     "rank": 6,
+     "name": "Packz",
+     "artist": "Packz",
+     "id": "6755495631"
+    },
+    {
+     "rank": 7,
+     "name": "Solitaire",
+     "artist": "MobilityWare",
+     "id": "359917414"
+    },
+    {
+     "rank": 8,
+     "name": "Cider Casino - Real Money",
+     "artist": "Mystic Mirror Studio Limited",
+     "id": "6744304405"
+    },
+    {
+     "rank": 9,
+     "name": "UNO!™",
+     "artist": "Mattel Game Studios HK Limited",
+     "id": "1344700142"
+    },
+    {
+     "rank": 10,
+     "name": "Baraja de Loteria Mexicana",
+     "artist": "Alan Salinas",
+     "id": "1247071705"
+    },
+    {
+     "rank": 11,
+     "name": "Solitaire Associations Journey",
+     "artist": "Hitapps Games LTD",
+     "id": "6748950306"
+    },
+    {
+     "rank": 12,
+     "name": "Charades: Headbands Team Game",
+     "artist": "DKraft Studio s.r.o.",
+     "id": "1424246763"
+    },
+    {
+     "rank": 13,
+     "name": "Pokémon TCG Pocket",
+     "artist": "The Pokemon Company",
+     "id": "6479970832"
+    },
+    {
+     "rank": 14,
+     "name": "Tilt Rips - TCG Pack Opening",
+     "artist": "Tilt Rips LLC",
+     "id": "6763222251"
+    },
+    {
+     "rank": 15,
+     "name": "Social Gamebox: Party Games",
+     "artist": "Madami UG (haftungsbeschraenkt)",
+     "id": "6503262430"
+    },
+    {
+     "rank": 16,
+     "name": "Blackjack",
+     "artist": "Tripledot Studios",
+     "id": "1472419762"
+    },
+    {
+     "rank": 17,
+     "name": "Acebet Social Casino & Slots",
+     "artist": "Trey Mark Services Ltd",
+     "id": "6761381402"
+    },
+    {
+     "rank": 18,
+     "name": "Click Wood",
+     "artist": "HeartsNet",
+     "id": "6758291481"
+    },
+    {
+     "rank": 19,
+     "name": "TCGplayer",
+     "artist": "TCGplayer, Inc.",
+     "id": "1247645833"
+    },
+    {
+     "rank": 20,
+     "name": "Tap Tile!",
+     "artist": "Nebula Studio",
+     "id": "6762776406"
+    }
+   ]
+  },
+  "us_family_topfree": {
+   "updated": "2026-12-24T23:55:21-07:00",
+   "title": "iTunes Store: Top Free Applications in Family",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Charades Guess Game · Guessly",
+     "artist": "smak apps",
+     "id": "6473058122"
+    },
+    {
+     "rank": 2,
+     "name": "Imposter Game - Party Edition",
+     "artist": "Sven Vucak",
+     "id": "6745120053"
+    },
+    {
+     "rank": 3,
+     "name": "MONOPOLY GO!",
+     "artist": "Scopely, Inc.",
+     "id": "1621328561"
+    },
+    {
+     "rank": 4,
+     "name": "Imposter Game — Fakeit",
+     "artist": "smak apps",
+     "id": "6749012623"
+    },
+    {
+     "rank": 5,
+     "name": "2 Player Games : Offline Games",
+     "artist": "Moreno Maio",
+     "id": "1465731199"
+    },
+    {
+     "rank": 6,
+     "name": "UNO!™",
+     "artist": "Mattel Game Studios HK Limited",
+     "id": "1344700142"
+    },
+    {
+     "rank": 7,
+     "name": "Baraja de Loteria Mexicana",
+     "artist": "Alan Salinas",
+     "id": "1247071705"
+    },
+    {
+     "rank": 8,
+     "name": "Live War: AR Laser Tag",
+     "artist": "Idriscan Ocakdan",
+     "id": "6848676204"
+    },
+    {
+     "rank": 9,
+     "name": "Light Wars AR: Paintball",
+     "artist": "Sunbird Creative Labs LLC",
+     "id": "6850826004"
+    },
+    {
+     "rank": 10,
+     "name": "My Supermarket Simulator 3D®",
+     "artist": "Game District LLC",
+     "id": "6511238101"
+    },
+    {
+     "rank": 11,
+     "name": "Family Bay: Merge & Farm",
+     "artist": "Moon Active",
+     "id": "6753110925"
+    },
+    {
+     "rank": 12,
+     "name": "Trivia Crack: Brain Quiz Games",
+     "artist": "Etermax",
+     "id": "651510680"
+    },
+    {
+     "rank": 13,
+     "name": "1 2 3 4 Player Games",
+     "artist": "Moreno Maio",
+     "id": "1635978552"
+    },
+    {
+     "rank": 14,
+     "name": "Rummy – Classic Card Game",
+     "artist": "MobilityWare",
+     "id": "6636495643"
+    },
+    {
+     "rank": 15,
+     "name": "Headbands: Charades for Adults",
+     "artist": "Uniqo Lab.",
+     "id": "1583243200"
+    },
+    {
+     "rank": 16,
+     "name": "Crossy Road",
+     "artist": "HIPSTER WHALE",
+     "id": "924373886"
+    },
+    {
+     "rank": 17,
+     "name": "Hay Day",
+     "artist": "Supercell",
+     "id": "506627515"
+    },
+    {
+     "rank": 18,
+     "name": "Manhunt: Hide and Seek",
+     "artist": "Integrated Reality Labs Inc.",
+     "id": "6560107504"
+    },
+    {
+     "rank": 19,
+     "name": "SCRAM: Hide and Seek",
+     "artist": "Moveera Pty Ltd",
+     "id": "6817314923"
+    },
+    {
+     "rank": 20,
+     "name": "Coloring Match",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "1586980403"
+    }
+   ]
+  },
+  "us_music_topfree": {
+   "updated": "2026-12-24T23:55:23-07:00",
+   "title": "iTunes Store: Top Free Applications in Music",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Magic Tiles 3™: Piano Game",
+     "artist": "Amanotes Pte. Ltd.",
+     "id": "1443446174"
+    },
+    {
+     "rank": 2,
+     "name": "HITSTER",
+     "artist": "Koninklijke Jumbo B.V",
+     "id": "1621483628"
+    },
+    {
+     "rank": 3,
+     "name": "Weekend Games",
+     "artist": "Volley Inc.",
+     "id": "1345558380"
+    },
+    {
+     "rank": 4,
+     "name": "Geometry Dash Lite",
+     "artist": "RobTop Games AB",
+     "id": "698255242"
+    },
+    {
+     "rank": 5,
+     "name": "Friday Night Funkin' Mobile",
+     "artist": "Funkin' Crew",
+     "id": "6740428530"
+    },
+    {
+     "rank": 6,
+     "name": "Just Dance Controller",
+     "artist": "Ubisoft",
+     "id": "1634629424"
+    },
+    {
+     "rank": 7,
+     "name": "Tiles Hop: Rhythm Music Ball",
+     "artist": "Amanotes Pte. Ltd.",
+     "id": "1344702806"
+    },
+    {
+     "rank": 8,
+     "name": "HATSUNE MIKU: COLORFUL STAGE!",
+     "artist": "SEGA CORPORATION",
+     "id": "1580044138"
+    },
+    {
+     "rank": 9,
+     "name": "Songless.fm ~ Guess the Song!",
+     "artist": "Melodico LLC",
+     "id": "6804464432"
+    },
+    {
+     "rank": 10,
+     "name": "Guitar Band: Rock Battle",
+     "artist": "Supercharge Mobile Corp",
+     "id": "1155657778"
+    },
+    {
+     "rank": 11,
+     "name": "Piano 7: Tap Tiles Music Games",
+     "artist": "Nguyen Thien",
+     "id": "6752662891"
+    },
+    {
+     "rank": 12,
+     "name": "Just Dance Now",
+     "artist": "Ubisoft",
+     "id": "833517462"
+    },
+    {
+     "rank": 13,
+     "name": "The Voicer Choicer",
+     "artist": "Aitor Barbany",
+     "id": "6818847474"
+    },
+    {
+     "rank": 14,
+     "name": "Piano Tiles 2™: Fun Piano Game",
+     "artist": "Kooapps",
+     "id": "1027688889"
+    },
+    {
+     "rank": 15,
+     "name": "My Singing Monsters",
+     "artist": "Big Blue Bubble",
+     "id": "521671873"
+    },
+    {
+     "rank": 16,
+     "name": "Guess The Song Game - Soundle",
+     "artist": "C2M Technologies Inc.",
+     "id": "6759533634"
+    },
+    {
+     "rank": 17,
+     "name": "Hideaways Wonders",
+     "artist": "RoadRocks",
+     "id": "6474877832"
+    },
+    {
+     "rank": 18,
+     "name": "Geometry Dash SubZero",
+     "artist": "RobTop Games AB",
+     "id": "1324044770"
+    },
+    {
+     "rank": 19,
+     "name": "Kpop Dream: Piano Music Game",
+     "artist": "Nhi Nguyen",
+     "id": "6751177175"
+    },
+    {
+     "rank": 20,
+     "name": "Rhythm Hive",
+     "artist": "DRIMAGE Co., Ltd",
+     "id": "1537758048"
+    }
+   ]
+  },
+  "us_racing_topfree": {
+   "updated": "2026-12-24T23:55:24-07:00",
+   "title": "iTunes Store: Top Free Applications in Racing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Sled Surfers",
+     "artist": "Crazy Labs",
+     "id": "6744975195"
+    },
+    {
+     "rank": 2,
+     "name": "Tiny Ride",
+     "artist": "Crazy Labs",
+     "id": "6775941016"
+    },
+    {
+     "rank": 3,
+     "name": "Epic Plane Evolution",
+     "artist": "Voodoo",
+     "id": "6504122823"
+    },
+    {
+     "rank": 4,
+     "name": "Aquapark.io",
+     "artist": "Voodoo",
+     "id": "1453989822"
+    },
+    {
+     "rank": 5,
+     "name": "CSR 2 - Realistic Drag Racing",
+     "artist": "Zynga Inc.",
+     "id": "887947640"
+    },
+    {
+     "rank": 6,
+     "name": "Highway Racer Pro",
+     "artist": "Spektra Games",
+     "id": "6741471925"
+    },
+    {
+     "rank": 7,
+     "name": "DynoRacer: Racing & Car Tuning",
+     "artist": "Szymon Nytko",
+     "id": "6837690327"
+    },
+    {
+     "rank": 8,
+     "name": "Bridge Race",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "1543845882"
+    },
+    {
+     "rank": 9,
+     "name": "RUSH: Xtreme",
+     "artist": "SayGames LTD",
+     "id": "6754098532"
+    },
+    {
+     "rank": 10,
+     "name": "Hill Climb Racing",
+     "artist": "Fingersoft",
+     "id": "564540143"
+    },
+    {
+     "rank": 11,
+     "name": "MadOut 2: Grand Auto Racing 3D",
+     "artist": "Vladislav Ivanchuk",
+     "id": "1214765807"
+    },
+    {
+     "rank": 12,
+     "name": "Traffic Rider",
+     "artist": "Skgames Yazilim Muhendislik Teknoloji Ltd. Sti.",
+     "id": "951744068"
+    },
+    {
+     "rank": 13,
+     "name": "Rising Racer",
+     "artist": "Yigit Oguzhan Atmaca",
+     "id": "6825025047"
+    },
+    {
+     "rank": 14,
+     "name": "Car Parking Multiplayer 2",
+     "artist": "Aidana Kengbeiil",
+     "id": "6514315118"
+    },
+    {
+     "rank": 15,
+     "name": "Car Parking Multiplayer",
+     "artist": "Aidana Kengbeiil",
+     "id": "1374868881"
+    },
+    {
+     "rank": 16,
+     "name": "Asphalt Legends - Racing Game",
+     "artist": "Gameloft",
+     "id": "805603214"
+    },
+    {
+     "rank": 17,
+     "name": "Drive Mad",
+     "artist": "WebVentures B.V.",
+     "id": "6738351841"
+    },
+    {
+     "rank": 18,
+     "name": "Projeto Grau 2",
+     "artist": "Anderson Mateus de Lima",
+     "id": "6816267506"
+    },
+    {
+     "rank": 19,
+     "name": "Fun Run 4 - Multiplayer Race",
+     "artist": "Dirtybit AS",
+     "id": "1503294866"
+    },
+    {
+     "rank": 20,
+     "name": "Extreme Car Driving Simulator",
+     "artist": "AxesInMotion S.L.",
+     "id": "959498315"
+    }
+   ]
+  },
+  "cn_games_topfree": {
+   "updated": "2026-12-24T23:55:25-07:00",
+   "title": "iTunes Store：Games类免费应用软件排行",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "异人之下",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "6754126913"
+    },
+    {
+     "rank": 2,
+     "name": "三国志：王道天下",
+     "artist": "Shanghai Hode Information Technology Co.,Ltd.",
+     "id": "6758007435"
+    },
+    {
+     "rank": 3,
+     "name": "房东模拟器",
+     "artist": "Shimmer Games Co., Ltd.",
+     "id": "6443746197"
+    },
+    {
+     "rank": 4,
+     "name": "王者荣耀",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "989673964"
+    },
+    {
+     "rank": 5,
+     "name": "和平精英",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "1321803705"
+    },
+    {
+     "rank": 6,
+     "name": "燕云十六声",
+     "artist": "网易移动游戏",
+     "id": "6475668638"
+    },
+    {
+     "rank": 7,
+     "name": "开心消消乐",
+     "artist": "乐元素",
+     "id": "791532221"
+    },
+    {
+     "rank": 8,
+     "name": "三角洲行动",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "1642894547"
+    },
+    {
+     "rank": 9,
+     "name": "蛋仔派对",
+     "artist": "网易移动游戏",
+     "id": "1544884479"
+    },
+    {
+     "rank": 10,
+     "name": "无畏契约：源能行动",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "6535673811"
+    },
+    {
+     "rank": 11,
+     "name": "超级整理师 - 找一找隐藏的物品",
+     "artist": "AkerSun Technology Co.,Ltd.",
+     "id": "6824357074"
+    },
+    {
+     "rank": 12,
+     "name": "金铲铲之战",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "1478101301"
+    },
+    {
+     "rank": 13,
+     "name": "腾讯欢乐斗地主",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "446324234"
+    },
+    {
+     "rank": 14,
+     "name": "地铁跑酷 - 冬日奇缘",
+     "artist": "iDreamSky Technology Limited",
+     "id": "995122577"
+    },
+    {
+     "rank": 15,
+     "name": "Dream Road: Online",
+     "artist": "Bellum Games LLC",
+     "id": "6741928115"
+    },
+    {
+     "rank": 16,
+     "name": "QQ飞车",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "1235504705"
+    },
+    {
+     "rank": 17,
+     "name": "奇迹：新纪元",
+     "artist": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
+     "id": "6785404803"
+    },
+    {
+     "rank": 18,
+     "name": "Curfew: 多人联机恐怖游戏",
+     "artist": "Shreyan Narula",
+     "id": "6827351694"
+    },
+    {
+     "rank": 19,
+     "name": "火影忍者",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "955396648"
+    },
+    {
+     "rank": 20,
+     "name": "我的世界：移动版",
+     "artist": "网易移动游戏(MC)",
+     "id": "1243986797"
+    }
+   ]
+  },
+  "us_games_topgrossing": {
+   "updated": "2026-12-24T23:55:26-07:00",
+   "title": "iTunes Store: Top Grossing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Roblox",
+     "artist": "Roblox Corporation",
+     "id": "431946152"
+    },
+    {
+     "rank": 2,
+     "name": "MONOPOLY GO!",
+     "artist": "Scopely, Inc.",
+     "id": "1621328561"
+    },
+    {
+     "rank": 3,
+     "name": "Gossip Harbor®: Merge & Story",
+     "artist": "Microfun Limited",
+     "id": "1623318294"
+    },
+    {
+     "rank": 4,
+     "name": "Royal Match",
+     "artist": "Dream Games",
+     "id": "1482155847"
+    },
+    {
+     "rank": 5,
+     "name": "Candy Crush Saga",
+     "artist": "King",
+     "id": "553834731"
+    },
+    {
+     "rank": 6,
+     "name": "Kingshot",
+     "artist": "Century Games Pte. Ltd.",
+     "id": "6739554056"
+    },
+    {
+     "rank": 7,
+     "name": "Whiteout Survival",
+     "artist": "Century Games Pte. Ltd.",
+     "id": "6443575749"
+    },
+    {
+     "rank": 8,
+     "name": "Royal Kingdom",
+     "artist": "Dream Games",
+     "id": "1606549505"
+    },
+    {
+     "rank": 9,
+     "name": "Marvel Contest of Champions",
+     "artist": "Kabam Games, Inc.",
+     "id": "896112560"
+    },
+    {
+     "rank": 10,
+     "name": "Free Fire: Winterlands",
+     "artist": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+     "id": "1300146617"
+    },
+    {
+     "rank": 11,
+     "name": "EA SPORTS FC Soccer Mobile 27",
+     "artist": "Electronic Arts",
+     "id": "1094930513"
+    },
+    {
+     "rank": 12,
+     "name": "Last Z: Survival Shooter",
+     "artist": "Omnilojo Pte Ltd",
+     "id": "6503272652"
+    },
+    {
+     "rank": 13,
+     "name": "Pokémon GO",
+     "artist": "Scopely Explore, Inc.",
+     "id": "1094591345"
+    },
+    {
+     "rank": 14,
+     "name": "DRAGON BALL LEGENDS",
+     "artist": "Bandai Namco Entertainment Inc.",
+     "id": "1358222641"
+    },
+    {
+     "rank": 15,
+     "name": "Fortnite",
+     "artist": "Epic Games Inc.",
+     "id": "6483539426"
+    },
+    {
+     "rank": 16,
+     "name": "Township",
+     "artist": "Playrix",
+     "id": "638689075"
+    },
+    {
+     "rank": 17,
+     "name": "Gardenscapes",
+     "artist": "Playrix",
+     "id": "1105855019"
+    },
+    {
+     "rank": 18,
+     "name": "Homescapes: Cafe Makeover",
+     "artist": "Playrix",
+     "id": "1195621598"
+    },
+    {
+     "rank": 19,
+     "name": "Toon Blast",
+     "artist": "Peak Games",
+     "id": "1176027022"
+    },
+    {
+     "rank": 20,
+     "name": "Tasty Travels: Merge Game",
+     "artist": "Century Games Pte. Ltd.",
+     "id": "6471045672"
+    },
+    {
+     "rank": 21,
+     "name": "Match Factory!",
+     "artist": "Peak Games",
+     "id": "6449094229"
+    },
+    {
+     "rank": 22,
+     "name": "Pixel Flow!",
+     "artist": "Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi",
+     "id": "6751056652"
+    },
+    {
+     "rank": 23,
+     "name": "Lightning Link Casino Slots",
+     "artist": "Product Madness",
+     "id": "1243005112"
+    },
+    {
+     "rank": 24,
+     "name": "Jelly Busters: Puzzle Game",
+     "artist": "Moon Active",
+     "id": "6756058501"
+    },
+    {
+     "rank": 25,
+     "name": "Colony Flow!",
+     "artist": "ABI GLOBAL LTD.",
+     "id": "6779167923"
+    },
+    {
+     "rank": 26,
+     "name": "PUBG MOBILE",
+     "artist": "Tencent Mobile International Limited",
+     "id": "1330123889"
+    },
+    {
+     "rank": 27,
+     "name": "Last War:Survival",
+     "artist": "FUNFLY PTE. LTD.",
+     "id": "6448786147"
+    },
+    {
+     "rank": 28,
+     "name": "Coin Master",
+     "artist": "Moon Active",
+     "id": "406889139"
+    },
+    {
+     "rank": 29,
+     "name": "NYT Games: Wordle & Crossword",
+     "artist": "The New York Times Company",
+     "id": "307569751"
+    },
+    {
+     "rank": 30,
+     "name": "Total Battle: War Strategy",
+     "artist": "Scorewarrior",
+     "id": "1274132545"
+    },
+    {
+     "rank": 31,
+     "name": "Tidy Room!",
+     "artist": "Circle Games",
+     "id": "6831317859"
+    },
+    {
+     "rank": 32,
+     "name": "Jackpot Party - Casino Slots",
+     "artist": "Phantom EFX, Inc.",
+     "id": "575980917"
+    },
+    {
+     "rank": 33,
+     "name": "Magic Sort!",
+     "artist": "Grand Games A.Ş.",
+     "id": "6499209744"
+    },
+    {
+     "rank": 34,
+     "name": "Hole It 3D",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "6740699102"
+    },
+    {
+     "rank": 35,
+     "name": "Disney Solitaire",
+     "artist": "SuperPlay",
+     "id": "6475757306"
+    },
+    {
+     "rank": 36,
+     "name": "Call of Duty®: Mobile",
+     "artist": "Activision Publishing, Inc.",
+     "id": "1287282214"
+    },
+    {
+     "rank": 37,
+     "name": "Butcher Hero: Monster Idle RPG",
+     "artist": "MULTICAST GAMES LIMITED",
+     "id": "6757722046"
+    },
+    {
+     "rank": 38,
+     "name": "Yarn Loop: Knit Puzzle",
+     "artist": "Combo Games",
+     "id": "6755183085"
+    },
+    {
+     "rank": 39,
+     "name": "Lordrush",
+     "artist": "Century Games Innovation Pte. Ltd.",
+     "id": "6759788962"
+    },
+    {
+     "rank": 40,
+     "name": "Fishdom",
+     "artist": "Playrix",
+     "id": "664575829"
+    },
+    {
+     "rank": 41,
+     "name": "Top Lords",
+     "artist": "GAME SPARK PTE. LTD.",
+     "id": "6767834940"
+    },
+    {
+     "rank": 42,
+     "name": "Block Out! - Color Sort Puzzle",
+     "artist": "Grand Games A.Ş.",
+     "id": "6752672568"
+    },
+    {
+     "rank": 43,
+     "name": "Bus Traffic Fever!",
+     "artist": "GOODROID,Inc.",
+     "id": "6759763476"
+    },
+    {
+     "rank": 44,
+     "name": "Screwdom",
+     "artist": "Zego Global Pte Ltd",
+     "id": "6740043080"
+    },
+    {
+     "rank": 45,
+     "name": "Solitaire Associations Journey",
+     "artist": "Hitapps Games LTD",
+     "id": "6748950306"
+    },
+    {
+     "rank": 46,
+     "name": "Cashman Casino Slots Games",
+     "artist": "Product Madness",
+     "id": "1123582513"
+    },
+    {
+     "rank": 47,
+     "name": "Dark War:Survival",
+     "artist": "Omnilojo Pte Ltd",
+     "id": "6670441558"
+    },
+    {
+     "rank": 48,
+     "name": "Candy Crush Soda Saga",
+     "artist": "King",
+     "id": "850417475"
+    },
+    {
+     "rank": 49,
+     "name": "Clash of Clans",
+     "artist": "Supercell",
+     "id": "529479190"
+    },
+    {
+     "rank": 50,
+     "name": "Flambé®: Merge and Cook",
+     "artist": "Microfun Limited",
+     "id": "6618142292"
+    }
+   ]
+  },
+  "us_casual_topgrossing": {
+   "updated": "2026-12-24T23:55:28-07:00",
+   "title": "iTunes Store: Top Grossing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Gossip Harbor®: Merge & Story",
+     "artist": "Microfun Limited",
+     "id": "1623318294"
+    },
+    {
+     "rank": 2,
+     "name": "Royal Match",
+     "artist": "Dream Games",
+     "id": "1482155847"
+    },
+    {
+     "rank": 3,
+     "name": "Candy Crush Saga",
+     "artist": "King",
+     "id": "553834731"
+    },
+    {
+     "rank": 4,
+     "name": "Royal Kingdom",
+     "artist": "Dream Games",
+     "id": "1606549505"
+    },
+    {
+     "rank": 5,
+     "name": "Township",
+     "artist": "Playrix",
+     "id": "638689075"
+    },
+    {
+     "rank": 6,
+     "name": "Gardenscapes",
+     "artist": "Playrix",
+     "id": "1105855019"
+    },
+    {
+     "rank": 7,
+     "name": "Homescapes: Cafe Makeover",
+     "artist": "Playrix",
+     "id": "1195621598"
+    },
+    {
+     "rank": 8,
+     "name": "Toon Blast",
+     "artist": "Peak Games",
+     "id": "1176027022"
+    },
+    {
+     "rank": 9,
+     "name": "Tasty Travels: Merge Game",
+     "artist": "Century Games Pte. Ltd.",
+     "id": "6471045672"
+    },
+    {
+     "rank": 10,
+     "name": "Match Factory!",
+     "artist": "Peak Games",
+     "id": "6449094229"
+    },
+    {
+     "rank": 11,
+     "name": "Jelly Busters: Puzzle Game",
+     "artist": "Moon Active",
+     "id": "6756058501"
+    },
+    {
+     "rank": 12,
+     "name": "Coin Master",
+     "artist": "Moon Active",
+     "id": "406889139"
+    },
+    {
+     "rank": 13,
+     "name": "Tidy Room!",
+     "artist": "Circle Games",
+     "id": "6831317859"
+    },
+    {
+     "rank": 14,
+     "name": "Magic Sort!",
+     "artist": "Grand Games A.Ş.",
+     "id": "6499209744"
+    },
+    {
+     "rank": 15,
+     "name": "Hole It 3D",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "6740699102"
+    },
+    {
+     "rank": 16,
+     "name": "Butcher Hero: Monster Idle RPG",
+     "artist": "MULTICAST GAMES LIMITED",
+     "id": "6757722046"
+    },
+    {
+     "rank": 17,
+     "name": "Yarn Loop: Knit Puzzle",
+     "artist": "Combo Games",
+     "id": "6755183085"
+    },
+    {
+     "rank": 18,
+     "name": "Fishdom",
+     "artist": "Playrix",
+     "id": "664575829"
+    },
+    {
+     "rank": 19,
+     "name": "Top Lords",
+     "artist": "GAME SPARK PTE. LTD.",
+     "id": "6767834940"
+    },
+    {
+     "rank": 20,
+     "name": "Block Out! - Color Sort Puzzle",
+     "artist": "Grand Games A.Ş.",
+     "id": "6752672568"
+    }
+   ]
+  },
+  "us_puzzle_topgrossing": {
+   "updated": "2026-12-24T23:55:29-07:00",
+   "title": "iTunes Store: Top Grossing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Gossip Harbor®: Merge & Story",
+     "artist": "Microfun Limited",
+     "id": "1623318294"
+    },
+    {
+     "rank": 2,
+     "name": "Royal Match",
+     "artist": "Dream Games",
+     "id": "1482155847"
+    },
+    {
+     "rank": 3,
+     "name": "Candy Crush Saga",
+     "artist": "King",
+     "id": "553834731"
+    },
+    {
+     "rank": 4,
+     "name": "Royal Kingdom",
+     "artist": "Dream Games",
+     "id": "1606549505"
+    },
+    {
+     "rank": 5,
+     "name": "Township",
+     "artist": "Playrix",
+     "id": "638689075"
+    },
+    {
+     "rank": 6,
+     "name": "Gardenscapes",
+     "artist": "Playrix",
+     "id": "1105855019"
+    },
+    {
+     "rank": 7,
+     "name": "Homescapes: Cafe Makeover",
+     "artist": "Playrix",
+     "id": "1195621598"
+    },
+    {
+     "rank": 8,
+     "name": "Toon Blast",
+     "artist": "Peak Games",
+     "id": "1176027022"
+    },
+    {
+     "rank": 9,
+     "name": "Tasty Travels: Merge Game",
+     "artist": "Century Games Pte. Ltd.",
+     "id": "6471045672"
+    },
+    {
+     "rank": 10,
+     "name": "Match Factory!",
+     "artist": "Peak Games",
+     "id": "6449094229"
+    },
+    {
+     "rank": 11,
+     "name": "Pixel Flow!",
+     "artist": "Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi",
+     "id": "6751056652"
+    },
+    {
+     "rank": 12,
+     "name": "Jelly Busters: Puzzle Game",
+     "artist": "Moon Active",
+     "id": "6756058501"
+    },
+    {
+     "rank": 13,
+     "name": "Colony Flow!",
+     "artist": "ABI GLOBAL LTD.",
+     "id": "6779167923"
+    },
+    {
+     "rank": 14,
+     "name": "NYT Games: Wordle & Crossword",
+     "artist": "The New York Times Company",
+     "id": "307569751"
+    },
+    {
+     "rank": 15,
+     "name": "Tidy Room!",
+     "artist": "Circle Games",
+     "id": "6831317859"
+    },
+    {
+     "rank": 16,
+     "name": "Magic Sort!",
+     "artist": "Grand Games A.Ş.",
+     "id": "6499209744"
+    },
+    {
+     "rank": 17,
+     "name": "Hole It 3D",
+     "artist": "SUPERSONIC STUDIOS LTD",
+     "id": "6740699102"
+    },
+    {
+     "rank": 18,
+     "name": "Yarn Loop: Knit Puzzle",
+     "artist": "Combo Games",
+     "id": "6755183085"
+    },
+    {
+     "rank": 19,
+     "name": "Fishdom",
+     "artist": "Playrix",
+     "id": "664575829"
+    },
+    {
+     "rank": 20,
+     "name": "Block Out! - Color Sort Puzzle",
+     "artist": "Grand Games A.Ş.",
+     "id": "6752672568"
+    }
+   ]
+  },
+  "us_card_topgrossing": {
+   "updated": "2026-12-24T23:55:30-07:00",
+   "title": "iTunes Store: Top Grossing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Last Z: Survival Shooter",
+     "artist": "Omnilojo Pte Ltd",
+     "id": "6503272652"
+    },
+    {
+     "rank": 2,
+     "name": "Lightning Link Casino Slots",
+     "artist": "Product Madness",
+     "id": "1243005112"
+    },
+    {
+     "rank": 3,
+     "name": "Last War:Survival",
+     "artist": "FUNFLY PTE. LTD.",
+     "id": "6448786147"
+    },
+    {
+     "rank": 4,
+     "name": "Jackpot Party - Casino Slots",
+     "artist": "Phantom EFX, Inc.",
+     "id": "575980917"
+    },
+    {
+     "rank": 5,
+     "name": "Disney Solitaire",
+     "artist": "SuperPlay",
+     "id": "6475757306"
+    },
+    {
+     "rank": 6,
+     "name": "Solitaire Associations Journey",
+     "artist": "Hitapps Games LTD",
+     "id": "6748950306"
+    },
+    {
+     "rank": 7,
+     "name": "Cashman Casino Slots Games",
+     "artist": "Product Madness",
+     "id": "1123582513"
+    },
+    {
+     "rank": 8,
+     "name": "Dark War:Survival",
+     "artist": "Omnilojo Pte Ltd",
+     "id": "6670441558"
+    },
+    {
+     "rank": 9,
+     "name": "Quick Hit Casino - Vegas Slots",
+     "artist": "Appchi Media Ltd",
+     "id": "945621521"
+    },
+    {
+     "rank": 10,
+     "name": "Pokémon TCG Pocket",
+     "artist": "The Pokemon Company",
+     "id": "6479970832"
+    },
+    {
+     "rank": 11,
+     "name": "Heads Up!",
+     "artist": "Warner Bros.",
+     "id": "623592465"
+    },
+    {
+     "rank": 12,
+     "name": "Big Fish Casino: Slots Games",
+     "artist": "Product Madness",
+     "id": "538212549"
+    },
+    {
+     "rank": 13,
+     "name": "Heart of Vegas - Casino Slots",
+     "artist": "Product Madness",
+     "id": "785537179"
+    },
+    {
+     "rank": 14,
+     "name": "WSOP Texas Holdem Poker Game",
+     "artist": "Playtika LTD",
+     "id": "719525810"
+    },
+    {
+     "rank": 15,
+     "name": "MONOPOLY Slots Casino: Go Spin",
+     "artist": "Phantom EFX, Inc.",
+     "id": "1215145992"
+    },
+    {
+     "rank": 16,
+     "name": "Lotsa Slots™ Casino Slots Game",
+     "artist": "SpinX Games Limited",
+     "id": "1356045010"
+    },
+    {
+     "rank": 17,
+     "name": "DoubleDown™ Casino Vegas Slots",
+     "artist": "Double Down Interactive LLC",
+     "id": "485126024"
+    },
+    {
+     "rank": 18,
+     "name": "Mighty Fu Casino: Slots Game",
+     "artist": "Product Madness",
+     "id": "1311478292"
+    },
+    {
+     "rank": 19,
+     "name": "Slotomania™ Slots Machine Game",
+     "artist": "Playtika LTD",
+     "id": "447553564"
+    },
+    {
+     "rank": 20,
+     "name": "Gold Fish Casino Slots Games",
+     "artist": "Phantom EFX, Inc.",
+     "id": "806393795"
+    }
+   ]
+  },
+  "us_family_topgrossing": {
+   "updated": "2026-12-24T23:55:31-07:00",
+   "title": "iTunes Store: Top Grossing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "MONOPOLY GO!",
+     "artist": "Scopely, Inc.",
+     "id": "1621328561"
+    },
+    {
+     "rank": 2,
+     "name": "Hay Day",
+     "artist": "Supercell",
+     "id": "506627515"
+    },
+    {
+     "rank": 3,
+     "name": "Yahtzee® with Buddies Dice",
+     "artist": "Scopely, Inc.",
+     "id": "1206967173"
+    },
+    {
+     "rank": 4,
+     "name": "TopTop: Games & Party",
+     "artist": "MX INNOVATION PTE. LTD.",
+     "id": "6748342498"
+    },
+    {
+     "rank": 5,
+     "name": "Charades Guess Game · Guessly",
+     "artist": "smak apps",
+     "id": "6473058122"
+    },
+    {
+     "rank": 6,
+     "name": "Merge Dragons!",
+     "artist": "Gram Games",
+     "id": "1208952944"
+    },
+    {
+     "rank": 7,
+     "name": "Sort Express!",
+     "artist": "Circle Games",
+     "id": "6739867121"
+    },
+    {
+     "rank": 8,
+     "name": "Ludo STAR",
+     "artist": "Gameberry Labs",
+     "id": "1198143062"
+    },
+    {
+     "rank": 9,
+     "name": "Matchington Mansion: Match 3",
+     "artist": "Magic Tavern, Inc.",
+     "id": "1216575026"
+    },
+    {
+     "rank": 10,
+     "name": "UNO!™",
+     "artist": "Mattel Game Studios HK Limited",
+     "id": "1344700142"
+    },
+    {
+     "rank": 11,
+     "name": "Yalla Ludo - Ludo&Jackaroo",
+     "artist": "Yalla Technology FZ-LLC",
+     "id": "1419536376"
+    },
+    {
+     "rank": 12,
+     "name": "Spades Plus - Card Game",
+     "artist": "Zynga Inc.",
+     "id": "834185106"
+    },
+    {
+     "rank": 13,
+     "name": "Animal Jam",
+     "artist": "Wildworks, Inc.",
+     "id": "1003820457"
+    },
+    {
+     "rank": 14,
+     "name": "Disney Magic Kingdoms",
+     "artist": "Gameloft",
+     "id": "731592936"
+    },
+    {
+     "rank": 15,
+     "name": "Imposter Game - Party Edition",
+     "artist": "Sven Vucak",
+     "id": "6745120053"
+    },
+    {
+     "rank": 16,
+     "name": "Imposter Game — Fakeit",
+     "artist": "smak apps",
+     "id": "6749012623"
+    },
+    {
+     "rank": 17,
+     "name": "PokerGaga: Texas Holdem Poker",
+     "artist": "Onecent Technology Co., Limited",
+     "id": "1530025009"
+    },
+    {
+     "rank": 18,
+     "name": "Love Nikki-Dress UP Queen",
+     "artist": "Galaxy Play Technology Limited",
+     "id": "1214763767"
+    },
+    {
+     "rank": 19,
+     "name": "Lily’s Garden: Match & Design",
+     "artist": "Tactile Games ApS",
+     "id": "1437783446"
+    },
+    {
+     "rank": 20,
+     "name": "Family Bay: Merge & Farm",
+     "artist": "Moon Active",
+     "id": "6753110925"
+    }
+   ]
+  },
+  "us_music_topgrossing": {
+   "updated": "2026-12-24T23:55:33-07:00",
+   "title": "iTunes Store: Top Grossing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "My Singing Monsters",
+     "artist": "Big Blue Bubble",
+     "id": "521671873"
+    },
+    {
+     "rank": 2,
+     "name": "Magic Tiles 3™: Piano Game",
+     "artist": "Amanotes Pte. Ltd.",
+     "id": "1443446174"
+    },
+    {
+     "rank": 3,
+     "name": "Soundmap I Music Discovery Map",
+     "artist": "VICTORY LABS S.L.",
+     "id": "6476420863"
+    },
+    {
+     "rank": 4,
+     "name": "HATSUNE MIKU: COLORFUL STAGE!",
+     "artist": "SEGA CORPORATION",
+     "id": "1580044138"
+    },
+    {
+     "rank": 5,
+     "name": "Geometry Dash",
+     "artist": "RobTop Games AB",
+     "id": "625334537"
+    },
+    {
+     "rank": 6,
+     "name": "SongPop Classic - Music Trivia",
+     "artist": "FreshPlanet Inc.",
+     "id": "975364678"
+    },
+    {
+     "rank": 7,
+     "name": "Lowriders Comeback: Boulevard",
+     "artist": "Oleh Chernykh",
+     "id": "6714479204"
+    },
+    {
+     "rank": 8,
+     "name": "Songless.fm ~ Guess the Song!",
+     "artist": "Melodico LLC",
+     "id": "6804464432"
+    },
+    {
+     "rank": 9,
+     "name": "Rhythm Hive",
+     "artist": "DRIMAGE Co., Ltd",
+     "id": "1537758048"
+    },
+    {
+     "rank": 10,
+     "name": "BingeCherry-Meet Novels Here",
+     "artist": "THE HIGH STOOL LIMITED",
+     "id": "6590616349"
+    },
+    {
+     "rank": 11,
+     "name": "SongPop: Guess The Song",
+     "artist": "FreshPlanet Inc.",
+     "id": "1528066727"
+    },
+    {
+     "rank": 12,
+     "name": "Guitar Band: Rock Battle",
+     "artist": "Supercharge Mobile Corp",
+     "id": "1155657778"
+    },
+    {
+     "rank": 13,
+     "name": "Just Dance Now",
+     "artist": "Ubisoft",
+     "id": "833517462"
+    },
+    {
+     "rank": 14,
+     "name": "SUPERSTAR JYPNATION",
+     "artist": "Dalcomsoft, Inc.",
+     "id": "1086866467"
+    },
+    {
+     "rank": 15,
+     "name": "Weekend Games",
+     "artist": "Volley Inc.",
+     "id": "1345558380"
+    },
+    {
+     "rank": 16,
+     "name": "BanG Dream! Girls Band Party!",
+     "artist": "Bushiroad International",
+     "id": "1335529760"
+    },
+    {
+     "rank": 17,
+     "name": "Sweet Dance",
+     "artist": "Uniugame",
+     "id": "1488439985"
+    },
+    {
+     "rank": 18,
+     "name": "Beat Stage - Battle Duel",
+     "artist": "BeatBitTech",
+     "id": "6743152985"
+    },
+    {
+     "rank": 19,
+     "name": "Piano Pop: Music Game Tiles",
+     "artist": "App Rover",
+     "id": "6479046092"
+    },
+    {
+     "rank": 20,
+     "name": "BanG Dream! Our Notes",
+     "artist": "BILIBILI HK LIMITED",
+     "id": "6757695187"
+    }
+   ]
+  },
+  "us_racing_topgrossing": {
+   "updated": "2026-12-24T23:55:34-07:00",
+   "title": "iTunes Store: Top Grossing",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "No Limit Drag Racing 2",
+     "artist": "Battle Creek Games, LLC",
+     "id": "1563031984"
+    },
+    {
+     "rank": 2,
+     "name": "Sled Surfers",
+     "artist": "Crazy Labs",
+     "id": "6744975195"
+    },
+    {
+     "rank": 3,
+     "name": "CSR 2 - Realistic Drag Racing",
+     "artist": "Zynga Inc.",
+     "id": "887947640"
+    },
+    {
+     "rank": 4,
+     "name": "Car Parking Multiplayer 2",
+     "artist": "Aidana Kengbeiil",
+     "id": "6514315118"
+    },
+    {
+     "rank": 5,
+     "name": "Hill Climb Racing 2",
+     "artist": "Fingersoft",
+     "id": "1146465836"
+    },
+    {
+     "rank": 6,
+     "name": "DynoRacer: Racing & Car Tuning",
+     "artist": "Szymon Nytko",
+     "id": "6837690327"
+    },
+    {
+     "rank": 7,
+     "name": "Offroad Outlaws: Truck Games",
+     "artist": "Battle Creek Games, LLC",
+     "id": "1286538410"
+    },
+    {
+     "rank": 8,
+     "name": "Pocket Champs PVP Racing Games",
+     "artist": "MADBOX",
+     "id": "1542776143"
+    },
+    {
+     "rank": 9,
+     "name": "Asphalt Legends - Racing Game",
+     "artist": "Gameloft",
+     "id": "805603214"
+    },
+    {
+     "rank": 10,
+     "name": "Infinite Flight Simulator",
+     "artist": "Infinite Flight LLC",
+     "id": "471341991"
+    },
+    {
+     "rank": 11,
+     "name": "Rival Stars Horse Racing",
+     "artist": "PikPok",
+     "id": "1215477266"
+    },
+    {
+     "rank": 12,
+     "name": "Epic Plane Evolution",
+     "artist": "Voodoo",
+     "id": "6504122823"
+    },
+    {
+     "rank": 13,
+     "name": "CarX Street",
+     "artist": "CarX Technologies",
+     "id": "1458863319"
+    },
+    {
+     "rank": 14,
+     "name": "Car Parking Multiplayer",
+     "artist": "Aidana Kengbeiil",
+     "id": "1374868881"
+    },
+    {
+     "rank": 15,
+     "name": "AutoRace: Idle Racing",
+     "artist": "Peb.inc",
+     "id": "6829970428"
+    },
+    {
+     "rank": 16,
+     "name": "Tiny Ride",
+     "artist": "Crazy Labs",
+     "id": "6775941016"
+    },
+    {
+     "rank": 17,
+     "name": "Need for Speed No Limits Game",
+     "artist": "Electronic Arts",
+     "id": "883393043"
+    },
+    {
+     "rank": 18,
+     "name": "Flex City RP: Online Car Game",
+     "artist": "Jarvi Games Ltd",
+     "id": "1548335968"
+    },
+    {
+     "rank": 19,
+     "name": "Highway Racer Pro",
+     "artist": "Spektra Games",
+     "id": "6741471925"
+    },
+    {
+     "rank": 20,
+     "name": "Hill Climb Racing",
+     "artist": "Fingersoft",
+     "id": "564540143"
+    }
+   ]
+  },
+  "cn_games_topgrossing": {
+   "updated": "2026-12-24T23:55:35-07:00",
+   "title": "iTunes Store：热门畅销",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "王者荣耀",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "989673964"
+    },
+    {
+     "rank": 2,
+     "name": "无尽冬日",
+     "artist": "Shanghai Qingdi Technology Company Limited",
+     "id": "6478492012"
+    },
+    {
+     "rank": 3,
+     "name": "三国志：王道天下",
+     "artist": "Shanghai Hode Information Technology Co.,Ltd.",
+     "id": "6758007435"
+    },
+    {
+     "rank": 4,
+     "name": "和平精英",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "1321803705"
+    },
+    {
+     "rank": 5,
+     "name": "三角洲行动",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "1642894547"
+    },
+    {
+     "rank": 6,
+     "name": "无畏契约：源能行动",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "6535673811"
+    },
+    {
+     "rank": 7,
+     "name": "开心消消乐",
+     "artist": "乐元素",
+     "id": "791532221"
+    },
+    {
+     "rank": 8,
+     "name": "原神",
+     "artist": "miHoYo Games",
+     "id": "1467190251"
+    },
+    {
+     "rank": 9,
+     "name": "梦幻西游",
+     "artist": "网易移动游戏",
+     "id": "940547441"
+    },
+    {
+     "rank": 10,
+     "name": "火影忍者",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "955396648"
+    },
+    {
+     "rank": 11,
+     "name": "率土之滨",
+     "artist": "网易移动游戏",
+     "id": "909211092"
+    },
+    {
+     "rank": 12,
+     "name": "向僵尸开炮-尸潮来袭",
+     "artist": "Hainan Shengchang Network Technology Co., Ltd.",
+     "id": "6474293468"
+    },
+    {
+     "rank": 13,
+     "name": "异人之下",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "6754126913"
+    },
+    {
+     "rank": 14,
+     "name": "捕鱼大作战-街机打鱼游戏王者",
+     "artist": "Tuyoo Online HK Limited",
+     "id": "1525863146"
+    },
+    {
+     "rank": 15,
+     "name": "我的花园世界",
+     "artist": "厦门麟贝互娱科技有限公司",
+     "id": "6746321359"
+    },
+    {
+     "rank": 16,
+     "name": "幻唐志：逍遥外传",
+     "artist": "Guangzhou Duoyi Network Co., Ltd.",
+     "id": "1282917929"
+    },
+    {
+     "rank": 17,
+     "name": "三国：冰河时代",
+     "artist": "EVISTA PTE. LTD.",
+     "id": "6503432459"
+    },
+    {
+     "rank": 18,
+     "name": "指尖四川麻将",
+     "artist": "Shenzhen Zen-Game Technology CO.,LTD",
+     "id": "891616303"
+    },
+    {
+     "rank": 19,
+     "name": "穿越火线-枪战王者",
+     "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+     "id": "1042545880"
+    },
+    {
+     "rank": 20,
+     "name": "逆水寒",
+     "artist": "网易移动游戏",
+     "id": "1541570980"
+    }
+   ]
+  }
+ }
+}
