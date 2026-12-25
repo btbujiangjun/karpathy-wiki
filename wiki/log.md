@@ -4,6 +4,14 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-25] synthesis | casual-game-charts-daily (2026-12-25, 布局优化重跑版) + spec updated
+- Summary: 按用户新规范重跑今日报告：① 布局规范化——顶部概览卡 + 固定章节（📅 基准 → 🏆 总榜 → 🧩 分类目 → 🇨🇳 中国区 → 💰 IAA/IAP → 📥 下载量 → 📈 变化率 → 🔍 行业分析 → ⚠️ 风险），Casual/Puzzle 完整 Top 20 收进 `<details>` 折叠区、次要类目 Top 5 对照；② Icon 链接——快照每条新增 `icon`（im:image 100×100）与 `storeUrl`，全部榜单表首列 Icon、游戏名 App Store 超链接（184 处）；③ 下载量——新增 📥 下载量证据表（总下载量 / 新增下载量 / 口径来源 / 证据等级）：Meowdoku 累计 ~70M、11 月新增 12.0M（−24.5%），Amaze GO! 114.1M、5 月峰值 ~24M（均已证实），Block Blast! / Bus Fever Party! 仅 11 月全球下载排名证据、其余款未取得。
+- Data: 重抓 Apple RSS 16 张榜（updated 2026-12-25 01:05 PT = 17:05 CST，380 条，覆盖上一版快照）；Top 10 与首版完全一致，榜单稳定。Browse 实测 Play 搜索被同名山寨污染（Block Blast 搜索首屏无 Hungry Studio 官方条目），确认不采用逐款 Play 下载档位。
+- Automation: `tools.automation.update` 更新 `casual-game-charts-daily`（aut_2ac3ff096001Ff7DCChw9OkpyZ）prompt：将 icon/storeUrl 快照字段、固定章节与列顺序、IAA/IAP 徽章、下载量证据表与「无证据写未取得」纪律写入第 1/2/4 步；触发不变（每日 10:30 Asia/Shanghai，下次 2026-12-26 10:30）。
+- Updated: wiki/index.md（Synthesis 首行 casual-game-charts-daily 条目由首跑版替换为重跑版）、wiki/log.md（本条）
+- New pages: none（重写 wiki/synthesis/2026-12-25/casual-game-charts-daily.md 与 casual-charts-snapshot.json）
+- Contradictions / flags: 首版日志误写「320 条」，实为 380 条（2×50 + 12×20 + 2×20），已在重跑版与索引更正；首版快照被重跑快照覆盖，首版与重跑版之间的同日 Δ 未计算（Top 10 一致）；Google Play 未取得；日环比 Δ 仍未取得（无昨日快照）。
+
 ## [2026-12-25] synthesis | casual-game-charts-daily (2026-12-25, 首跑基线版) + automation created
 - Summary: wiki/synthesis/2026-12-25/casual-game-charts-daily.md — 休闲游戏榜单日报首跑。Apple iTunes RSS 直连抓取（`websearch` 全路 `Web search cancelled`，改 urllib 直连）：US Games 免费 / 畅销 Top 50 + Casual(7003) / Puzzle(7012) / Card(7005) / Family(7009) / Music(7011) / Racing(7013) Top 20 + CN Games Top 20，全部 `updated` 2026-12-24 23:36–23:47 PT，320 条落盘 `wiki/synthesis/2026-12-25/casual-charts-snapshot.json` 供次日算 Δ。Sensor Tower 12 月公开文：11 月全球收入 $6.0B −3.8% MoM / 下载 34.7 亿 −4.5% MoM；Meowdoku 5 月广告收入 $0.2M → 11 月 $15.8M（79×）、下载 10 月 15.9M → 11 月 12.0M（−24.5%）但 DAU ~6M 稳定；Candy Crush $15B 累计 IAP（14.1 年，MAU ~120M）；2026 新游首发 Puzzle 下载 +76% / IAP +209% YoY、占新游时长 57%。
 - Findings: US 免费 Top 50 ∩ 畅销 Top 50 仅 11 款（IAA 获量 vs IAP 付费脱钩）；免费 Top 10 占 4 席 Sort / 整理类，Oakever Top 50 占 4 席、Grand Games 占 3 席（厂商矩阵化）；畅销 Top 20 中 Match-3 / Merge / 经营占 11 席，纯 IAA 款最接近仅 Tidy Room! #31；Gossip Harbor 免费 #36 / 畅销 #3（Merge 付费跃迁）；CN 榜由腾讯 / 网易中重度主导，休闲 IAA 不在 Top 20（与 US 结构相反）。
