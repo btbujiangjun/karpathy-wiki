@@ -4,6 +4,15 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-28] ingest | arxiv-paper-check (AI/CTR, 2026-12-28)
+- Summary: wiki/synthesis/2026-12-28/arxiv-paper-check.md
+- Window: strict trailing-24h `2026-12-27T02:27:53Z→2026-12-28T02:27:53Z` checked via arXiv API (cs.AI/LG/IR/CL/GT/MA/stat.ML/CV) = 0 unique visible (indexing lag). Broader Dec-24→now probe partially completed (cs.AI+cs.LG ok; cs.IR/CL/CV/GT/MA/stat.ML/RO/CR + keyword CTR/CVR/recsys/ranking probes rate-limited 429) = 266 unique visible, all 2026-12-24, freshest `2026-12-24T18:59:54Z` (`2612.41454`).
+- Picks (10, fresh Dec-24, not repeated from 2026-12-27): `2612.40712` Beyond Ranking (visual token pruning score spacing), `2612.40984` OneCritic (video gen eval/RL), `2612.40502` The 2KB Token (shared cross-layer KV cache), `2612.41428` MO-GEPA (Pareto-aware reflective evolution), `2612.40763` A$^4$ (tree-based agent evolution), `2612.41276` Audit Starvation (budgeted agent oversight), `2612.40324` SIEVE (sparse attention), `2612.40671` Lambda Meta Genesis (scoped procedural memory), `2612.41198` Safely Optimal (constrained bandits), `2612.41057` Nesterov Policy Optimization.
+- CTR/CVR/ads: no clean dedicated CTR/CVR/ad-auction/bidding/pacing paper confirmed (weak negative due 429 on IR/keyword probes; consistent with 2026-12-27).
+- Updated: wiki/index.md (added Sources entry for 2026-12-28 report)
+- New pages: wiki/synthesis/2026-12-28/arxiv-paper-check.md
+- Contradictions: none (confirms continued Dec-25/26/27/28 API visibility lag seen in prior checks)
+
 ## [2026-12-25] synthesis | casual-game-charts-daily (2026-12-25, 布局优化重跑版) + spec updated
 - Summary: 按用户新规范重跑今日报告：① 布局规范化——顶部概览卡 + 固定章节（📅 基准 → 🏆 总榜 → 🧩 分类目 → 🇨🇳 中国区 → 💰 IAA/IAP → 📥 下载量 → 📈 变化率 → 🔍 行业分析 → ⚠️ 风险），Casual/Puzzle 完整 Top 20 收进 `<details>` 折叠区、次要类目 Top 5 对照；② Icon 链接——快照每条新增 `icon`（im:image 100×100）与 `storeUrl`，全部榜单表首列 Icon、游戏名 App Store 超链接（184 处）；③ 下载量——新增 📥 下载量证据表（总下载量 / 新增下载量 / 口径来源 / 证据等级）：Meowdoku 累计 ~70M、11 月新增 12.0M（−24.5%），Amaze GO! 114.1M、5 月峰值 ~24M（均已证实），Block Blast! / Bus Fever Party! 仅 11 月全球下载排名证据、其余款未取得。
 - Data: 重抓 Apple RSS 16 张榜（updated 2026-12-25 01:05 PT = 17:05 CST，380 条，覆盖上一版快照）；Top 10 与首版完全一致，榜单稳定。Browse 实测 Play 搜索被同名山寨污染（Block Blast 搜索首屏无 Hungry Studio 官方条目），确认不采用逐款 Play 下载档位。
