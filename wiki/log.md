@@ -4,6 +4,13 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-29] synthesis | casual-game-charts-daily (2026-12-29, 严格 1 日 Δ + 日/周/月下载榜)
+- Summary: Apple iTunes RSS 16 张榜 / 380 条（updated 2026-12-28 18:30 PT = 2026-12-29 09:30 CST，UTF-8 无 BOM，含 icon/storeUrl）；与 2026-12-28 快照对比得到严格 1 日 Δ（非 3 日窗口）。报告含固定章节、icon + App Store 链接、IAA/IAP 徽章、📥 下载量证据表与 §6 日/周/月下载量 Top 榜。
+- Findings: US 免费 Top3 不变（Tidy Room!/Meowdoku!/Sort Streak），Magic Sort! ▲1 至 #4、Vita Mahjong ▲2、Block Out! ▲2；Meta Horizon ▼9 至 #17（Top20 最大跌幅），Mahjong Clash ▲5 新进 #19，Charades Guess Game 跌出。畅销 Roblox ▲1 回 #1、MONOPOLY GO! ▼1 至 #2；Coin Master ▲7 新进 #17、Last War ▲16 至 #30（Top50 最大升幅）；免费 Top50∩畅销 Top50 由 10 升至 13。§6 日榜=US/CN 免费 Top10 代理，周榜=未取得公开周度绝对值（给三点快照波动），月榜=Sensor Tower 2026-11 全球下载 Top10（Free Fire#1/Block Blast!#2/ROBLOX#3/PUBG MOBILE#4/Bus Fever Party!#5，单款绝对下载量未公开；全球下载 34.7 亿 −4.5% MoM，收入 $6.0B −3.8% MoM）。
+- Updated: wiki/synthesis/2026-12-29/casual-game-charts-daily.md, wiki/synthesis/2026-12-29/casual-charts-snapshot.json, wiki/index.md（替换 casual-game-charts-daily 条目指向 2026-12-29）, wiki/log.md
+- New pages: wiki/synthesis/2026-12-29/casual-game-charts-daily.md, wiki/synthesis/2026-12-29/casual-charts-snapshot.json
+- Contradictions / flags: 下载量计数仅 2 款已证实（Meowdoku ~70M 累计 / 11 月 12.0M −24.5%；Amaze GO! 114.1M）+ 5 款月度排名证据；Google Play 已尝试 webfetch 但不可解析、未取得；周下载绝对榜未取得；多数 IAA/IAP 为 tentative；automation 本次通过 tools.automation.update(action) 真正落盘日/周/月下载榜与 UTF-8 规范（此前误用 patch 键导致未生效）。
+
 ## [2026-12-29] synthesis | arxiv-ai-search (AI / LLMs / Rec / Ads / Seq / CTR / Games, 2026-12-29)
 - Summary: wiki/synthesis/2026-12-29/arxiv-ai-search.md — 24 featured + 24 one-liners (36 Dec-25 + 12 Dec-24; 0 overlap with whole pre-existing wiki and 0 overlap with same-day sibling `arxiv-daily`'s 24 IDs).
 - Method: arXiv Export API 8 ranked category sweeps + explicit `submittedDate:[202612240000 TO 202612260000]` across 11 categories → 4,245 unique / 3,133 new-to-wiki vs 13,552 wiki IDs; 562 fresh Dec-24/25 (170 Dec-25 + 392 Dec-24); freshest `2026-12-25T09:11:41Z` (`2612.41976`), Dec-26+ API lag. Affiliations from PDF p.1 via PyMuPDF (3 body/footnote exceptions, 2 not printed); abstracts verbatim; metrics author-reported.
