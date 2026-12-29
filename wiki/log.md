@@ -4,6 +4,26 @@
 > Each entry: `## [YYYY-MM-DD] operation | subject`
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
+## [2026-12-29] synthesis | arxiv-ai-search (AI / LLMs / Rec / Ads / Seq / CTR / Games, 2026-12-29)
+- Summary: wiki/synthesis/2026-12-29/arxiv-ai-search.md — 24 featured + 24 one-liners (36 Dec-25 + 12 Dec-24; 0 overlap with whole pre-existing wiki and 0 overlap with same-day sibling `arxiv-daily`'s 24 IDs).
+- Method: arXiv Export API 8 ranked category sweeps + explicit `submittedDate:[202612240000 TO 202612260000]` across 11 categories → 4,245 unique / 3,133 new-to-wiki vs 13,552 wiki IDs; 562 fresh Dec-24/25 (170 Dec-25 + 392 Dec-24); freshest `2026-12-25T09:11:41Z` (`2612.41976`), Dec-26+ API lag. Affiliations from PDF p.1 via PyMuPDF (3 body/footnote exceptions, 2 not printed); abstracts verbatim; metrics author-reported.
+- Highlights: AMScale-D `2612.41739` (Tencent Ads pCVR distillation, 5 production A/B +0.6–4.3% GMV), GR-MARC `2612.41843` (production short-video retention A/B), SpeedCUA `2612.41976` (MIT; 4B/27B Collaborative Self-Play RL), ReFrame `2612.41967` & TELL `2612.41959` & SURCO `2612.40980` (ICLR 2027), Engram `2612.41935` (Microsoft), Ear of Dionysius `2612.41835` (MoE timing side channel), minimax linear bandits `2612.40460`, Penelope Chess `2612.41516`, MusicGo `2612.41009`.
+- CTR/CVR: 0 keyword hits for click-through/CTR/click prediction/CVR/conversion rate/pCVR/ad auction/bidding/pacing, but AMScale-D is an industrial pCVR conversion-distillation report (`advertis` = 1 hit); CTR-proper dry streak = 20 reports.
+- Updated: wiki/index.md (Sources first row), wiki/log.md
+- New pages: wiki/synthesis/2026-12-29/arxiv-ai-search.md
+- Contradictions: none; temp caches/PDFs kept only under `/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/arxiv-ai-search-2026-12-29/` and deleted after use; no `raw/` changes.
+
+## [2026-12-29] ingest | arxiv-paper-check (AI/CTR, 2026-12-29)
+
+- Summary: `wiki/synthesis/2026-12-29/arxiv-paper-check.md`
+- Method: arXiv Export API (`sortBy=submittedDate`) category sweeps (cs.AI/LG/IR/CL, 40 each) + keyword queries (`"click-through rate"`, CTR prediction, recommender system, sequential recommendation, ads/click). Deduped against `wiki/index.md` (319 unique fetched; 191 new-to-wiki at fetch; many Dec-25 items already covered by same-day `arxiv-ai-search`).
+- Window/visibility: strict trailing-24h relative to 2026-12-29 had **0 visible** entries (indexing lag). Freshest visible = 2026-12-25T07:50:14Z (`2612.41899`) and dense Dec-24 batch (freshest `2612.41455` at 2026-12-24T18:59:54Z). No Dec 26–29 submissions visible at query time.
+- Picks (abstract/metadata only; author-reported): RSI-Galaxy `2612.41368` (recursive self-improving agent harness: evolve/scale/internalize over MCP task+harness galaxies), RUA-R1 `2612.41437` (online-RL robot-use agent across 13,890 scenarios/7 sims/5 engines/10 embodiments; RUA-Harness/Infra + DAGPO), CDLM-Solver `2612.41338` (training-free CDLM sampler; claims 1000 tokens in 16 steps), Strongly Language-Centric Causal World Models `2612.41447` (LM emits dense next-state; flow-matching renderer), WorldShop `2612.41455` (training-free in-rollout world editing via memory panorama sync), ClinEvolve `2612.41292` (safety-gated clinical RSI; 32.6%→23.3% guideline errors, newly-incorrect ~ rerun variability), Policy Leases `2612.41317` (budgeted safe abstention under stale policy state), AIRBench `2612.41229` (LLM reviewer bias on neutral/acceptance-maximizing rewrites). Rec/adjacent: Geo-Scenic Affect Coding `2612.41899` (location+time scene-affect music rec).
+- CTR/ads: no new dedicated CTR prediction/ranking model in fresh-visible window. CTR keyword top hits older (`2612.04447v3`, `2611.25659`, `2611.24283`); Tencent Ads AMScale-D pCVR distillation `2612.41739` already covered in `arxiv-ai-search` 2026-12-29.
+- Updated: `wiki/index.md` (Sources + Synthesis entries), `wiki/log.md`
+- New pages: `wiki/synthesis/2026-12-29/arxiv-paper-check.md`
+- Contradictions / flags: arXiv Dec-26–29 indexing lag continues (same pattern as 12-27/28 checks); abstract-only screen (no PDF/affiliation/metric verification); CTR "dry" refers to dedicated CTR click-through prediction models, not adjacent ads/rec work.
+
 ## [2026-12-28] synthesis | casual-game-charts-daily (2026-12-28, 重跑：修复乱码 + 日/周/月下载榜)
 - Summary: 按用户要求重跑 2026-12-28 休闲游戏榜单日报；修复显示乱码风险（报告 UTF-8 无 BOM，检查无替换字符/断裂 icon markdown）；新增 §6「日/周/月下载量 Top 榜」（日榜=Apple RSS 免费榜代理、周榜=公开数据未取得+两点快照波动、月榜=Sensor Tower 2025-11 全球下载 Top10+月度总量）；保留 icon+App Store 链接、IAA/IAP 徽章、下载量证据表与固定章节。
 - Findings: US 免费 Top5=Tidy Room!/Meowdoku!/Sort Streak/Roblox/Magic Sort!；畅销 Top5=MONOPOLY GO!/Roblox/Gossip Harbor/Royal Match/Candy Crush。3日Δ（vs 2026-12-25）：Sort Streak ▲7 至#3、Block Out! ▲4、Magic Sort! ▲3；Township 新进免费#14且畅销▲7至#9；MONOPOLY GO! 反超 Roblox 登畅销#1。免费Top50∩畅销Top50=10款。月下载榜（Sensor Tower 2025-11，排名证据）：Block Blast!#1、ROBLOX#2、Free Fire#3、Pizza Ready!#4、Subway Surfers#5；全球下载 36.2B（MoM -4.1%）。
