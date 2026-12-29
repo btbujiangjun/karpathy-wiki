@@ -11497,3 +11497,11 @@
 - New pages: wiki/synthesis/2026-12-29/conference-digest.md
 - Contradictions: none
 - Gaps: websearch unavailable; conference official lists not scraped; many affiliations not exposed in arXiv API metadata (marked unconfirmed); no new dedicated CTR prediction model found in this snapshot; top-lab explicit affiliations limited by metadata.
+
+## [2026-12-29] synthesis | tech-report-digest (2026-12-29)
+- Report: `wiki/synthesis/2026-12-29/tech-report-digest.md` — LLM 技术报告速览 — 2026-12-29（增量复核 2026-12-28→29；基线 `wiki/synthesis/2026-12-28/tech-report-digest.md`）。
+- Method: `websearch` 不可用（cancelled）→ `webfetch/curl` 直接核验官方新闻/博客/API 更新页/HF 模型卡 + arXiv Export API。核验：Anthropic news/Opus5.6+Sonnet5.6/system card/alignment reports、OpenAI news/GPT-6.2 Cyber/system card、DeepMind Gemini Titanium 博客+安全报告 PDF、Mistral 5 博客+HF、Zhipu GLM-5.4 研究页、StepFun Step 5 Preview 博客、Kimi K3.2 Flash 博客、DeepSeek 更新日志、NVIDIA HF（Dory2.0/Cascade-3）/research 页、InternLM HF、ByteDance Seed 研究页、Qwen/01.AI/Baichuan/Azure/Apple/AWS Nova 页面；超时/不可达：x.ai/news、ai.meta.com/blog、mistral.ai/news（首次超时后改用已知页面/HF）、platform.stepfun.ai/blog（首次超时后重试成功）。arXiv `submittedDate:[202612260000 TO 202612292359]` + `technical report`/`system card` 查询返回空结果；近期 cs.CL technical report 列表最新可见仍 2026-12-24 附近（索引滞后可能）。
+- Result: **未确认 19 家目标机构在 2026-12-26→29 窗口新增一手旗舰 Tech Report/System Card/Model Card 首发**。报告汇总最新可验证材料（含中英文标题/机构/模型系列/日期/核心参数/主要创新点/链接，未公开项标注）：Anthropic Claude Opus 5.6/Sonnet 5.6 System Card + 对齐双技术报告（2026-12-21）、OpenAI GPT-6.2 Cyber System Card（2026-12-21）、DeepMind Gemini Titanium（2026-12-16）+ Safety & Security Report、Mistral 5 Flash/Nano（2026-12-17）、Kimi K3.2 Flash（2026-12-22）、NVIDIA Cascade-3-30B-A3B（2026-12-18，报告待发）/Dory2.0-4B（2026-12-22，arXiv:2610.12582）、Zhipu GLM-5.4 Loop Transformer（2026-11-22）、InternLM Sage-NCP-Preview-9B（HF 2026-12-22~24，arXiv:2609.10715）、StepFun Step 5 Preview（2026-10-15）。
+- Updated: `wiki/index.md`（Sources + Synthesis 新增 2026-12-29 tech-report-digest 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-29/tech-report-digest.md`.
+- Contradictions/flags: 本窗口无新增首发；部分官网超时/不可达（Meta/xAI/Mistral news 首次）；参数/训练数据多未公开已逐条标注；指标均厂商/作者自报未独立复现；arXiv 结果可能受索引滞后影响。无 `raw/` 改动。
