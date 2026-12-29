@@ -11488,3 +11488,12 @@
 - Updated: `wiki/index.md`（Sources 表首行 + Synthesis 表首行新增 2026-12-28 tech-report-digest 条目）, `wiki/log.md`（本条）。
 - New pages: `wiki/synthesis/2026-12-28/tech-report-digest.md`.
 - Contradictions/flags: **新 arXiv 首发技术报告 = 0**（`technical report` Dec 17→28 = 47 篇无 19 家首方；`system card` = 0；Dory2.0/Sage-NCP 论文为 10 月/9 月窗口前提交；Cascade-3 技术报告官方称即将发布未发布）。**Gemini Helium 日期冲突**：RSS 2026-12-08 vs 页面正文头 Dec 18, 2026，双标注不裁决；Titanium/Live 均为 12-16 UTC，晚于上一期 12-16 10:45 CST 核验点故未收录。参数/训练数据未公开者已逐条标注（Claude 5.6、GPT-6.2 Cyber、Kimi K3.2 Flash、Titanium/Live/Helium 等）；指标均为厂商自报，未独立复现；无 `raw/` 改动。提交时仅暂存本任务 3 个文件（并行 sibling 任务的 arxiv-daily/game-rl-daily 未完成改动未纳入本次提交）。
+
+## [2026-12-29] synthesis | Conference Digest — Top Conferences/Labs (arXiv API snapshot)
+- Summary: wiki/synthesis/2026-12-29/conference-digest.md
+- Scope: arXiv API submittedDate-desc queries for ICLR/KDD/WWW/AAAI/NeurIPS/ICML/CVPR/ACL/EMNLP/SIGIR/CIKM/RecSys-tagged papers + AI/LLM/agent/recommendation/advertising/CTR/games/code-agent/generative/sequential/benchmark topics (websearch unavailable; no official conference accepted/best-paper lists scraped).
+- Featured: 34+ papers with bilingual titles, authors, venue tags/comments, abstracts, innovations, comparisons/results (author-reported), arXiv links. Highlights include Kuaishou/CityU S2T-PO+HRPO (generative rec credit assignment, KDD-tagged, production A/B), AIRA PLA title system, AdKDD RTB dispatch, CTR-relative auction calibration, LARS-NTB/GenGR/PMFlow/CVGR2/SIGER/GenAIR/OMEGA/DG-HCA, 3DGameAgentBench/Repair-the-Repair/Solo-or-Spawn/AutoSE, WorldShop/SpecAhead/3DProgramWorld, TELL/HyLin/CaPPO/ConvT3.
+- Updated: wiki/index.md (added Sources entry for conference-digest 2026-12-29)
+- New pages: wiki/synthesis/2026-12-29/conference-digest.md
+- Contradictions: none
+- Gaps: websearch unavailable; conference official lists not scraped; many affiliations not exposed in arXiv API metadata (marked unconfirmed); no new dedicated CTR prediction model found in this snapshot; top-lab explicit affiliations limited by metadata.
