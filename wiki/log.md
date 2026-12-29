@@ -11505,3 +11505,11 @@
 - Updated: `wiki/index.md`（Sources + Synthesis 新增 2026-12-29 tech-report-digest 条目）, `wiki/log.md`（本条）。
 - New pages: `wiki/synthesis/2026-12-29/tech-report-digest.md`.
 - Contradictions/flags: 本窗口无新增首发；部分官网超时/不可达（Meta/xAI/Mistral news 首次）；参数/训练数据多未公开已逐条标注；指标均厂商/作者自报未独立复现；arXiv 结果可能受索引滞后影响。无 `raw/` 改动。
+
+## [2026-12-29] synthesis | investment-daily (2026-12-29)
+- Report: `wiki/synthesis/2026-12-29/investment-daily.md` — 投资日报 2026-12-29：全球科技与 AI 板块热点（美股/港股/A股/中概股/新能源）。
+- Method: `websearch` 工具不可用（请求被取消）→ 使用 Google News RSS（US/HK/A股/中概EV/US market today 查询）+ Yahoo Finance Chart API 行情快照（Mag 7、AI/半导体、港股科技、A股AI链、中概ADR/新能源共40+标的）交叉整理；RSS 存在旧闻混入/时滞，行情为接口最近可得报价（非正式收盘），已在报告中标注。
+- Coverage: 美股 Mag 7 + AI/半导体（NVDA/MSFT/AAPL/GOOGL/AMZN/META/TSLA/AVGO/AMD/TSM/PLTR/ORCL/CRM/SNOW）；港股科技（0700/9988/3690/1810/9888/9999/1024/0981/0960/0020）；A股 AI/算力（寒武纪/中芯国际A/海光/曙光/科大讯飞/中际旭创/新易盛/海康/浪潮/宁德/比亚迪/隆基/阳光电源）；中概 ADR/EV（BABA/PDD/JD/BIDU/NIO/XPEV/LI/BILI/TME/BEKE）；AI 主题（capex回报审视、芯片出口地缘、光模块、自动驾驶、Agent应用）。
+- Updated: `wiki/index.md`（Sources + Synthesis 新增 2026-12-29 investment-daily 条目）, `wiki/log.md`（本条）。
+- New pages: `wiki/synthesis/2026-12-29/investment-daily.md`.
+- Contradictions/flags: 无新增源文档矛盾；数据为快照/线索级，部分 RSS 为旧闻索引噪声（已标注）；行情非投资建议。
