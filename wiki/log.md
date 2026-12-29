@@ -11513,3 +11513,11 @@
 - Updated: `wiki/index.md`（Sources + Synthesis 新增 2026-12-29 investment-daily 条目）, `wiki/log.md`（本条）。
 - New pages: `wiki/synthesis/2026-12-29/investment-daily.md`.
 - Contradictions/flags: 无新增源文档矛盾；数据为快照/线索级，部分 RSS 为旧闻索引噪声（已标注）；行情非投资建议。
+
+## [2026-12-29] synthesis | game-rl-daily (2026-12-29)
+- Report: `wiki/synthesis/2026-12-29/game-rl-daily.md` — Game RL & Game AI Bot daily digest (arXiv-first; `websearch` unavailable).
+- Method: arXiv Export API 13 queries (game RL, multi-agent/self-play, LLM game agent/NPC, foundation/generalist game model, PCG RL/LLM, game benchmark, world model for games, imitation/inverse RL, model-based RL) sorted by submittedDate desc; deduped to ~300 unique IDs; selected recent game-relevant papers not already in 2026-12-08/09 game digests. PDF p.1 (PyMuPDF) used for affiliation hints; temp files under `/private/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/game-rl-daily-2026-12-29/` (removed after use).
+- Featured (18): RoPlay `2612.29176` (Roblox, imitation at 1M hrs/16 experiences), CoGrow `2612.18192` (PKU/BIGAI), Minecraft-CoT `2612.36183`, CardKS `2612.18124` (Kingsoft/Seayoo+ECNU/WHU/HIT-SZ), FPDou `2612.39450` (fictitious play DouDizhu), Penelope Chess `2612.41516`, A Lesson Is a Hypothesis `2612.36782` (Tsinghua/UCAS; AAMAS 2027 Findings), DONK `2612.17162` (NUS/CUHK), W$^4$Mem `2612.35621` (ICLR 2027), Cloning Atari Worlds/CLAWS `2612.13841` (UC Davis), ReWARD `2612.17732` (GIST/NYU; AAAI 2027), RSIGames-PlayBench `2612.17023`, 3DGameAgentBench `2612.41291` (↺ cross-listed same day), Pot of Gold `2612.15047` (Southampton/Luffy AI/Anyscale), Balanced Population Evolution `2612.14348` (robot soccer), non-visual ego-centric predictive WM for RoboCup `2612.13376` (CNR-ISTC+), reservoir computing Super Mario World `2612.21265`, Playing the Long Game adversarial self-play `2612.23707`.
+- Updated: `wiki/index.md` (Sources + Synthesis rows added), `wiki/log.md` (this entry).
+- New pages: `wiki/synthesis/2026-12-29/game-rl-daily.md`.
+- Contradictions/flags: no fresh StarCraft II/Dota 2/3D-FPS RL paper in top recent window; PBT/open-ended thin; arXiv metadata lacks affiliations for several papers (PDF p.1 used where possible); metrics author-reported, not independently reproduced. Cross-listed 3DGameAgentBench already noted in same-day arXiv daily/check logs.
