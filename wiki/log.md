@@ -11521,3 +11521,36 @@
 - Updated: `wiki/index.md` (Sources + Synthesis rows added), `wiki/log.md` (this entry).
 - New pages: `wiki/synthesis/2026-12-29/game-rl-daily.md`.
 - Contradictions/flags: no fresh StarCraft II/Dota 2/3D-FPS RL paper in top recent window; PBT/open-ended thin; arXiv metadata lacks affiliations for several papers (PDF p.1 used where possible); metrics author-reported, not independently reproduced. Cross-listed 3DGameAgentBench already noted in same-day arXiv daily/check logs.
+
+## [2026-12-29] synthesis | wq101-alpha-daily (2026-12-29)
+- Summary: wiki/synthesis/2026-12-29/wq101-alpha-daily.md — WorldQuant 101 Alpha factor-based US equity screen (Top 20).
+- Method: `websearch` unavailable and direct Yahoo/StockAnalysis/Stooq fetch blocked/rate-limited; used `yfinance` (auto_adjusted, 6mo daily) for 167 large/mid-cap tickers (142 passed liquidity filter: 20d avg dollar volume > $500M). Computed proxy factors for Alpha#1/#6/#53/#12/#41/#19 and a stability proxy for #30, plus momentum/trend/RSI/volatility penalties; cross-sectional percentile composite mapped to 1-10. Market snapshot (2026-12-28 close): SPY 738.58 (-0.22%), QQQ 678.67 (-0.32%), DIA 504.08 (-0.09%), IWM 267.21 (-0.32%), VIX 15.43 (+4.12%), ^TNX 5.04%.
+- Top 20: CEG, HCA, WELL, VZ, CSCO, T, PANW, VLO, IBM, LMT, AMZN, ISRG, RTX, DIS, SCHW, BRK-B, PLD, ABT, REGN, TMUS (quality momentum / trend + reversal-confirmation + controlled volatility; tech+comms concentration and some RSI>70 noted as risks).
+- Updated: wiki/index.md (Sources + Synthesis entries added), wiki/log.md
+- New pages: wiki/synthesis/2026-12-29/wq101-alpha-daily.md
+- Contradictions / flags: Alpha#30/#41/#19 are proxy implementations (not WQ formula-level backtest); single-day snapshot; yfinance data may have adjustment/delay quirks; no fundamentals deep-dive beyond sector/name/mcap from yfinance; not investment advice.
+
+## [2026-12-30] synthesis | arxiv-daily (2026-12-30)
+- Report: `wiki/synthesis/2026-12-30/arxiv-daily.md` — arXiv daily scan for AI/LLM/recommendation/advertising/sequential modeling/CTR/games.
+- Method: `websearch` unavailable (cancelled); used `webfetch` on arXiv recent listings (`cs.LG`, `cs.IR`, `cs.AI`) and fetched selected paper abstract pages for details. Temporary fetch workspace created under `/private/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/arxiv_tmp` and removed after use.
+- Featured (10): SGBC `2612.44833` (auto-bidding Stackelberg bidding+charge correction), BADGER `2612.44000` (real-time item filtering for generative recommendation), DriftSID-Bench `2612.42339` (causal SID drift/cold-start/serving benchmark), GR-MARC `2612.41843` (long-term short-video retention), AMScale-D `2612.41739` (Tencent advertising distillation; +0.6-4.3% GMV online A/B, author-reported), Context-aware ad image gen `2612.44931` (ContextAd), CoDiA `2612.44930` (multimodal ad generation), GameLoop `2612.44595` (real-time visual game control), Adaptive LLM Cascades `2612.45373`, RL for Diffusion LLMs via Energy-Based Gibbs Alignment `2612.45238`.
+- Updated: `wiki/index.md` (Sources entry added), `wiki/log.md` (this entry).
+- New pages: `wiki/synthesis/2026-12-30/arxiv-daily.md`.
+- Contradictions/flags: affiliations mostly not listed on arXiv abstract pages (marked as not listed); some entries summarized from listing metadata where full abstract fetch was not needed; metrics are author-reported; no raw source files ingested.
+
+## [2026-12-30] synthesis | arxiv-ai-search (2026-12-30)
+- Report: `wiki/synthesis/2026-12-30/arxiv-ai-search.md` — arXiv AI search snapshot (AI/LLMs/recommendation/advertising/sequential modeling/CTR/games).
+- Method: `websearch` unavailable (cancelled). Queried arXiv Export API (`export.arxiv.org`) with `submittedDate` desc: `cat:cs.CL OR cat:cs.AI OR cat:cs.LG` (20), recommendation+sequential/CTR/advertising (15), game+agent/RL/LLM (10), plus targeted CTR/advertising queries. Parsed Atom XML via Python; fetched selected abs pages for title/comments metadata.
+- Featured (18): LexA `2612.45385` (CPU-backed lexical adapter), DSparse `2612.45354` (KV retrieval for parallel speculative decoding), X0R `2612.45945` (high-LR stabilization), PACA `2612.45380` (SFT acceptance-vs-correctness audit), RL Can Be Unscrambled `2612.45376`, Adaptive LLM Cascades `2612.45373`; UniMixer-V2 `2612.34300v3`, S2T-PO `2612.35210`, DNA `2611.25659`, X-split Argus `2611.24283`, CoDiA `2612.44930`, ContextAd `2612.44931`, AIRA `2612.19625`; RelShield `2612.45692`, LoL-GPT `2612.45128`, GATOR `2612.45603`, Reelvolve `2612.45391`. 
+- Updated: `wiki/index.md` (Sources row added), `wiki/log.md` (this entry).
+- New pages: `wiki/synthesis/2026-12-30/arxiv-ai-search.md`.
+- Contradictions/flags: arXiv API/abs metadata did not expose structured author affiliations for selected entries (marked "not listed on arXiv / see paper"); metrics author-reported; no raw source files ingested. Temporary arXiv XML/JSON/meta files under `/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/` removed after use.
+
+## [2026-12-30] synthesis | arxiv-paper-check (AI/CTR, 2026-12-30)
+- Summary: wiki/synthesis/2026-12-30/arxiv-paper-check.md
+- Method: arXiv Export API (submittedDate desc) checked cs.AI/cs.LG/cs.IR + CTR/ads/recsys keyword queries; selected 9 relevant papers from freshest visible window (2026-12-29 cs.AI / 2026-12-28 cs.LG/cs.IR/CTR keywords). No 2026-12-30 submissions visible at query time (indexing lag). Abstract/metadata only; affiliations not in API metadata used.
+- Highlights: ContextAd `2612.44931` (competitive-context search ad image generation), CoDiA `2612.44930` (cooperative diffusion+AR multimodal ad image-title, CTR-oriented), GR-MARC `2612.41843` (group-robust long-term retention reward calibration), Adaptive LLM Cascades `2612.45373`, RL Can Be Unscrambled `2612.45376` (RL reward audit from checkpoints), Constant Share `2612.45343` (compute-optimal recursive self-improvement), HindsightEdit/ForesightEdit `2612.45929` (small-LM self-editing with trial forward passes), LRR `2612.45942` (late-layer guardrail repair), ClaimPilot `2612.45895` (agentic auditable claims anomaly investigation).
+- CTR/ads: fresh ad-creative/search-ad generation hits present (`2612.44931`, `2612.44930`); no dedicated CTR click-through prediction/ranking model found in fresh keyword window.
+- Updated: wiki/index.md (Sources + Synthesis entries), wiki/log.md
+- New pages: wiki/synthesis/2026-12-30/arxiv-paper-check.md
+- Contradictions / flags: arXiv indexing lag means "last 24h" interpreted by visible API dates; abstract-only screen; author-reported metrics.
