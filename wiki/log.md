@@ -11530,6 +11530,13 @@
 - New pages: wiki/synthesis/2026-12-29/wq101-alpha-daily.md
 - Contradictions / flags: Alpha#30/#41/#19 are proxy implementations (not WQ formula-level backtest); single-day snapshot; yfinance data may have adjustment/delay quirks; no fundamentals deep-dive beyond sector/name/mcap from yfinance; not investment advice.
 
+## [2026-12-30] synthesis | casual-game-charts-daily (2026-12-30, 严格 1 日 Δ + 日/周/月下载榜)
+- Summary: Apple iTunes RSS 16 张榜 / 380 条（updated 2026-12-29 18:31–18:33 PT = 2026-12-30 09:31 CST，UTF-8 无 BOM，含 icon/storeUrl）；与 2026-12-29 快照对比得到严格 1 日 Δ。报告含固定章节、icon + App Store 链接、IAA/IAP 徽章、📥 下载量证据表与 §6 日/周/月下载量 Top 榜。
+- Findings: US 免费 Top3 连续稳定（Tidy Room!/Meowdoku!/Sort Streak）；Vita Mahjong ▲3 至#4、Township ▲3 至#10、Top Lords ▲5 新进#20；Slice Away!/Meta Horizon/Light Wars AR 跌出 Top20。畅销前 9 名零变动；Last War:Survival ▲17 至#13（最大升幅）、Free Fire ▼5 至#15，Coin Master ▼3 至#20；DRAGON BALL Z DOKKAN BATTLE 跌出。免费 Top50∩畅销 Top50=14。§6 日榜=US/CN 免费 Top10 代理+Δ；周榜=未取得公开周度绝对值（给 4 点快照波动）；月榜=Sensor Tower 2026-11 全球下载 Top10（Free Fire#1/Block Blast!#2/ROBLOX#3/PUBG MOBILE#4/Bus Fever Party!#5，单款绝对量未公开；全球下载 34.7 亿 −4.5% MoM，收入 $6.0B −3.8% MoM）。
+- Updated: wiki/synthesis/2026-12-30/casual-game-charts-daily.md, wiki/synthesis/2026-12-30/casual-charts-snapshot.json, wiki/index.md（替换 casual-game-charts-daily 条目指向 2026-12-30）, wiki/log.md
+- New pages: wiki/synthesis/2026-12-30/casual-game-charts-daily.md, wiki/synthesis/2026-12-30/casual-charts-snapshot.json
+- Contradictions / flags: 下载量计数仅 2 款已证实（Meowdoku ~70M / 11月12.0M −24.5%；Amaze GO! 114.1M）+ 5 款月度排名证据；Google Play webfetch 不可解析、未取得；周下载绝对榜未取得；月榜 6-10 未逐名取证；多数 IAA/IAP 为 tentative。
+
 ## [2026-12-30] synthesis | arxiv-daily (2026-12-30)
 - Report: `wiki/synthesis/2026-12-30/arxiv-daily.md` — arXiv daily scan for AI/LLM/recommendation/advertising/sequential modeling/CTR/games.
 - Method: `websearch` unavailable (cancelled); used `webfetch` on arXiv recent listings (`cs.LG`, `cs.IR`, `cs.AI`) and fetched selected paper abstract pages for details. Temporary fetch workspace created under `/private/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/arxiv_tmp` and removed after use.
