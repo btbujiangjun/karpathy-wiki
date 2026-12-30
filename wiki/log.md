@@ -11568,3 +11568,11 @@
 - Gaps/flags: websearch unavailable (no official conference accepted/best-paper lists scraped); arXiv API freshest visible ~2026-12-29 (indexing lag, no 2026-12-30 visible). No new dedicated CTR prediction architecture found in fresh window. Affiliations not structured in arXiv API for many entries (marked “需核验 PDF 首页”); metrics author-reported, not independently reproduced. No raw/ files modified.
 - Updated: wiki/index.md (Synthesis row added), wiki/log.md (this entry)
 - New pages: wiki/synthesis/2026-12-30/conference-digest.md
+
+## [2026-12-30] synthesis | investment-daily (2026-12-30)
+- Report: `wiki/synthesis/2026-12-30/investment-daily.md` — 投资日报 2026-12-30：全球科技与 AI 板块热点（美股/港股/A股/中概股/新能源）。
+- Method: `websearch` unavailable ("Web search cancelled"). Collected market snapshots via Tencent quotes (`qt.gtimg.cn`) for US indices/Mag7/AI semis/infra, HK tech/EV, A-share AI/compute/optical/semicap/new energy, and China ADRs/EV ADRs; also attempted Yahoo Finance chart API (many SSL/handshake failures) and Stooq (not found endpoints) so final numbers use Tencent snapshot. News/RSS attempts (Google News RSS) returned stale/noisy results and were not used as confirmed event facts; event/catalyst cells are marked as "待核实主题/观察点".
+- Coverage: US (AAPL/MSFT/NVDA/GOOGL/AMZN/META/TSLA/AVGO/AMD/TSM/PLTR/ORCL/CRM/SNOW/MU/INTC/ARM/ANET/DELL/SMCI + indices), HK (0700/9988/3690/1810/9888/9999/1024/0981/0020/1211/2015/9868 + HSI/HSTECH), A-share (688256/688041/603019/300308/300502/688981/002371/688012/000977/002230/601360/300750/300274/601012/002594/688111 + SH/SZ/ChiNext), China ADR/EV (BABA/PDD/JD/BIDU/NTES/BEKE/TCOM/BILI/BZ/RLX/TME/LI/XPEV/NIO).
+- Updated: `wiki/index.md` (Sources + Synthesis rows added for 2026-12-30 investment-daily), `wiki/log.md` (this entry).
+- New pages: `wiki/synthesis/2026-12-30/investment-daily.md`.
+- Contradictions/flags: no 2026-12-30 event verification due to websearch unavailability; Tencent US index fields show formatting/scale oddities (used directional note only); prices are snapshots (US/ADR prior close snapshot, HK/A intraday) and not investment advice.
