@@ -11632,3 +11632,12 @@
 - Updated: `wiki/index.md`（Sources + Synthesis 新增 2026-12-31 investment-daily 行）, `wiki/log.md`（本条）
 - New pages: `wiki/synthesis/2026-12-31/investment-daily.md`
 - Contradictions/flags: 无法核验 RSS 事件细节（如 Broadcom-Oracle 融资传闻、Tesla 门把手调查规模）；ZK 价格缺失；非实时盘口；不构成投资建议。未修改 raw/。
+
+## [2026-12-31] synthesis | game-rl-daily (Game RL & Game AI Bot, 2026-12-31)
+- Summary: `wiki/synthesis/2026-12-31/game-rl-daily.md`
+- Method: arXiv Export API (`sortBy=submittedDate`) 13 targeted queries (game RL, LLM game agent, Atari/StarCraft/Dota/Minecraft/NetHack RL, self-play/multi-agent, foundation/generalist game agent, PCG/level generation, game benchmark, world model, imitation learning, NPC, open-ended/PBT, model-based RL); ~400 unique IDs after dedupe. `websearch` unavailable (cancelled) so report is arXiv API + selected PDF front-matter verification only. No `raw/` changes.
+- Window/freshness: freshest clearly game-specific sampled items clustered 2026-12-23~27 (plus relevant 2026-12-10~17). Dec 28-31 game-specific API-visible hits were sparse/noisy; strict 24h game-only yield would be thin.
+- Picks (16; 4 new-to-wiki + 12 cross-listed ↺): GG Agents `2612.43281` (Princeton/Hamburg/ETH/CMU/JHU-NYU/Google DeepMind; 100 private real-time games, continual-learning keyboard/mouse benchmark), GMAtari `2612.29626` (Keen Technologies; standardized Atari harness, reward/min), TFM-as-Policy `2612.21758` (Nanjing U; tabular FM in-context System-1 policy, Atari eval), FlashAdventure `2509.01052` (EMNLP 2025; 34 Flash adventure games, full-story-arc/clue memory). Cross-listed: Xatu `2612.20094`, Two Birds One Token `2612.46165`, MAS-World `2612.46738`, Self-Taught Policy Improvement `2612.38204`, DONK `2612.17162`, FANE `2611.37049`, Pot of Gold `2612.15047`, ReWARD `2612.17732`, OpenGuanDan `2602.00676`, Gamer `2611.18397`, NPCBank `2612.28679`, PluribusBench `2612.29306`.
+- Gaps/flags: no fresh StarCraft/Dota/NetHack/Go/poker-RL breakthrough papers in sampled window; no major game-studio deployment paper (industry-affiliated labs present: Tencent/miHoYo/Keen/Roblox-adjacent prior). Affiliations from PDF front matter where fetched; metrics author-reported; no independent reproduction.
+- Updated: `wiki/index.md` (Sources row added), `wiki/log.md`
+- New pages: `wiki/synthesis/2026-12-31/game-rl-daily.md`
