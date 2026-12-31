@@ -11623,3 +11623,12 @@
 - Updated: `wiki/index.md` (Synthesis + Sources context already covered by same-day entries; added conference-digest synthesis row), `wiki/log.md`
 - New pages: `wiki/synthesis/2026-12-31/conference-digest.md`
 - Contradictions: none. Caution: some venue tags are "Accepted..." comments on arXiv (author-supplied) — treat as provisional until proceedings/official program confirms.
+
+## [2026-12-31] synthesis | investment-daily (2026-12-31)
+- Report: `wiki/synthesis/2026-12-31/investment-daily.md` — 投资日报 2026-12-31：全球科技与 AI 板块热点（美股/港股/A股/中概股/新能源/AI）。
+- Method: `websearch` unavailable（Web search cancelled）。行情快照通过 Yahoo Finance chart API (`query1.finance.yahoo.com/v8/finance/chart/{symbol}`) 获取；美股/ADR 为 2026-12-30 21:00:00 UTC（美东收盘附近）快照，港股/A股为最近交易时段快照。新闻线索通过 Yahoo Finance RSS (`feeds.finance.yahoo.com`) 抓取标题（NVDA/AAPL/MSFT/TSLA/BABA/AMD/AVGO/MU/ARM 等），未做全文逐条核验，事件标注为观察/线索。
+- Coverage: 美股 Mag 7（AAPL/MSFT/NVDA/GOOGL/AMZN/META/TSLA）+ AI/半导体/软件（AMD/AVGO/TSM/PLTR/ORCL/SNOW/CRM/ARM/MU/MRVL/QCOM/INTC/SMCI）；港股（0700/9988/3690/1810/9888/9999/1024/0981/0992/0020/1211）；A股（002230/000977/603019/688981/300274/601012/002415/002371/688041/688256/300308/300502/300750）；中概ADR/新能源（BABA/PDD/JD/BIDU/BEKE/TCOM/YMM/BZ/RLX/TME/BILI/LI/XPEV/NIO/ZK缺失/BYDDF）。
+- Highlights (snapshot): NASDAQ -0.83%；NVDA -2.46%/META -2.34%/AAPL -1.00% 回调，MSFT +0.07% 抗跌，TSLA +0.86%/PLTR +2.10% 逆势；港股小米 +1.66%/美团 +0.50%/比亚迪H +0.51%，百度H -2.66%；A股科大讯飞 +4.50%/浪潮信息 +3.00% 领涨，光模块/AI芯片回调（中际旭创 -1.91%/寒武纪 -1.40%）；中概 BILI +4.04%、BYDDF +2.61%。
+- Updated: `wiki/index.md`（Sources + Synthesis 新增 2026-12-31 investment-daily 行）, `wiki/log.md`（本条）
+- New pages: `wiki/synthesis/2026-12-31/investment-daily.md`
+- Contradictions/flags: 无法核验 RSS 事件细节（如 Broadcom-Oracle 融资传闻、Tesla 门把手调查规模）；ZK 价格缺失；非实时盘口；不构成投资建议。未修改 raw/。
