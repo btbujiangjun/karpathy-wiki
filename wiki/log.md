@@ -11650,3 +11650,12 @@
 - Updated: `wiki/index.md`（Sources 增加 2026-12-31 wq101-alpha-daily 条目）, `wiki/log.md`
 - New pages: `wiki/synthesis/2026-12-31/wq101-alpha-daily.md`
 - Contradictions / flags: 无新闻面核验（websearch 不可用）；因子为代理非官方回测；PLD 的 #53 因分母效应数值偏极端（已在报告标注）；不构成投资建议。
+
+## [2026-12-31] synthesis | wq101-alpha-daily (2026-12-31)
+- Report: `wiki/synthesis/2026-12-31/wq101-alpha-daily.md` — WorldQuant 101 Alpha 美股 Top 20 精选（数据基准 2026-12-30 周二收盘）。
+- Method: `websearch` unavailable（Web search cancelled），未做当日新闻/事件逐条核验。使用 yfinance 下载 150 只大中盘美股（覆盖主要板块，市值>$10B）2025-04-15~2026-12-31 复权日线；按 20 日平均成交额 ≥ $300M 过滤后 147 只入选池。按用户指定因子计算横截面百分位：Alpha#1（Delay(close,1) 与 close 10 日相关）、Alpha#6（open-volume 10 日相关）、Alpha#53（9 日收盘位置反转）、Alpha#12（量价背离 sign(delta(volume,1))*-delta(close,1)）、Alpha#41（sqrt(high*low)-20日VWAP，取略高于 VWAP 的甜点距离代理）、Alpha#19（-(stddev(|close-open|,5)+close-open+corr(close,open,10)) 代理）、Alpha#30（低波动+低量能放大×振幅 代理）；再叠加 20 日动量、MA20/MA50 趋势、RSI/高波动风险惩罚，合成 1-10 分。
+- Market snapshot (2026-12-30 close): SPY 729.61 (-0.90%, 5D +0.12%, 20D -0.96%), QQQ 669.63 (-0.75%, 5D +0.07%, 20D +0.12%), DIA 498.80 (-0.99%), IWM 262.45 (-1.55%, 20D -4.36%), VIX 16.82 (+8.17%), ^TNX 5.06% (-0.16%). 板块 20D：XLC +3.59%, XLRE +2.67%, XLV +0.35% 相对抗跌；XLB -4.19%, XLY -2.85%, XLF -2.10% 偏弱。
+- Top 20: ABBV, EQIX, UPS, WELL, AMT, MO, V, MMM, MA, TMUS, TMO, BRK-B, SCHW, PLD, LIN, JPM, VZ, HWM, MCD, META（META 因 5D 回撤/高波动下调至 #20 并标注风险；PEP 因 Alpha#53 分母伪影剔除）。
+- Updated: `wiki/index.md`（Synthesis 新增 2026-12-31 wq101-alpha-daily 行）, `wiki/log.md`（本条）
+- New pages: `wiki/synthesis/2026-12-31/wq101-alpha-daily.md`
+- Contradictions/flags: Alpha#30/#41/#19 为 proxy（非原始公式逐条实现）；PEP #53 数值异常（close-low 分母极小）已人工剔除；未做行业中性化/换手率/交易成本/基本面事件核验；快照非投资建议。
