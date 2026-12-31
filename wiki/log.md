@@ -5,6 +5,13 @@
 > Parse with: `grep "^## \[" wiki/log.md | tail -10`
 
 
+## [2026-12-31] synthesis | casual-game-charts-daily (2026-12-31, 严格 1 日 Δ + 日/周/月下载榜)
+- Summary: Apple iTunes RSS 16 张榜 / 380 条（updated 2026-12-30 18:30 PT = 2026-12-31 09:30 CST，UTF-8 无 BOM，含 icon/storeUrl）；与 2026-12-30 快照对比得到严格 1 日 Δ。报告含固定章节、icon + App Store 链接、IAA/IAP 徽章、📥 下载量证据表与 §6 日/周/月下载量 Top 榜。
+- Findings: US 免费 Top4 稳定（Tidy Room!/Meowdoku!/Sort Streak/Vita Mahjong）；Roblox ▲3 回#5，Magic Tiles 3 ▲4 至#14，Paper.io 2 ▲3 至#13；Bus Fever Party! ▼5 至#20，Shoot & Hide ▼4；免费 Top20 集合不变仅重排。畅销 MONOPOLY GO! ▲1 回#1 / Roblox ▼1 #2；Chess.com ▲4 至#10，Pokemon GO ▲3 至#13，Tidy Room! 新进#19；Last War:Survival ▼4 回落#17，Tasty Travels 跌出。免费 Top50∩畅销 Top50=15。§6 日榜=US/CN 免费 Top10 代理+Δ；周榜=未取得公开周度绝对值（给 5 点快照波动）；月榜=Sensor Tower 2026-11 全球下载 Top10（Free Fire#1/Block Blast!#2/ROBLOX#3/PUBG MOBILE#4/Bus Fever Party!#5，单款绝对量未公开；全球下载 34.7 亿 −4.5% MoM，收入 $6.0B −3.8% MoM）。
+- Updated: wiki/synthesis/2026-12-31/casual-game-charts-daily.md, wiki/synthesis/2026-12-31/casual-charts-snapshot.json, wiki/index.md（替换 casual-game-charts-daily 条目指向 2026-12-31）, wiki/log.md
+- New pages: wiki/synthesis/2026-12-31/casual-game-charts-daily.md, wiki/synthesis/2026-12-31/casual-charts-snapshot.json
+- Contradictions / flags: 下载量计数仅 2 款已证实（Meowdoku ~70M / 11月12.0M −24.5%；Amaze GO! 114.1M）+ 5 款月度排名证据；Google Play webfetch 不可解析、未取得；周下载绝对榜未取得；月榜 6-10 未逐名取证；多数 IAA/IAP 为 tentative。
+
 ## [2026-12-31] ingest | arxiv-paper-check (AI/CTR, 2026-12-31)
 
 - Summary: `wiki/synthesis/2026-12-31/arxiv-paper-check.md`
