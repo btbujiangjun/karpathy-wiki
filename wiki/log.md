@@ -11641,3 +11641,12 @@
 - Gaps/flags: no fresh StarCraft/Dota/NetHack/Go/poker-RL breakthrough papers in sampled window; no major game-studio deployment paper (industry-affiliated labs present: Tencent/miHoYo/Keen/Roblox-adjacent prior). Affiliations from PDF front matter where fetched; metrics author-reported; no independent reproduction.
 - Updated: `wiki/index.md` (Sources row added), `wiki/log.md`
 - New pages: `wiki/synthesis/2026-12-31/game-rl-daily.md`
+
+## [2026-12-31] synthesis | wq101-alpha-daily (WorldQuant 101 Alpha 美股 Top 20, 2026-12-31)
+
+- Summary: `wiki/synthesis/2026-12-31/wq101-alpha-daily.md`
+- Method: `websearch` 不可用（cancelled）→ 用 `yfinance` 拉取 128 只大中盘美股（S&P500/Nasdaq100 常见成分，市值>$10B）9 个月日线，计算 7 个 WorldQuant 101 Alpha 代理因子并做横截面百分位加权合成（1-10 分）。因子：#1 `corr(delay(close,1),close,10)` 动量持续、#6 `corr(open,volume,10)` 量价相关、#53 `-delta(((close-low)-(high-close))/(close-low),9)` 收盘位置反转、#30 量价结构 proxy、#12 `sign(delta(volume,1))*(-delta(close,1))` 量价背离/积累、#41 `(sqrt(high*low)-vwap10)/vwap10` VWAP 偏离、#19 均值回复 proxy。市场快照：S&P 500 7331.44 (-0.84%) / Nasdaq 24729.82 (-0.83%) / Dow 49962.51 (-0.98%) / VIX 16.82 (+8.17%)，数据基准 2026-12-30 收盘。
+- Top 20: TGT, LRCX, CRM, AMT, ADBE, BKNG, NKE, AMD, INTU, QCOM, META, PG, TXN, ORCL, AMAT, FCX, NVDA, MS, PLD, NEM（科技 10/20；回撤到 VWAP + 趋势未破/反转修复为主线）。
+- Updated: `wiki/index.md`（Sources 增加 2026-12-31 wq101-alpha-daily 条目）, `wiki/log.md`
+- New pages: `wiki/synthesis/2026-12-31/wq101-alpha-daily.md`
+- Contradictions / flags: 无新闻面核验（websearch 不可用）；因子为代理非官方回测；PLD 的 #53 因分母效应数值偏极端（已在报告标注）；不构成投资建议。
