@@ -11611,3 +11611,15 @@
 - Updated: `wiki/index.md` (Sources + Synthesis rows), `wiki/log.md` (this entry).
 - New pages: `wiki/synthesis/2026-12-31/arxiv-ai-search.md`.
 - Flags: AMScale-D affiliation inferred from paper text (© 2026 Tencent + Tencent Ads experiments); X-split ARGUS and SAGA do not disclose affiliations in PDF front matter; all quantitative results are author-reported; no raw files modified.
+
+## [2026-12-31] synthesis | conference-digest (Top Conferences/Labs, 2026-12-31)
+
+- Summary: `wiki/synthesis/2026-12-31/conference-digest.md`
+- Scope: arXiv API snapshot (2026-12-31, submittedDate desc) across cs.AI/LG/CL/IR/CV/DB/RO + venue/lab keyword probes (ICLR/ICML/AAAI/KDD/WWW/CVPR/NeurIPS/RecSys/SIGIR/ACL/EMNLP; Google DeepMind/OpenAI/Meta AI/Microsoft Research/ByteDance/Alibaba/Tencent/Kuaishou/Baidu/NVIDIA/Anthropic/Apple/Amazon/Netflix). `websearch` unavailable — no official accepted/best-paper lists scraped; venue status only from arXiv comment/journal_ref metadata.
+- Visibility/indexing: freshest visible = 2026-12-30 (cs.AI/LG/CL) / 2026-12-29 (cs.IR); no 2026-12-31 submissions visible (likely arXiv indexing lag).
+- Featured (28, author-reported, abstract/API metadata): Generative rec/seq — S2T-PO `2612.35210` (KDD 2027 comment; Kuaishou 7-day A/B adv value +2.56%/+9.36%, full deploy >300M ad retrieval/day), HRPO `2608.00750` (KDD 2026 Research Track), GR-MARC `2612.41843`, UniMixer-V2 `2612.34300`, CURE `2612.04785` (NeurIPS 2026). Ads/CTR/auction/creative — AMScale-D `2612.41739` (Tencent Ads pCVR distillation; 5 prod scenarios +0.6-4.3% GMV), CoDiA `2612.44930` (AAAI 2027), ContextAd `2612.44931` (AAAI 2027), AdMuse Image `2612.42008` (CTR-reward dual-loop), AIRA `2612.19625`, Beyond Pointwise Calibration `2612.05056`, DNA `2611.25659`, X-split Argus `2611.24283`. LLM/agents — SQLAct `2612.47759` (WebArena/WebChoreArena +5.2pp, 2.5-3x faster, 1/5 cost), CIVER `2610.36010` (WWW 2026), EchoCUA `2612.47105`, silent-tool-failure audit `2612.47719`; CaPPO `2612.08568` (ICLR 2026), TELL `2612.41959` (ICLR 2027), ConvT3 `2612.38631` (ICLR 2026). CVPR/games — SpeeDiff `2610.36419` (CVPR 2026), RoSAMDepth `2610.38587` (CVPR 2026), pose-graph scene coord `2610.35501` (CVPR 2026 Highlight), draughts solved `2612.47009` (Lean-certificate claim).
+- CTR/ads note: fresh CTR signal concentrated in ad-creative generation and auction-evaluation; dedicated CTR ranking architectures in window skew older (DNA/X-split Argus). No new CTR model claimed as breakthrough beyond cited evidence.
+- Gaps: no official conference accepted/best-paper lists (websearch unavailable); affiliations mostly not in arXiv API metadata (marked unverified / verify PDF); no PDF-deep table extraction; metrics author-reported.
+- Updated: `wiki/index.md` (Synthesis + Sources context already covered by same-day entries; added conference-digest synthesis row), `wiki/log.md`
+- New pages: `wiki/synthesis/2026-12-31/conference-digest.md`
+- Contradictions: none. Caution: some venue tags are "Accepted..." comments on arXiv (author-supplied) — treat as provisional until proceedings/official program confirms.
