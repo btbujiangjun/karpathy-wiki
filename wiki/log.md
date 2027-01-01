@@ -11693,3 +11693,12 @@
 - Updated: wiki/index.md（Sources 新增 2027-01-01 tech-report-digest 条目）, wiki/log.md（本条）
 - New pages: wiki/synthesis/2027-01-01/tech-report-digest.md
 - Contradictions / flags: 无新增一手报告窗口；多家参数/训练数据/上下文未公开已逐条标注；Meta/xAI/ByteDance/部分厂商官网本次证据有限（需下次复核）；所有指标为厂商/作者自报，未独立复现。
+
+## [2027-01-01] synthesis | investment-daily (2027-01-01)
+- Summary: `wiki/synthesis/2027-01-01/investment-daily.md` — 全球科技与 AI 板块投资热点日报（美股/港股/A股/中概ADR/新能源）。
+- Method: `websearch` 不可用（cancelled）；行情使用 Yahoo Finance chart API 快照（抓取 2027-01-01；美股/ADR 2026-12-31T14:30:00Z，港股/A股 2026-12-31T01:30:00Z，最近可见交易日）+ Google News RSS 线索（过滤明显旧闻噪声）。未读取原文全文，未做独立行情核验。
+- Coverage: Mag 7（AAPL/MSFT/NVDA/GOOGL/AMZN/META/TSLA）、AI链（PLTR/AMD/AVGO/TSM/CRM/ORCL/SNOW/C3.ai）、港股科技（腾讯/阿里/美团/小米/百度/网易/快手/中芯国际/联想/商汤/比亚迪H）、A股AI（寒武纪/海光信息/中科曙光/科大讯飞/中际旭创/新易盛/沪电/中微/海康威视/宁德时代/阳光电源/隆基/比亚迪A）、中概ADR+新能源（BABA/PDD/JD/BIDU/NTES/BEKE/TCOM/YMM/VIPS/BZ/RLX/TME/BILI/LI/XPEV/NIO/ZK）。
+- Highlights (snapshot): 科大讯飞 +5.32%、隆基绿能 +4.69%、中科曙光 +2.76%、阳光电源 +2.35%、BILI +2.89%、LI +2.39%；ORCL -2.10%、Baidu HK -2.83%、AVGO -1.74%、AMD -1.41%、NVDA -1.33%；ZK 行情缺失（Yahoo chart 无 timestamp）。
+- Updated: `wiki/index.md`（Sources 增加 2027-01-01 investment-daily 条目）, `wiki/log.md`
+- New pages: `wiki/synthesis/2027-01-01/investment-daily.md`
+- Contradictions / flags: 新闻存在时效/旧闻噪声；部分 RSS 为 2027 展望类非当日事件；行情为快照非实时、跨市场时区口径不一致；不构成投资建议。
