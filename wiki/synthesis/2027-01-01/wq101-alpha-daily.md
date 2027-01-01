@@ -1,268 +1,105 @@
 ---
-title: WorldQuant 101 Alphas 美股每日选股 (2027-01-01)
+title: WorldQuant 101 Alpha 美股 Top 20 精选 — 2027-01-01
 type: synthesis
 created: 2027-01-01
 updated: 2027-01-01
 sources: []
-tags: [worldquant, 101-alphas, us-equities, quant, stock-selection, momentum, reversal, volatility]
+tags: [wq101-alpha-daily, worldquant, alphas, factor-investing, momentum, reversal, volatility, volume-price, mean-reversion, trend, us-equities, large-cap, daily-digest]
 ---
 
-# WorldQuant 101 Alphas 美股每日选股 (2027-01-01)
+# WorldQuant 101 Alpha 美股 Top 20 精选 — 2027-01-01
 
-## 市场快照
+> **数据基准**：2026-12-31 美股收盘（Yahoo Finance / yfinance 复权日线）。**生成日**：2027-01-01（本地环境）。`websearch` 工具本次不可用（返回 cancelled），未做新闻/事件逐条核验；市场热点基于指数快照与价格/成交量信号推断。因子为 WorldQuant 101 Alpha 思想的**可计算代理**（横截面百分位合成），非官方原始公式回测，也非投资建议。
 
-- **数据时间**：2027-01-01（美股最近交易日收盘数据，Yahoo Finance）
-- **S&P 500 (^GSPC)**：7,265.61，-0.90%（5日回撤，前期高位 7,430 附近回落）
-- **NASDAQ Composite (^IXIC)**：24,493.17，-0.96%（成长/科技板块同步回调）
-- **市场状态**：指数从高位回撤，属于 risk-off/获利了结环境；个股分化加大，量价确认与趋势持续性成为筛选关键。
+## 市场快照（2026-12-31 收盘）
 
-> 注：本报告基于公开行情数据（价格/成交量/OHLC）构造 WorldQuant 101 Alpha 的简化 proxy 信号，用于当日横截面打分与候选筛选；非完整 101 因子回测，也非投资建议。所有技术术语（Alpha、momentum、reversal、VWAP、volume 等）保留英文。
+| 指数 | 收盘 | 日涨跌 |
+|---|---:|---:|
+| S&P 500 (^GSPC) | 7,265.61 | -0.90% |
+| Nasdaq Composite (^IXIC) | 24,493.17 | -0.96% |
+| Dow Jones (^DJI) | 49,520.78 | -0.88% |
+| Russell 2000 (^RUT) | 2,621.44 | -0.90% |
+| VIX (^VIX) | 17.69 | +5.17% |
 
-## 方法与因子映射
+**解读**：年末最后交易日四大指数同步回撤约 -0.9%，VIX 升至 17.7（+5.17%），显示风险偏好降温、获利了结与仓位再平衡压力。横截面上，半导体/AI 硬件链条出现“高动量 + 回撤到 VWAP 下方”的组合（适合 Alpha#1 + Alpha#41），而部分工业/金融/REITs 呈现趋势延续与低波修复（Alpha#1/#53/#19）。本次选股偏向**趋势未破但有回撤折价或收盘位置修复**的大中盘流动性标的。
 
-本次使用 6 个核心 Alpha proxy（对应用户指定的 WorldQuant 101 经典因子）：
+## 分析框架（WorldQuant 101 Alpha 代理）
 
-| Alpha | 原始定义（简化） | Proxy 实现 | 解读 |
+| 维度 | 对应因子 | 本报告代理计算 | 买入方向 |
 |---|---|---|---|
-| Alpha#1 | `Rank(Correlation(Delay(close,1), close, 10))` | 10日 close 自相关（lag-1） | 趋势持续性；高值=趋势干净、可延续 |
-| Alpha#6 | `Correlation(open, volume, 10)` | 量价同向/背离观察（辅助） | 开盘价与成交量相关性，确认资金参与 |
-| Alpha#53 | `-1 * Delta((((close-low)-(high-close))/(close-low)), 9)` | 9日位置因子变化取反 | 下探后收复为正信号（reversal/bounce） |
-| Alpha#30 | 复杂量价波动率因子（简化） | 20日 realized volatility + 成交量结构 | 低波动+健康量能=高质量趋势 |
-| Alpha#12 | `sign(delta(volume,1)) * (-1 * delta(close,1))` | 量增价跌/量增价涨背离 | 正值=量增价跌（潜在吸筹/洗盘），负值=量增价涨（需警惕追高） |
-| Alpha#41 | `((high*low)^0.5) - vwap` | (H*L)^0.5 相对 5日 VWAP 偏离% | 正值=价格在 VWAP 上方（强势），负值=回踩 VWAP |
-| Alpha#19 | `-1 * rank((stddev(abs(close-open),5) + (close-open) + ...))` | 5日实体波动+当日方向的反向分数 | 正值=短期过度下跌后的 mean-reversion 机会 |
+| 动量/趋势持续 | Alpha#1 | `corr(close[t-1], close[t], 10)` | 越高越好（趋势延续） |
+| 量价相关 | Alpha#6 | `corr(open, volume, 10)` | 越高越好（量价同向） |
+| 反转/收盘位置 | Alpha#53 | `-1 * delta(((close-low)-(high-close))/(close-low), 9)` | 越高越好（近 9 日收盘位置改善） |
+| 波动率/量价结构 | Alpha#30（proxy） | 量加权收盘位置分位 - 3 日价格变化分位（简化结构代理） | 越高越好（结构未过热） |
+| 量价背离/积累 | Alpha#12 | `sign(delta(volume,1)) * (-1 * delta(close,1) / close[t-1])` | 越高越好（缩量跌/放量不跌等积累） |
+| 趋势强度/VWAP 偏离 | Alpha#41（proxy） | `(sqrt(high*low) - vwap10) / vwap10`，`vwap10` 为 10 日典型价成交量加权 | 越负越好（低于 VWAP 的折价） |
+| 均值回复 | Alpha#19（proxy） | `-1*(stddev(abs(close-open),5)/close + (close-open)/close + corr(close,open,10))` | 越高越好（超跌/回复信号） |
 
-### 打分规则（1-10）
-- 趋势持续性（Alpha#1）：最高 2 分
-- 20日/5日 momentum：最高 3.5 分（兼顾趋势与不过热）
-- 量价确认（Alpha#12/volume ratio）：最高 0.8 分
-- 回调质量（上涨趋势中的温和回踩）：加分
-- 过热/放量下跌惩罚：扣分
-- 20日 realized volatility（质量因子）：低波动加分
-- 最终归一化到 1-10。
+**选股流程**：
+1. 宇宙：170 只美股大中盘流动性标的（S&P 500/Nasdaq 100 常见成分）初筛。
+2. 数据：`yfinance` 下载 9 个月日线（复权），基准日 2026-12-31。
+3. 流动性过滤：20 日日均成交额 > $200M；实际通过 170 只（本次拉取 universe 均通过）。
+4. 因子计算：对 7 个 Alpha 代理计算横截面百分位（按买入方向对齐）。
+5. 综合评分：`0.18*#1 + 0.10*#6 + 0.18*#53 + 0.10*#30 + 0.14*#12 + 0.15*#41 + 0.15*#19`，再线性映射到 1-10 分。
+6. 人工复核：检查极端值/分母效应、板块集中度、基本面常识性风险（未做新闻逐条核验）。
 
-### 宇宙与过滤
-- 美股大盘股（市值 > $10B）
-- 流动性充足（纳入 S&P 500/Nasdaq 100 主流成分）
-- 数据窗口：近 3 个月日线（用于 20日动量/波动率/相关性）
+## Top 20 排名表
 
-## Top 20 排名总表
-
-| 排名 | 代码 | 公司（中文/英文） | 板块 | 市值(约) | 收盘价 | 20日收益 | 5日收益 | Alpha#1 | Alpha信号 | 综合评分 |
-|---:|---|---|---|---:|---:|---:|---:|---:|---|---:|
-| 1 | PANW | Palo Alto Networks / 帕洛阿尔托网络 | Information Technology | $140B | $514.17 | +27.09% | +3.54% | 0.90 | Alpha#1 + Alpha#53 | 9.20 |
-| 2 | CRWD | CrowdStrike / CrowdStrike | Information Technology | $106B | $269.57 | +12.67% | +4.86% | 0.87 | Alpha#1 + Alpha#53 | 8.95 |
-| 3 | XOM | Exxon Mobil / 埃克森美孚 | Energy | $560B | $163.73 | +0.41% | +2.86% | 0.98 | Alpha#1 + Alpha#6(量价确认) | 8.75 |
-| 4 | PLTR | Palantir / Palantir Technologies | Information Technology | $480B | $210.54 | +14.52% | +1.30% | 0.92 | Alpha#1 + Alpha#53 | 8.55 |
-| 5 | ANET | Arista Networks / Arista Networks | Information Technology | $155B | $228.02 | +14.65% | -1.64% | 0.83 | Alpha#1 + Alpha#53 | 8.30 |
-| 6 | IBM | IBM / 国际商业机器 | Information Technology | $260B | $279.22 | +10.51% | -0.31% | 0.77 | Alpha#53 + Alpha#19 | 8.05 |
-| 7 | MCD | McDonald's / 麦当劳 | Consumer Discretionary | $205B | $288.55 | +3.57% | +1.30% | 0.92 | Alpha#1 + Alpha#30(低波) | 7.85 |
-| 8 | AMZN | Amazon / 亚马逊 | Consumer Discretionary | $2.85T | $270.02 | +2.88% | -1.18% | 0.96 | Alpha#1 + Alpha#41 | 7.70 |
-| 9 | ABBV | AbbVie / 艾伯维 | Health Care | $515B | $290.78 | +1.60% | +0.01% | 0.90 | Alpha#53 + Alpha#1 | 7.65 |
-| 10 | RTX | RTX / RTX 公司 | Industrials | $280B | $207.66 | +1.91% | -0.83% | 0.92 | Alpha#1 + Alpha#19 | 7.55 |
-| 11 | FCX | Freeport-McMoRan / 自由港麦克莫兰 | Materials | $81B | $56.30 | +6.05% | +9.26% | -0.12 | Alpha#6(放量突破) + Alpha#41 | 7.45 |
-| 12 | META | Meta Platforms / Meta 平台 | Communication Services | $1.78T | $703.13 | +8.79% | -3.71% | 0.73 | Alpha#1 + Alpha#12 | 7.35 |
-| 13 | ISRG | Intuitive Surgical / 直觉外科 | Health Care | $154B | $430.44 | +2.37% | -1.28% | 0.91 | Alpha#1 + Alpha#19 | 7.30 |
-| 14 | AVGO | Broadcom / 博通 | Information Technology | $1.80T | $386.85 | +13.66% | -3.20% | 0.36 | Alpha#53 + Alpha#41(回踩) | 7.20 |
-| 15 | V | Visa / Visa | Financials | $820B | $434.24 | +0.26% | -1.48% | 0.88 | Alpha#53 + Alpha#19 | 7.10 |
-| 16 | WMT | Walmart / 沃尔玛 | Consumer Staples | $985B | $123.21 | -2.71% | -0.11% | 0.87 | Alpha#1 + Alpha#30(低波) | 7.00 |
-| 17 | JNJ | Johnson & Johnson / 强生 | Health Care | $620B | $257.09 | -3.90% | +0.36% | 0.88 | Alpha#1 + Alpha#19 | 6.95 |
-| 18 | GILD | Gilead Sciences / 吉利德科学 | Health Care | $204B | $163.84 | -5.95% | +1.15% | 0.88 | Alpha#53 + Alpha#19 | 6.90 |
-| 19 | COST | Costco / 开市客 | Consumer Staples | $467B | $1051.37 | -3.57% | +0.46% | 0.78 | Alpha#1 + Alpha#30(低波) | 6.80 |
-| 20 | KO | Coca-Cola / 可口可乐 | Consumer Staples | $401B | $93.24 | -1.42% | -0.37% | 0.68 | Alpha#53 + Alpha#30(低波) | 6.70 |
-
-## 个股详情
-
-### 1) PANW — Palo Alto Networks (帕洛阿尔托网络)
-- **板块**：Information Technology / Cybersecurity Platform | **市值**：~$140B
-- **匹配因子**：Alpha#1（趋势持续性）+ Alpha#53（回调后位置修复）
-- **因子信号**：Alpha#1=0.90（强趋势连续性）；20日 +27.09%、5日 +3.54%，趋势强但未失控；Alpha#53=2.63（正值，近期下探后收复）；Alpha#41=+1.19%（价格仍在 VWAP 上方）。
-- **综合评分**：9.20/10
-- **投资逻辑**：Cybersecurity 平台化龙头，在 AI 安全/零信任/云安全需求下具备结构性增长；价格趋势干净，回调后仍保持 VWAP 上方，属于“强趋势中的可持有”形态。
-- **风险提示**：20日 realized vol 59% 偏高；估值拥挤，若 NASDAQ risk-off 加剧可能出现高 beta 回撤；大型平台整合执行风险。
-
-### 2) CRWD — CrowdStrike (CrowdStrike)
-- **板块**：Information Technology / Endpoint & Cloud Security | **市值**：~$106B
-- **匹配因子**：Alpha#1 + Alpha#53
-- **因子信号**：Alpha#1=0.87；20日 +12.67%、5日 +4.86%；Alpha#53=1.76（回撤修复）；Alpha#41=+1.52%（高于 VWAP）。短线量能比 0.79，非追高放量。
-- **综合评分**：8.95/10
-- **投资逻辑**：Endpoint/Cloud/Identity 安全需求与 AI workload 保护共振；趋势持续性高，且当前并非极端放量追涨，信号质量较好。
-- **风险提示**：vol 68.9% 高波动；安全行业竞争激烈（PANW/MSFT 等）；任何产品/渠道扰动会放大回撤。
-
-### 3) XOM — Exxon Mobil (埃克森美孚)
-- **板块**：Energy / Integrated Oil & Gas | **市值**：~$560B
-- **匹配因子**：Alpha#1 + Alpha#6（量价确认）
-- **因子信号**：Alpha#1=0.98（极强趋势持续性，罕见的平滑上行）；5日 +2.86%，20日近持平（+0.41%）后转强；volume ratio 1.68（放量上涨确认）；vol20 仅 27.9%。
-- **综合评分**：8.75/10
-- **投资逻辑**：在科技回调时体现防御+现金流属性；放量突破短期整理、趋势连续性极高，适合作为组合中的低波动顺势仓位。
-- **风险提示**：油气价格波动、OPEC+供给政策、宏观需求放缓；能源板块受商品周期驱动。
-
-### 4) PLTR — Palantir Technologies (Palantir)
-- **板块**：Information Technology / AI & Data Analytics Software | **市值**：~$480B
-- **匹配因子**：Alpha#1 + Alpha#53
-- **因子信号**：Alpha#1=0.92；20日 +14.52%，5日 +1.30%；Alpha#53=1.23（正向修复）；Alpha#19=1.20（短期回踩后反向修复信号）。
-- **综合评分**：8.55/10
-- **投资逻辑**：AI 平台化与政府/商业化渗透双线推进；趋势延续且回踩幅度可控，量能未过热（vr 0.85）。
-- **风险提示**：估值极高、波动大（39%）；预期兑现压力；政府合同集中度与政策风险。
-
-### 5) ANET — Arista Networks (Arista Networks)
-- **板块**：Information Technology / Cloud Networking | **市值**：~$155B
-- **匹配因子**：Alpha#1 + Alpha#53
-- **因子信号**：Alpha#1=0.83；20日 +14.65% 但 5日 -1.64%（上涨趋势中的回踩）；Alpha#53=2.79（强反转修复信号）；Alpha#12=+5.22（量缩/量变配合价格回调，非恐慌性抛售结构）。
-- **综合评分**：8.30/10
-- **投资逻辑**：AI 数据中心网络（800G/ethernet for AI clusters）核心受益者；趋势未破但出现健康回踩，Alpha#53 提示反弹窗口。
-- **风险提示**：客户集中（云大厂 capex 波动）；AI 网络竞争（NVIDIA/NVLink 生态、白盒）；高估值。
-
-### 6) IBM — International Business Machines (国际商业机器)
-- **板块**：Information Technology / Enterprise IT, AI, Hybrid Cloud | **市值**：~$260B
-- **匹配因子**：Alpha#53 + Alpha#19
-- **因子信号**：Alpha#53=3.29（强回调修复）；Alpha#19=1.37（mean-reversion 支持）；20日 +10.51%，近2日回撤但量能萎缩（vr 0.50），抛压衰减。
-- **综合评分**：8.05/10
-- **投资逻辑**：Hybrid cloud + enterprise AI（watsonx/Red Hat）叙事改善，叠加防御性现金流；回调缩量，适合等待趋势延续确认。
-- **风险提示**：大型企业 IT 支出放缓；软件增长能否持续验证；汇率与咨询业务周期性。
-
-### 7) MCD — McDonald's (麦当劳)
-- **板块**：Consumer Discretionary / Restaurants | **市值**：~$205B
-- **匹配因子**：Alpha#1 + Alpha#30（低波动质量）
-- **因子信号**：Alpha#1=0.92（趋势非常平滑）；20日 +3.57%、5日 +1.30%；vol20 仅 12.4%（全名单最低之一）；Alpha#41=-0.30%（略低于 VWAP，小幅震荡）。
-- **综合评分**：7.85/10
-- **投资逻辑**：防御型消费龙头，现金流与加盟模式稳健；在市场回撤期提供低波动暴露，趋势质量高。
-- **风险提示**：同店销售增长放缓、消费者降级压力；食品成本与汇率；估值偏防御型溢价。
-
-### 8) AMZN — Amazon (亚马逊)
-- **板块**：Consumer Discretionary / E-commerce & Cloud | **市值**：~$2.85T
-- **匹配因子**：Alpha#1 + Alpha#41
-- **因子信号**：Alpha#1=0.96（极高趋势持续性）；20日 +2.88% 但 5日 -1.18%（高位温和回踩）；Alpha#41=-1.03%（略低于 5日 VWAP，回踩区）；vr 0.67（缩量回调）。
-- **综合评分**：7.70/10
-- **投资逻辑**：AWS+广告+零售效率三引擎；缩量回踩且趋势结构未破，属于大盘股中的高质量 pullback。
-- **风险提示**：云竞争（MSFT/GOOGL）；反垄断监管；消费支出走弱；capex 上升压制自由现金流预期。
-
-### 9) ABBV — AbbVie (艾伯维)
-- **板块**：Health Care / Biopharmaceuticals | **市值**：~$515B
-- **匹配因子**：Alpha#53 + Alpha#1
-- **因子信号**：Alpha#1=0.90；Alpha#53=3.08（位置修复强）；20日 +1.60%，波动仅 13.8%；量能温和（vr 0.72）。
-- **综合评分**：7.65/10
-- **投资逻辑**：Skyrizi/Rinvoq 接棒 Humira 后增长可见度提升；低波动+趋势稳定，适合 risk-off 环境配置。
-- **风险提示**：药品定价政策（IRA/Medicare 谈判）；管线临床失败风险；专利到期周期。
-
-### 10) RTX — RTX Corporation (RTX 公司)
-- **板块**：Industrials / Aerospace & Defense | **市值**：~$280B
-- **匹配因子**：Alpha#1 + Alpha#19
-- **因子信号**：Alpha#1=0.92；20日 +1.91%，5日 -0.83% 缩量回踩；Alpha#19=0.35（轻微 mean-reversion 支持）；vol20 19%。
-- **综合评分**：7.55/10
-- **投资逻辑**：国防预算与商飞售后周期双支撑；趋势平滑、回调缩量，防御性工业股特征明显。
-- **风险提示**：地缘政治与政府预算节奏；供应链/发动机项目执行风险；商飞周期波动。
-
-### 11) FCX — Freeport-McMoRan (自由港麦克莫兰)
-- **板块**：Materials / Copper & Gold Mining | **市值**：~$81B
-- **匹配因子**：Alpha#6（量价共振/放量）+ Alpha#41（VWAP 上方强势）
-- **因子信号**：1日 +12.53%、5日 +9.26%，volume ratio 3.53（显著放量突破）；Alpha#41=+3.91%（远高于 VWAP，强势）；但 Alpha#1=-0.12（短期趋势连续性尚未建立）。
-- **综合评分**：7.45/10
-- **投资逻辑**：铜作为 AI 数据中心/电网升级核心金属，需求叙事强；放量突破是积极信号，但属于事件驱动型动量。
-- **风险提示**：**高风险**：单日暴涨后追高风险大（vol20 56%）；铜价受宏观/中国需求影响；矿山运营与政治风险（印尼/南美）；Alpha#1 为负说明趋势尚未稳定。
-
-### 12) META — Meta Platforms (Meta 平台)
-- **板块**：Communication Services / Social Media & AI | **市值**：~$1.78T
-- **匹配因子**：Alpha#1 + Alpha#12
-- **因子信号**：Alpha#1=0.73；20日 +8.79% 但 5日 -3.71%（回调）；Alpha#12=+2.06（近期量价关系偏向回调吸筹而非放量出逃）；vr 1.06。
-- **综合评分**：7.35/10
-- **投资逻辑**：AI 驱动广告效率与 Reels 变现持续改善；中期趋势仍在，但短线回撤需观察支撑。
-- **风险提示**：AI capex 指引压力；监管（隐私/反垄断/青少年保护）；Reality Labs 亏损；回调若放量需降仓。
-
-### 13) ISRG — Intuitive Surgical (直觉外科)
-- **板块**：Health Care / Surgical Robotics | **市值**：~$154B
-- **匹配因子**：Alpha#1 + Alpha#19
-- **因子信号**：Alpha#1=0.91；20日 +2.37%，5日 -1.28% 缩量回踩（vr 0.68）；Alpha#19=-0.36 偏中性但回调温和；vol20 25.8%。
-- **综合评分**：7.30/10
-- **投资逻辑**：手术机器人渗透率提升 + 新系统周期；高质量趋势、缩量回调，适合逢低跟踪。
-- **风险提示**：医院资本开支周期；竞争（Medtronic/Johnson & Johnson）；估值偏高。
-
-### 14) AVGO — Broadcom (博通)
-- **板块**：Information Technology / Semiconductors & Infrastructure Software | **市值**：~$1.80T
-- **匹配因子**：Alpha#53 + Alpha#41（回踩观察）
-- **因子信号**：Alpha#53=3.10（位置修复信号）；20日 +13.66% 但 5日 -3.20%、1日 -1.74%；Alpha#41=-2.02%（跌破短期 VWAP，回踩中）；vr 0.44（明显缩量）。
-- **综合评分**：7.20/10
-- **投资逻辑**：AI custom silicon + VMware 软件化现金流双引擎；中期趋势强，但短线处于缩量回踩阶段，需等待 VWAP 收复确认。
-- **风险提示**：半导体周期与客户集中；AI ASIC 竞争；回踩若跌破 20日趋势需重新评估。
-
-### 15) V — Visa (Visa)
-- **板块**：Financials / Payments Network | **市值**：~$820B
-- **匹配因子**：Alpha#53 + Alpha#19
-- **因子信号**：Alpha#53=13.19（极强的位置修复读数，反映近期从低位快速收复结构）；Alpha#19=1.08（mean-reversion 支持）；Alpha#1=0.88（趋势稳定）；20日基本持平。
-- **综合评分**：7.10/10
-- **投资逻辑**：支付网络垄断性强、现金流优异；在市场波动期具防御属性，回踩后修复信号明确。
-- **风险提示**：监管/ interchange fee 压力；跨境支付竞争（稳定币/实时支付）；消费走弱。
-
-### 16) WMT — Walmart (沃尔玛)
-- **板块**：Consumer Staples / Retail | **市值**：~$985B
-- **匹配因子**：Alpha#1 + Alpha#30（低波动质量）
-- **因子信号**：Alpha#1=0.87；20日 -2.71% 小幅回调，5日基本走平；vol20 13.4% 低波；vr 0.50（缩量整理）。
-- **综合评分**：7.00/10
-- **投资逻辑**：必选消费+电商/广告增量；低波动防御属性突出，缩量整理中等待下一波趋势。
-- **风险提示**：消费降级对毛利结构影响；电商竞争；估值不便宜。
-
-### 17) JNJ — Johnson & Johnson (强生)
-- **板块**：Health Care / Pharma & MedTech | **市值**：~$620B
-- **匹配因子**：Alpha#1 + Alpha#19
-- **因子信号**：Alpha#1=0.88；20日 -3.90% 回调，5日 +0.36% 初步止跌；Alpha#19=0.00（中性）；vol20 16.3%。
-- **综合评分**：6.95/10
-- **投资逻辑**：拆分后聚焦 Pharma/MedTech，防御属性强；回调后企稳，适合低波动配置。
-- **风险提示**：talc 诉讼尾部风险；药品专利悬崖；MedTech 增长放缓。
-
-### 18) GILD — Gilead Sciences (吉利德科学)
-- **板块**：Health Care / Biopharmaceuticals | **市值**：~$204B
-- **匹配因子**：Alpha#53 + Alpha#19
-- **因子信号**：Alpha#53=1.00；Alpha#19=0.25；20日 -5.95% 回调后 5日 +1.15% 反弹；Alpha#1=0.88 表明更大级别趋势未乱。
-- **综合评分**：6.90/10
-- **投资逻辑**：HIV 业务现金牛 + oncology 管线期权；回调后的 mean-reversion 形态，风险收益比改善。
-- **风险提示**：HIV 业务增速见顶担忧；oncology 管线不确定性；政策定价压力。
-
-### 19) COST — Costco (开市客)
-- **板块**：Consumer Staples / Retail | **市值**：~$467B
-- **匹配因子**：Alpha#1 + Alpha#30（低波动质量）
-- **因子信号**：Alpha#1=0.78；20日 -3.57%，5日 +0.46% 企稳；vol20 17.0%，vr 0.50 缩量。
-- **综合评分**：6.80/10
-- **投资逻辑**：会员制护城河+高续费率，消费韧性强；回调缩量、波动低，防御配置价值。
-- **风险提示**：估值长期偏高（高 P/E）；同店增速边际放缓；会员费上调节奏不确定。
-
-### 20) KO — Coca-Cola (可口可乐)
-- **板块**：Consumer Staples / Beverages | **市值**：~$401B
-- **匹配因子**：Alpha#53 + Alpha#30（低波动质量）
-- **因子信号**：Alpha#53=6.84（位置修复读数强）；vol20 10.7%（全名单最低）；20日 -1.42% 小幅回调；Alpha#19=0.64（温和 mean-reversion）。
-- **综合评分**：6.70/10
-- **投资逻辑**：全球饮料龙头，定价权与品牌护城河强；极低波动+回调修复信号，适合风险预算收缩时持有。
-- **风险提示**：销量增长疲软、健康化趋势；汇率逆风（海外收入占比高）；利率环境对高股息防御股估值压制。
+| 排名 | 代码 | 公司（中/EN） | 板块 | 市值(USD) | 核心因子 | 因子信号解读 | 评分 | 投资逻辑简述 |
+|---:|:---:|---|---|---:|---|---|---:|---|
+| 1 | MU | 美光科技 / Micron Technology | Information Technology | $769B | #1, #41 | #1=+0.85（10 日趋势持续性很强）；#41=-11.17%（显著低于 10 日 VWAP，回撤折价）；#12=+0.026（积累） | 10.0 | AI/HBM 驱动的存储周期龙头，强趋势下出现深度 VWAP 折价，量价积累信号配合；顺势回撤买点特征明显。 |
+| 2 | KLAC | 科磊 / KLA Corporation | Information Technology | $175B | #53, #41 | #53=+2.02（收盘位置 9 日改善）；#41=-6.31%（低于 VWAP）；#6=+0.66（量价同向） | 10.0 | 半导体过程控制设备龙头，回调中收盘位置修复且量价同向；受益先进制程/先进封装资本开支韧性。 |
+| 3 | KMI | 金德摩根 / Kinder Morgan | Energy | $74B | #1, #53 | #1=+0.92（趋势极强）；#53=+15.49（收盘位置强改善）；#12=+0.020（积累） | 9.8 | 中游能源管道现金流稳定，趋势持续+收盘位置改善，防御属性较强；适合波动上行环境的低 beta 配置。 |
+| 4 | AMAT | 应用材料 / Applied Materials | Information Technology | $225B | #53, #41 | #53=+2.12（反转修复）；#41=-6.60%（低于 VWAP）；#1=+0.69（趋势仍正） | 9.8 | WFE 设备龙头，回撤至 VWAP 下方但收盘位置改善；AI/存储/先进封装多线资本开支支撑中期需求。 |
+| 5 | TEL | 泰科电子 / TE Connectivity | Information Technology | $61B | #1, #12 | #1=+0.74（趋势强）；#12=+0.026（积累）；#41=-0.89%（略低于 VWAP） | 9.6 | 连接器/传感器平台受益汽车电动化、AI 服务器与工业自动化；趋势+积累信号稳健，估值相对温和。 |
+| 6 | PSA | 公共存储 / Public Storage | Real Estate | $59B | #53, #41 | #53=+6.36（反转强）；#41=-1.53%（低于 VWAP）；#19=-0.64（均值回复偏正） | 9.6 | 自助仓储 REIT，需求防御性强；收盘位置修复+VWAP 折价提供均值回复入场点，利率敏感度需关注。 |
+| 7 | GLW | 康宁 / Corning Inc. | Information Technology | $88B | #1, #41 | #1=+0.54（趋势延续）；#41=-4.55%（低于 VWAP）；#12=+0.019（积累） | 9.4 | 光通信/光纤受益 AI 数据中心互联需求，回撤提供折价；消费电子与显示周期波动是扰动项。 |
+| 8 | ETN | 伊顿 / Eaton Corporation | Industrials | $126B | #53, #19 | #53=+2.76（反转修复）；#19=-0.52（回复信号）；#12=+0.020（积累） | 9.3 | 电气化与数据中心电力基础设施核心受益者；短期回撤后出现修复/回复信号，订单与产能交付是关键。 |
+| 9 | V | 维萨 / Visa Inc. | Financials | $810B | #1, #53 | #1=+0.88（趋势极强）；#53=+13.19（收盘位置改善）；#12=+0.020（积累） | 9.2 | 支付网络龙头，趋势延续且回调中有积累；高质量现金流与全球消费韧性支撑，但估值不低。 |
+| 10 | SNPS | 新思科技 / Synopsys | Information Technology | $77B | #1, #41 | #1=+0.78（趋势强）；#41=-7.94%（显著低于 VWAP）；#6=+0.59（量价同向） | 9.0 | EDA 龙头受益芯片设计复杂度与 AI 芯片研发周期；深度 VWAP 折价叠加强趋势，关注并购整合与监管风险。 |
+| 11 | PH | 派克汉尼汾 / Parker-Hannifin | Industrials | $117B | #1, #53 | #1=+0.69（趋势延续）；#53=+3.40（收盘位置改善）；#12=+0.021（积累） | 8.9 | 工业运动控制龙头，航空航天/工业自动化需求稳健；趋势+修复+积累共振，周期性暴露需跟踪。 |
+| 12 | HWM | 豪迈科技 / Howmet Aerospace | Industrials | $95B | #53, #12 | #53=+3.62（反转修复）；#12=+0.026（积累）；#1=+0.58（趋势正） | 8.9 | 航空发动机/结构件受益商用航空复苏与国防支出；回调后积累与收盘位置改善，估值偏高是约束。 |
+| 13 | MMM | 3M公司 / 3M Company | Industrials | $96B | #1, #53 | #1=+0.80（趋势强）；#53=+3.36（修复）；#19=-0.80（回复信号） | 8.9 | 经营改善与拆分后聚焦带来重估；趋势与修复信号并存，但法律/产品组合风险仍需折价看待。 |
+| 14 | MAR | 万豪国际 / Marriott International | Consumer Discretionary | $103B | #53, #12 | #53=+2.56（反转修复）；#12=+0.021（积累）；#1=+0.54（趋势正） | 8.8 | 全球旅行需求韧性支持轻资产酒店模式；短期回调后出现积累与修复，宏观消费放缓是主要风险。 |
+| 15 | INTC | 英特尔 / Intel Corporation | Information Technology | $295B | #53, #12 | #53=+1.65（反转修复）；#12=+0.019（积累）；#19=+0.10（回复偏正） | 8.8 | 代工/产品转型预期驱动的反转交易，回撤后积累信号出现；但执行风险高、趋势分数弱（#1=-0.04）需控制仓位。 |
+| 16 | SCHW | 嘉信理财 / Charles Schwab | Financials | $159B | #1, #53 | #1=+0.80（趋势强）；#53=+21.61（收盘位置极强改善）；#19=-0.87（回复） | 8.8 | 利率/市场活跃度改善利好经纪与资管规模；趋势与收盘修复强，但对利率路径与市场成交量敏感。 |
+| 17 | WELL | 韦尔塔 / Welltower Inc. | Real Estate | $189B | #1, #53 | #1=+0.82（趋势强）；#53=+34.63（收盘位置极强改善，分母效应需谨慎）；#19=-0.88（回复） | 8.8 | 老年住房/医疗地产受益人口结构与入住率修复；趋势稳健，但 #53 数值偏极端可能受低波区间放大。 |
+| 18 | QCOM | 高通 / Qualcomm | Information Technology | $169B | #41, #6 | #41=-3.61%（低于 VWAP 折价）；#6=+0.40（量价同向）；#1=+0.19（趋势一般） | 8.8 | 手机 SoC + 边缘 AI + 汽车电子估值相对不贵；VWAP 折价与量价配合提供交易窗口，但手机周期与竞争压制趋势强度。 |
+| 19 | MA | 万事达 / Mastercard | Financials | $578B | #1, #53 | #1=+0.86（趋势极强）；#53=+20.62（收盘位置改善）；#12=+0.019（积累） | 8.7 | 支付网络双寡头之一，跨境与消费韧性支撑；趋势与修复共振，但监管/费率与估值是长期约束。 |
+| 20 | KO | 可口可乐 / Coca-Cola | Consumer Staples | $401B | #53, #1 | #53=+6.84（收盘位置改善）；#1=+0.68（趋势延续）；#19=-0.73（回复） | 8.7 | 防御性现金流龙头，波动低；在市场回撤/VIX 上行时具备相对抗跌与均值回复属性，但上涨弹性有限。 |
 
 ## 板块分类汇总
 
-| 板块 | 入选股票 | 数量 | 平均评分 | 配置逻辑 |
-|---|---|---:|---:|---|
-| Information Technology | PANW, CRWD, PLTR, ANET, IBM, AVGO | 6 | 8.21 | AI/安全/网络/企业软件主线，趋势与回踩修复信号最强；但整体波动偏高，需控制仓位 |
-| Health Care | ABBV, ISRG, JNJ, GILD | 4 | 7.20 | 防御+选股弹性并存；低波动、mean-reversion 信号较多，适合 risk-off 对冲 |
-| Consumer Staples | WMT, COST, KO | 3 | 6.83 | 低波动防御底仓；趋势平滑但动量弱，主要提供回撤保护 |
-| Consumer Discretionary | MCD, AMZN | 2 | 7.78 | 一攻一稳：AMZN 提供云/AI弹性，MCD 提供低波防御 |
-| Industrials | RTX | 1 | 7.55 | 国防/商飞双周期，趋势稳定 |
-| Energy | XOM | 1 | 8.75 | 顺势放量+极高趋势持续性，组合对冲科技回调 |
-| Materials | FCX | 1 | 7.45 | 铜周期/AI 电力基建弹性仓位，高波动高风险 |
-| Communication Services | META | 1 | 7.35 | AI+广告变现龙头，中期趋势在但短线回踩 |
-| Financials | V | 1 | 7.10 | 支付网络质量资产，回调修复信号 |
+| 板块 | 入选数 | 标的 | 板块特征 |
+|---|---:|---|---|
+| Information Technology | 8 | MU, KLAC, AMAT, TEL, GLW, SNPS, INTC, QCOM | 半导体设备/存储/EDA/连接器/光通信集中，主线是 AI 基础设施与芯片周期；共同特征为趋势或反转配合 VWAP 折价，但估值与周期波动偏高。 |
+| Industrials | 4 | ETN, PH, HWM, MMM | 电气化、航空航天、工业自动化与经营修复；偏“趋势延续+收盘位置修复”，受宏观/PMI 与订单节奏影响。 |
+| Financials | 3 | V, SCHW, MA | 支付网络高质量趋势 + 经纪商利率/成交量弹性；监管与估值是共同风险。 |
+| Real Estate | 2 | PSA, WELL | 防御型 REITs，修复/均值回复信号较好；对利率路径敏感。 |
+| Energy | 1 | KMI | 中游现金流防御，趋势强、波动相对低。 |
+| Consumer Discretionary | 1 | MAR | 旅行消费韧性，回调后积累/修复。 |
+| Consumer Staples | 1 | KO | 低波防御底仓，适合风险偏好降温阶段。 |
 
-### 板块暴露观察
-- **Tech 权重偏高（6/20）**：与当前 AI/安全/云 capex 主线一致，但在指数回撤期会放大组合波动。建议与 Staples/Health Care 对冲。
-- **防御板块（Staples+部分 Health Care）共 6/20**：提供回撤缓冲。
-- **周期/商品（Energy+Materials）2/20**：作为通胀/商品弹性补充。
+## 因子视角的组合观察
 
-## 风险总览
+- **动量延续（Alpha#1）最强**：KMI(0.92)、V(0.88)、MA(0.86)、MU(0.85)、WELL(0.82)、SCHW(0.80)、MMM(0.80)、SNPS(0.78)——趋势未破，适合顺势持有。
+- **VWAP 折价/回撤入场（Alpha#41 proxy）最明显**：MU(-11.17%)、SNPS(-7.94%)、AMAT(-6.60%)、KLAC(-6.31%)、GLW(-4.55%)、QCOM(-3.61%)——价格位于 10 日 VWAP 下方，若趋势/积累因子配合，风险收益比改善。
+- **反转修复（Alpha#53）突出**：WELL(+34.63，疑似分母放大)、SCHW(+21.61)、MA(+20.62)、KMI(+15.49)、V(+13.19)、PSA(+6.36)、KO(+6.84)——近 9 日收盘位置相对区间改善。
+- **量价积累（Alpha#12）**：MU/TEL/HWM/PH/ETN/MAR/SCHW/V/MA/GLW 等为正，显示回调中出现缩量承接或未见恐慌放量破位。
+- **需要谨慎的信号**：INTC 的 #1 为负（-0.04）但反转/积累分高，属于“弱趋势反转博弈”而非稳健动量；WELL/MA/SCHW/KMI 的 #53 数值很大，部分可能受 `(close-low)` 分母缩小放大，应结合价格结构与波动率解读。
 
-1. **指数层面回撤风险**：S&P 500/NASDAQ 均处 5 日回撤（-0.9%级别），若跌破近期支撑，high-beta Tech 名单回撤会放大。
-2. **因子拥挤风险**：PANW/PLTR/ANET 等 momentum 名拥挤度高，Alpha#1 高不代表不会快速反转。
-3. **事件风险**：财报、监管、地缘政治（能源/国防/半导体出口）可能使量化信号失效。
-4. **模型局限**：本报告使用 Alpha proxy 与横截面归一化，未做完整 101 因子合成、未做行业中性化、未做交易成本/滑点/换手约束。
-5. **非投资建议**：仅供研究与信息整理，不构成买卖建议。
+## 风险提示
 
-## 数据来源与复现说明
+1. **系统性风险**：VIX 当日 +5.17%、四大指数同步回撤，年末/年初流动性薄可能放大波动；若宏观利率或风险事件冲击，因子信号可能快速失效。
+2. **板块集中风险**：Top 20 中 Technology 占 8/20，且多为半导体/AI 链条，面临同向风险（CapEx 放缓、出口管制、库存周期、估值压缩）。
+3. **因子代理局限**：使用简化代理与横截面百分位，未做行业中性、风险模型、交易成本、滑点与样本外回测；Alpha#53 在低波/窄区间标的上可能被分母效应放大。
+4. **个股风险**：MU/半导体链条波动高且周期敏感；INTC 转型执行不确定性高；KMI/SLB 类能源受油气价格与政策影响；REITs（PSA/WELL）对利率敏感；QCOM 面临手机周期与竞争；MMM 仍有法律/组合风险尾巴。
+5. **数据与时效风险**：基于 2026-12-31 收盘数据；本次 `websearch` 不可用，未纳入财报、监管、地缘政治、公司公告等突发信息。2027-01-02 开盘后价格与信号可能变化。
+6. **非投资建议**：本报告仅为 WorldQuant 101 Alpha 因子视角的量化筛选演示，不构成任何买卖建议。
 
-- 行情数据：Yahoo Finance chart API（`^GSPC`, `^IXIC`, 个股 3个月日线 OHLCV），查询时间 2027-01-01。
-- 因子计算：基于上述 OHLCV 的简化 proxy（Python 本地计算）。
-- Universe：S&P 500/Nasdaq 100 常见大盘成分，市值 > $10B。
-- 报告路径：`wiki/synthesis/2027-01-01/wq101-alpha-daily.md`
+## 复现说明
+
+- Universe：手工整理的 170 只美国大中盘流动性股票（见脚本内列表），市值口径以 yfinance `fast_info.market_cap` 粗核验（均明显 > $10B）。
+- 数据：`yfinance.download(period='9mo', interval='1d', auto_adjust=True, group_by='ticker')`。
+- 计算：7 个 Alpha 代理 → 横截面百分位（按买入方向对齐）→ 加权合成 1-10 分。
+- 临时产物：`/tmp/wq101_scores_20270101.csv`、`/tmp/wq101_20270101b.py`（本地临时文件，未入库）。

@@ -11721,3 +11721,12 @@
 - Updated: `wiki/index.md`（Sources 增加 2027-01-01 wq101-alpha-daily）, `wiki/log.md`（本条）
 - New pages: `wiki/synthesis/2027-01-01/wq101-alpha-daily.md`
 - Contradictions / flags: Alpha 为简化 proxy，非 WorldQuant 原始 101 因子完整实现/回测；未做行业中性化、交易成本/滑点/换手约束；FCX 为放量突破但 Alpha#1 为负（趋势未稳定）高风险；`websearch` 不可用，未做新闻/事件逐条核验；不构成投资建议。
+
+## [2027-01-01] synthesis | wq101-alpha-daily (2027-01-01)
+- Summary: wiki/synthesis/2027-01-01/wq101-alpha-daily.md — WorldQuant 101 Alpha 美股 Top 20 精选（数据基准 2026-12-31 收盘；websearch 不可用，未做新闻逐条核验）。
+- Method: yfinance 拉取 170 只美股大中盘 9 个月日线（170/170 成功，基准日 2026-12-31）；20 日日均成交额 > $200M 流动性过滤全通过；按 Alpha#1/#6/#53/#30(proxy)/#12/#41(proxy)/#19(proxy) 计算横截面百分位并加权合成 1-10 分；人工复核极端值/分母效应。
+- Market: S&P 500 7265.61 (-0.90%), Nasdaq 24493.17 (-0.96%), Dow 49520.78 (-0.88%), Russell 2000 2621.44 (-0.90%), VIX 17.69 (+5.17%)。
+- Top 20: MU/KLAC/KMI/AMAT/TEL/PSA/GLW/ETN/V/SNPS/PH/HWM/MMM/MAR/INTC/SCHW/WELL/QCOM/MA/KO（Tech 8 / Industrials 4 / Financials 3 / Real Estate 2 / Energy 1 / Discretionary 1 / Staples 1）。
+- Updated: wiki/synthesis/2027-01-01/wq101-alpha-daily.md, wiki/index.md (Synthesis), wiki/log.md
+- New pages: wiki/synthesis/2027-01-01/wq101-alpha-daily.md
+- Contradictions / flags: #53 在 WELL/SCHW/MA/KMI 等低波/窄区间标的上可能受分母效应放大；INTC #1 为负属弱趋势反转博弈；websearch 不可用导致无事件面核验；非投资建议。
