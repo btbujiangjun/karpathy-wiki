@@ -11659,3 +11659,13 @@
 - Updated: `wiki/index.md`（Synthesis 新增 2026-12-31 wq101-alpha-daily 行）, `wiki/log.md`（本条）
 - New pages: `wiki/synthesis/2026-12-31/wq101-alpha-daily.md`
 - Contradictions/flags: Alpha#30/#41/#19 为 proxy（非原始公式逐条实现）；PEP #53 数值异常（close-low 分母极小）已人工剔除；未做行业中性化/换手率/交易成本/基本面事件核验；快照非投资建议。
+
+## [2027-01-01] synthesis | arxiv-paper-check (AI & CTR, 2027-01-01)
+- Summary: `wiki/synthesis/2027-01-01/arxiv-paper-check.md`
+- Method: arXiv API/listings checked at 2027-01-01T02:20:22Z; `websearch` unavailable. Checked cs.AI/cs.LG/cs.IR recent + CTR keyword queries (`click-through rate` / CTR / `click through rate prediction`). No PDF deep read; no raw ingest.
+- Freshness: freshest visible cs.AI 2026-12-30 (`2612.49157` AnthroVLA), cs.IR 2026-12-31 (`2612.49707` ChoiceRec), cs.LG 2026-12-30 (`2612.49156`). No 2027-01-01-dated submissions visible (indexing lag). CTR keyword freshest 2026-12-28 ad-creative cluster; dedicated CTR-prediction keyword sweep skewed older (freshest relevant 2026-10-20 `2610.28798`).
+- Picks (8, author-reported): AnthroVLA `2612.49157` (humanoid whole-body loco-manipulation; 50k hr egocentric pretrain S1 + 4k hr S0 tracker + A-RTC; 82.5% mean success on Unitree G1), Return to the Rules / AI-Esport Bench `2612.49047` (LLM-synthesized white-box rule policies, 124,568 matches, zero online LLM at play), Meta-Rubrics `2612.49083` (deployment-time natural-language rubric discovery for open-ended adaptation), Asking or Confirming? `2612.49042` (21,289 clarifying questions; human vs simulated-user menu behavior), Latent Communication hidden-state audit `2612.49102` (private-labeled sparse features not agent-specific), KAD `2612.48404` (industrial generative retrieval: WideTuning + GatedBeam + heterogeneous decoder), ChoiceRec `2612.49707` (adaptive multiple-choice intent elicitation for interactive rec), CTR-adjacent creative cluster `2612.44931`/`2612.44930`/`2612.42008` (ContextAd/CoDiA/AdMuse Image; CTR objective/reward).
+- Gaps/flags: no new dedicated CTR prediction model in visible 24h window; CTR signal appears via ad-creative optimization/auction evaluation papers. Affiliations not consistently in API metadata (not inferred). Metrics author-reported.
+- Updated: `wiki/index.md` (Sources + Synthesis rows added), `wiki/log.md`
+- New pages: `wiki/synthesis/2027-01-01/arxiv-paper-check.md`
+- Contradictions: none. Notes: arXiv indexing lag means "last 24h" is approximate by visibility.
