@@ -11676,3 +11676,12 @@
 - Updated: `wiki/index.md` (Sources + Synthesis rows added), `wiki/log.md`
 - New pages: `wiki/synthesis/2027-01-01/arxiv-paper-check.md`
 - Contradictions: none. Notes: arXiv indexing lag means "last 24h" is approximate by visibility.
+
+## [2027-01-01] synthesis | conference-digest (2027-01-01)
+- Summary: `wiki/synthesis/2027-01-01/conference-digest.md` — Top ML/AI conference + recent arXiv digest (ICML 2026 / AAAI 2026 / NeurIPS 2025 / ICLR 2026 / KDD 2026 / CVPR 2026 / ACL 2026 / EMNLP 2025 / SIGIR 2026 / WWW 2026 / CIKM 2025 / RecSys 2025 + general AI/LLM/RecSys/CTR/games/agents).
+- Method: `websearch` unavailable; used arXiv Export API + arXiv abs pages; deduped against wiki IDs via `rg`. Curated 10 verified non-duplicate papers.
+- Picks: CLOUDSPLAT (ICML 2026 workshop, tabular distributional contrastive learning), Regularized Subset Selection for trustworthy LLM fine-tuning (ICLR 2026), AI-Empowered Research framework (AAAI 2026 AI4Research workshop), Assayer (edge tool-using agents, constrained compilation/release), environment-generation faithfulness audit (shared drift in LLM-built benchmarks), LLM benchmarks (linguistic annotation, KG reasoning, TrussTutor-Bench, parallel algorithmic reasoning), sparse e-commerce rec comparison (ItemKNN/BPR-MF/SASRec).
+- Gaps/flags: No new non-duplicate dedicated CTR/ad/games/code-execution-prediction top-lab arXiv papers found in this run beyond existing wiki digests; many venue-tagged papers already covered. Affiliations not in arXiv metadata (marked not stated). Metrics author-reported; no full-text audit; no proceedings-only fabrication.
+- Updated: `wiki/index.md` (Synthesis row added), `wiki/log.md`
+- New pages: `wiki/synthesis/2027-01-01/conference-digest.md`
+- Contradictions: none noted.
