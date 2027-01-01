@@ -11711,3 +11711,13 @@
 - Updated: `wiki/index.md` (Sources + Synthesis entries), `wiki/log.md`.
 - New pages: `wiki/synthesis/2027-01-01/game-rl-daily.md`.
 - Gaps/flags: no fresh StarCraft/Dota/NetHack/Go/poker-RL breakthrough in sampled window; PBT/open-ended thin; industry studio deployment papers not visible; affiliations/metrics are author-reported from arXiv/PDF front matter.
+
+## [2027-01-01] synthesis | wq101-alpha-daily (WorldQuant 101 Alphas US stock selection)
+- Summary: `wiki/synthesis/2027-01-01/wq101-alpha-daily.md` — 基于 WorldQuant 101 Alpha 因子 proxy 对美股大盘股做横截面打分，输出 Top 20。
+- Method: `websearch` unavailable（cancelled），改用 Yahoo Finance chart API 获取指数/个股 3 个月日线 OHLCV。Universe 为 S&P 500/Nasdaq 100 主流大盘股（市值 > $10B）。实现 proxy：Alpha#1（Delay(close,1) vs close 10日相关，趋势持续性）、Alpha#6（量价确认/参与度观察）、Alpha#53（9日收盘位置变化反转）、Alpha#30（20日 realized vol + 成交量结构质量）、Alpha#12（sign(delta(volume,1))*-delta(close,1) 量价背离）、Alpha#41（(H*L)^0.5 相对5日VWAP偏离）、Alpha#19（5日实体波动+当日方向 mean-reversion proxy）。综合评分归一化 1-10。
+- Market snapshot (2027-01-01, latest visible US close): S&P 500 7265.61 (-0.90%), NASDAQ 24493.17 (-0.96%), 5日从高位回撤，risk-off/分化加大。
+- Top 20: PANW, CRWD, XOM, PLTR, ANET, IBM, MCD, AMZN, ABBV, RTX, FCX, META, ISRG, AVGO, V, WMT, JNJ, GILD, COST, KO.
+- Sector mix: IT 6, Health Care 4, Consumer Staples 3, Consumer Discretionary 2, Industrials 1, Energy 1, Materials 1, Communication Services 1, Financials 1.
+- Updated: `wiki/index.md`（Sources 增加 2027-01-01 wq101-alpha-daily）, `wiki/log.md`（本条）
+- New pages: `wiki/synthesis/2027-01-01/wq101-alpha-daily.md`
+- Contradictions / flags: Alpha 为简化 proxy，非 WorldQuant 原始 101 因子完整实现/回测；未做行业中性化、交易成本/滑点/换手约束；FCX 为放量突破但 Alpha#1 为负（趋势未稳定）高风险；`websearch` 不可用，未做新闻/事件逐条核验；不构成投资建议。
