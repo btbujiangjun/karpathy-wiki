@@ -11685,3 +11685,11 @@
 - Updated: `wiki/index.md` (Synthesis row added), `wiki/log.md`
 - New pages: `wiki/synthesis/2027-01-01/conference-digest.md`
 - Contradictions: none noted.
+
+## [2027-01-01] synthesis | tech-report-digest (LLM Tech Reports / System Cards, 2027-01-01)
+- Summary: wiki/synthesis/2027-01-01/tech-report-digest.md — 19 家目标机构最新可验证大模型技术报告/系统卡/模型卡增量核验（窗口 2026-12-29→2027-01-01）。
+- Method: `websearch` 不可用；改用 `curl/webfetch` 直查 OpenAI/Anthropic/DeepMind/Mistral/DeepSeek/Zhipu/StepFun/Kimi/InternLM 官方页与 HF 模型卡，另用 arXiv Export API 查询 `technical report/system card`（cs.CL/AI/LG）。对动态渲染/受限页面（Meta/xAI/部分新闻页）按可见证据记录，未臆测参数。
+- Findings: **未确认 19 家目标机构新增一手旗舰 Tech Report/System Card/Model Card 首发**；arXiv 近期 technical-report 可见条目多为非目标机构领域报告或存在索引滞后。最新可验证重点材料：OpenAI GPT-6.3 Astra（2026-12-11）+ GPT-6.2 Cyber System Card（2026-12-21）；Anthropic Claude Opus/Sonnet 5.6 System Card + 对齐双技术报告（2026-12-21）；DeepMind Gemini Titanium（2026-12-16）；DeepSeek V4.1-Flash-1214（2026-12-14，产品更新/无独立 arXiv tech report）；Mistral 5 Flash/Nano（2026-12-17）；NVIDIA Cascade-3（2026-12-18，报告待发）/Dory2.0（2026-12-22，arXiv:2610.12582）；Zhipu GLM-5.4（2026-11-22，HF 2026-12-31 权重更新）；Kimi K3.2 Flash（2026-12-22）；InternLM Sage-NCP-Preview-9B（HF 2026-12-22~24 + arXiv:2609.10715）；StepFun Step 5 Preview 技术博客（2026-10-15 页面日期）。
+- Updated: wiki/index.md（Sources 新增 2027-01-01 tech-report-digest 条目）, wiki/log.md（本条）
+- New pages: wiki/synthesis/2027-01-01/tech-report-digest.md
+- Contradictions / flags: 无新增一手报告窗口；多家参数/训练数据/上下文未公开已逐条标注；Meta/xAI/ByteDance/部分厂商官网本次证据有限（需下次复核）；所有指标为厂商/作者自报，未独立复现。
