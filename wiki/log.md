@@ -11660,6 +11660,13 @@
 - New pages: `wiki/synthesis/2026-12-31/wq101-alpha-daily.md`
 - Contradictions/flags: Alpha#30/#41/#19 为 proxy（非原始公式逐条实现）；PEP #53 数值异常（close-low 分母极小）已人工剔除；未做行业中性化/换手率/交易成本/基本面事件核验；快照非投资建议。
 
+## [2027-01-01] synthesis | casual-game-charts-daily (2027-01-01, 严格 1 日 Δ + 日/周/月下载榜)
+- Summary: Apple iTunes RSS 16 张榜 / 380 条（updated 2026-12-31 18:32 PT = 2027-01-01 09:32 CST，UTF-8 无 BOM，含 icon/storeUrl）；与 2026-12-31 快照对比得到严格 1 日 Δ。报告含固定章节、icon + App Store 链接、IAA/IAP 徽章、📥 下载量证据表与 §6 日/周/月下载量 Top 榜。
+- Findings: US 免费 Top7 锁定（Tidy Room!/Meowdoku!/Sort Streak/Vita Mahjong/Roblox/Block Out!/Magic Sort!）；Word Tiles ▲6 新进#15，Shoot & Hide 跌出 Top20。畅销前5稳定；DRAGON BALL LEGENDS 🆕空降#9，Last Z: Survival Shooter ▲8 至#13，eFootball™/NIKKE 新进；Last War:Survival/NYT Games/Tidy Room!/Coin Master 跌出 Top20。免费 Top50∩畅销 Top50=14。§6 日榜=US/CN 免费 Top10 代理+Δ；周榜=未取得公开周度绝对值（给 6 点快照波动）；月榜=Sensor Tower 2026-11 全球下载 Top10（Free Fire#1/Block Blast!#2/ROBLOX#3/PUBG MOBILE#4/Bus Fever Party!#5，单款绝对量未公开；全球下载 34.7 亿 −4.5% MoM，收入 $6.0B −3.8% MoM）。
+- Updated: wiki/synthesis/2027-01-01/casual-game-charts-daily.md, wiki/synthesis/2027-01-01/casual-charts-snapshot.json, wiki/index.md（替换 casual-game-charts-daily 条目指向 2027-01-01）, wiki/log.md
+- New pages: wiki/synthesis/2027-01-01/casual-game-charts-daily.md, wiki/synthesis/2027-01-01/casual-charts-snapshot.json
+- Contradictions / flags: 下载量计数仅 2 款已证实（Meowdoku ~70M / 11月12.0M −24.5%；Amaze GO! 114.1M）+ 5 款月度排名证据；Google Play webfetch 不可解析、未取得；周下载绝对榜未取得；月榜 6-10 未逐名取证；多数 IAA/IAP 为 tentative；DRAGON BALL LEGENDS/eFootball/NIKKE 为疑似 IP/活动脉冲需次日确认。
+
 ## [2027-01-01] synthesis | arxiv-paper-check (AI & CTR, 2027-01-01)
 - Summary: `wiki/synthesis/2027-01-01/arxiv-paper-check.md`
 - Method: arXiv API/listings checked at 2027-01-01T02:20:22Z; `websearch` unavailable. Checked cs.AI/cs.LG/cs.IR recent + CTR keyword queries (`click-through rate` / CTR / `click through rate prediction`). No PDF deep read; no raw ingest.
