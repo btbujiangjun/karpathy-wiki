@@ -11702,3 +11702,12 @@
 - Updated: `wiki/index.md`（Sources 增加 2027-01-01 investment-daily 条目）, `wiki/log.md`
 - New pages: `wiki/synthesis/2027-01-01/investment-daily.md`
 - Contradictions / flags: 新闻存在时效/旧闻噪声；部分 RSS 为 2027 展望类非当日事件；行情为快照非实时、跨市场时区口径不一致；不构成投资建议。
+
+## [2027-01-01] synthesis | game-rl-daily (2027-01-01)
+- Summary: `wiki/synthesis/2027-01-01/game-rl-daily.md` — Game RL & Game AI Bot daily digest.
+- Method: `websearch` unavailable (cancelled). arXiv Export API sweep (20 targeted queries, `submittedDate` desc, 25/query) → 408 unique IDs after dedupe; selected PDF front-matter verification via pypdf (partial-page reads from /tmp cache under `/var/folders/q9/tsl_tl5548x7j892sgt3qvlc0000gn/T/opencode/game-rl-2027-01-01/`, cleaned after use). No `raw/` changes.
+- Freshness: newest game-relevant visible items 2026-12-29/28/27; no 2026-12-30/31/2027-01-01 game-specific arXiv submissions visible in sampled queries (indexing lag possible).
+- Featured (14; 10 new-to-wiki + 4 cross-listed ↺): TeamworkBench `2612.45869` (ZJU; Minecraft MAS paradigm-agnostic benchmark), SABER `2612.44427` (VLM-script + pixel refiner for 2D sprite animation PCG), Brawl Lab `2612.31968` (Columbia; imitation→PPO fighting-game agent), NFL-World `2612.10827` (CMU+NFL; multimodal sports world model), 3AGameFactory-GameBench `2612.01413` (PKU/NEU/Tencent et al.; full-cycle game-dev benchmark), CounterStrike-25K `2612.01376` (ETH Zürich; synchronized multi-view CS2 dataset), GameRecreationBench `2611.41733` (NJU+NVIDIA; play→recreate Godot benchmark), Apprentice/ADEPT `2611.37849` (Fudan/ZJU/Shanghai Tianyou et al.; visual game agent with programmatic-expert demos/judges), SCTC `2612.40577` (coding-agent task compiler to reusable specialist), Social Deduction Games `2612.36107` (ICT CAS/UCAS; executable social-game generation + mixed GRPO transfer). Cross-listed: GG Agents `2612.43281`, GMAtari `2612.29626`, MAS-World `2612.46738`, Two Birds One Token `2612.46165`.
+- Updated: `wiki/index.md` (Sources + Synthesis entries), `wiki/log.md`.
+- New pages: `wiki/synthesis/2027-01-01/game-rl-daily.md`.
+- Gaps/flags: no fresh StarCraft/Dota/NetHack/Go/poker-RL breakthrough in sampled window; PBT/open-ended thin; industry studio deployment papers not visible; affiliations/metrics are author-reported from arXiv/PDF front matter.
