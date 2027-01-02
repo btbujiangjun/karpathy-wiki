@@ -11730,3 +11730,12 @@
 - Updated: wiki/synthesis/2027-01-01/wq101-alpha-daily.md, wiki/index.md (Synthesis), wiki/log.md
 - New pages: wiki/synthesis/2027-01-01/wq101-alpha-daily.md
 - Contradictions / flags: #53 在 WELL/SCHW/MA/KMI 等低波/窄区间标的上可能受分母效应放大；INTC #1 为负属弱趋势反转博弈；websearch 不可用导致无事件面核验；非投资建议。
+
+## [2027-01-02] synthesis | arxiv-paper-check (AI & CTR, 2027-01-02)
+- Summary: `wiki/synthesis/2027-01-02/arxiv-paper-check.md` — ArXiv daily check for AI + CTR.
+- Method: arXiv Atom API queried at 2027-01-02T02:20:42Z (`websearch` unavailable). Checked cs.AI/cs.LG/cs.IR/cs.CL recent feeds plus CTR/ads keyword queries; fetched selected abs metadata by id_list. No PDF deep read, no independent reproduction.
+- Freshness: freshest visible submissions 2026-12-31 (e.g. `2612.51184` cs.AI, `2612.50827` cs.IR); no 2027-01-01/2027-01-02-dated items visible (indexing lag). CTR keyword freshest relevant ad-creative hits 2026-12-28 (`2612.44931`/`2612.44930`); no fresh dedicated CTR-prediction model in visible window.
+- Featured: Silent Influence `2612.51184` (minimal inter-agent context biases LLM judges/evaluators), Sapience `2612.51130` (transformer + versioned memory store for long-context/continual learning), EchoAlign `2612.50284` (frozen-LM personalized style soft prompts), multimodal agent-memory audit `2612.50504`, LaMR `2612.50101` (latent memory for long-horizon recommendation agents), ChoiceRec `2612.49707` (adaptive multiple-choice intent elicitation), KAD `2612.48404` (industrial generative retrieval), CTR-adjacent ad creative ContextAd `2612.44931`/CoDiA `2612.44930`/AdMuse Image `2612.42008`.
+- Updated: `wiki/index.md` (Synthesis entry added), `wiki/log.md`.
+- New pages: `wiki/synthesis/2027-01-02/arxiv-paper-check.md`.
+- Contradictions / flags: "last 24 hours" not literally satisfiable from visible arXiv postings due to indexing lag; CTR category has fresh CTR-adjacent creative/retrieval work but no fresh dedicated CTR-prediction architecture paper in visible window; affiliations/metrics author-reported from abstracts only.
