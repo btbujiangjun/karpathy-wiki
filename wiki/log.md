@@ -11746,3 +11746,13 @@
 - Updated: `wiki/index.md` (Synthesis entry added), `wiki/log.md`.
 - New pages: `wiki/synthesis/2027-01-02/arxiv-paper-check.md`.
 - Contradictions / flags: "last 24 hours" not literally satisfiable from visible arXiv postings due to indexing lag; CTR category has fresh CTR-adjacent creative/retrieval work but no fresh dedicated CTR-prediction architecture paper in visible window; affiliations/metrics author-reported from abstracts only.
+
+## [2027-01-02] synthesis | conference-digest (2027-01-02)
+- Summary: `wiki/synthesis/2027-01-02/conference-digest.md` — 顶会/近期论文速递（21 篇主条目）。
+- Method: `websearch` unavailable; used arXiv Export API at ~2027-01-02T02:30Z (`cat:cs.AI|cs.LG|cs.CL|cs.IR` recent + venue queries for ICML/ICLR/CVPR/NeurIPS/AAAI/KDD + CTR/ads/rec/seq/game keyword queries). Metadata from arXiv API/abs pages; no PDF full-text audit, no independent reproduction.
+- Freshness/gap: newest visible submissions dated 2026-12-31 (e.g. `2612.51184`); no 2027-01-01/2027-01-02-dated items visible (arXiv indexing lag). Selected venue-labeled papers include ICML 2026/ICLR 2026/CVPR 2026/AAAI 2026/NeurIPS 2025/KDD 2026/KDD 2027-track items.
+- Coverage: AI/LLM/agents (Silent Influence `2612.51184`, Sapience `2612.51130`, trustworthiness subset selection `2612.47773`), recommendation/sequential/IR (ChoiceRec `2612.49707`, CMR `2612.48366`, reward-hacking PO for LLM rec `2612.43339`, B2B-Parts-Rec `2612.36801`), advertising/CTR-adjacent (EchoAlign `2612.50284` with +6.49% relative CTR A/B author-reported; PPOL `2612.49978` applied to ads/video recommendation), games (GG Agents `2612.43281`, Brawl Lab `2612.31968`), generative/3D (LNEM `2612.42683`, dynamic 3DGS compression `2612.27421`).
+- Missing/flags: no fresh dedicated CTR prediction architecture found in visible window; no strict code-execution-prediction paper found; some affiliations not exposed on arXiv abs pages (marked not stated); metrics are author-reported.
+- Updated: wiki/index.md (Synthesis), wiki/log.md
+- New pages: wiki/synthesis/2027-01-02/conference-digest.md
+- Contradictions: none observed; note potential overlap with same-day arxiv-paper-check selections (Silent Influence/Sapience/EchoAlign/ChoiceRec) intentionally cross-referenced by topic.
