@@ -11756,3 +11756,12 @@
 - Updated: wiki/index.md (Synthesis), wiki/log.md
 - New pages: wiki/synthesis/2027-01-02/conference-digest.md
 - Contradictions: none observed; note potential overlap with same-day arxiv-paper-check selections (Silent Influence/Sapience/EchoAlign/ChoiceRec) intentionally cross-referenced by topic.
+
+## [2027-01-02] synthesis | tech-report-digest (2027-01-02, 19家 LLM Tech Report 增量复核)
+- Summary: `wiki/synthesis/2027-01-02/tech-report-digest.md` — LLM 技术报告速览（增量复核 2027-01-01→2027-01-02）。
+- Method: `websearch` 不可用；使用 `curl` 直查 OpenAI/Anthropic/DeepMind/Mistral/DeepSeek/NVIDIA/Zhipu/Kimi/InternLM/StepFun/ByteDance/Meta/xAI/Microsoft 等官方页或 HF API，及 arXiv Export API（`all:"technical report"` / `all:"system card"`, cs.CL/AI/LG, submittedDate desc）。未做 PDF 全文审计/独立复现。
+- Finding: **未确认 19 家目标机构在 2027-01-01→2027-01-02 窗口新增一手旗舰 Tech Report / System Card / Model Card 首发**。arXiv 近期“technical report/system card”可见条目为非目标机构领域报告或索引滞后。
+- Latest verified highlights: OpenAI GPT-6.2 Cyber System Card (2026-12-21) / GPT-6.3 Astra (2026-12-11); Anthropic Claude Opus/Sonnet 5.6 System Card (2026-12-21); DeepMind Gemini Titanium (2026-12-16); DeepSeek V4.1-Flash-1214 (2026-12-14) + V4 tech report (arXiv:2606.19348); Mistral 5 Flash/Nano (2026-12-17); NVIDIA Cascade-3 (2026-12-18) + Dory2.0 (arXiv:2610.12582); Zhipu GLM-5.4 (2026-11-22); Kimi K3.2 Flash (2026-12-22); InternLM Sage-NCP-Preview-9B (arXiv:2609.10715); StepFun Step 5 Preview; ByteDance Seed-OSS-36B (2026-12-14 HF).
+- Updated: `wiki/index.md`（Synthesis 新增 tech-report-digest 2027-01-02 条目）, `wiki/log.md`
+- New pages: `wiki/synthesis/2027-01-02/tech-report-digest.md`
+- Contradictions / flags: 部分机构官网 JS/访问受限（Meta/xAI/Qwen/Baichuan/01.AI）仅给可验证基线；参数/训练数据/上下文未公开处已标注；指标均为厂商自报；arXiv 可能有 1-2 天索引滞后。
