@@ -11783,3 +11783,13 @@
 - Gaps/flags: no 2027-01-01/02 game-specific arXiv submissions visible in sampled queries (indexing lag possible); no websearch/proceedings crawl (CoG/AAAI/NeurIPS workshops, GDC/industry posts not checked); classic StarCraft/Dota/NetHack/Go/poker-RL frontier breakthrough lane thin this window except AlphaBelief poker; NPC-specific lane thin. Metrics are author-reported.
 - Updated: `wiki/index.md` (Sources + Synthesis top entries), `wiki/log.md`.
 - New pages: `wiki/synthesis/2027-01-02/game-rl-daily.md`.
+
+## [2027-01-02] synthesis | wq101-alpha-daily (2027-01-02, WorldQuant 101 Alpha 美股 Top 20)
+- Summary: `wiki/synthesis/2027-01-02/wq101-alpha-daily.md` — 基于 WorldQuant 101 Alpha 思想的美股量化选股（数据基准 2026-12-31 收盘；`websearch` 不可用，未做新闻逐条核验）。
+- Method: yfinance 拉取 178 只大中盘 9 个月日线（3 只缺数据剔除，175 只通过 20 日日均成交额>$200M 过滤）；计算 Alpha#1/#6/#12/#19(proxy)/#30(proxy)/#41(proxy)/#53 proxy 横截面百分位并加权合成 1-10 分；市值用 yfinance fast_info 粗核验（均 >$10B）。
+- Market: S&P 500 7265.61 (-0.90%), NASDAQ 24493.17 (-0.96%), Dow 49520.78 (-0.88%), Russell 2000 2621.44 (-0.90%), VIX 17.69 (+5.17%)；年末回撤、风险偏好降温。
+- Top 20: MU/VST/DHI/KMI/TEL/KLAC/DLR/AMAT/WELL/V/PLD/MMM/QCOM/MA/PSA/ETN/SCHW/AMD/EQIX/ADI。板块：IT 7、REITs 5、Financials 3、Industrials 2、Utilities 1、Energy 1、Consumer Discretionary 1。
+- Signals: 趋势延续（#1）KMI/V/MA/MU 等强；VWAP 折价（#41）MU/SNPS/AMAT/KLAC/AMD/QCOM 明显；反转修复（#53）WELL/SCHW/MA/KMI/V/DHI/VST 强（部分存在分母放大）；量价积累（#12）MU/VST/TEL/AMD/ETN 等配合。
+- Updated: `wiki/index.md`（Sources + Synthesis 新增 2027-01-02 wq101-alpha-daily 条目）, `wiki/log.md`
+- New pages: `wiki/synthesis/2027-01-02/wq101-alpha-daily.md`
+- Contradictions / flags: Alpha 为简化代理、非官方回测；#53 在窄区间标的有分母效应（WELL/MA/SCHW/KMI）；未做行业中性/交易成本/事件核验；非投资建议。
