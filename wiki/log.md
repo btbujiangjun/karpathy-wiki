@@ -11793,3 +11793,13 @@
 - Updated: `wiki/index.md`（Sources + Synthesis 新增 2027-01-02 wq101-alpha-daily 条目）, `wiki/log.md`
 - New pages: `wiki/synthesis/2027-01-02/wq101-alpha-daily.md`
 - Contradictions / flags: Alpha 为简化代理、非官方回测；#53 在窄区间标的有分母效应（WELL/MA/SCHW/KMI）；未做行业中性/交易成本/事件核验；非投资建议。
+
+## [2027-01-02] synthesis | wq101-alpha-daily (2027-01-02, WorldQuant 101 Alpha US equity selection)
+- Summary: `wiki/synthesis/2027-01-02/wq101-alpha-daily.md` — WorldQuant 101 Alpha 因子框架美股 Top 20 选股（研究记录，非投资建议）。
+- Method: `websearch` 不可用（cancelled）；使用 `yfinance` 拉取 107 只美股大中盘代表股日线 OHLCV（2026-08-01~2026-12-31，最近可得收盘日 2026-12-31）。计算/代理 Alpha#1（close 序列相关，动量持续）、#6（open-volume corr）、#53（区间位移反转）、#30（量价修复 proxy）、#12（量价背离）、#41（几何均价-VWAP 偏离）、#19（均值回复 proxy）；横截面 z-score 加权合成 1-10 分。
+- Universe/filter: 市值普遍>$10B；20日日均成交额>2B 过滤后 24 只进入有效排名（成交额口径偏严，导致 Top20 接近过滤后全集）。
+- Market snapshot (Yahoo Finance, 2026-12-31 close): S&P 500 7265.61 (-0.90%), NASDAQ-100 27264.36 (-1.06%), DJIA 49520.78 (-0.88%), Russell 2000 2621.44 (-0.90%).
+- Top 20: V, LLY, CSCO, AMZN, JPM, AAPL, PLTR, WMT, XOM, COST, MSFT, NFLX, PANW, TSLA, CRWD, GOOGL, META, AVGO, AMAT, MU. 风格以趋势持续+回踩修复为主；TSLA/AVGO 偏均值回复修复；PANW/CRWD/PLTR 高波动。
+- Updated: `wiki/index.md`（Synthesis 新增 2027-01-02 wq101-alpha-daily 条目，替换顶部旧条目位置），`wiki/log.md`.
+- New pages: `wiki/synthesis/2027-01-02/wq101-alpha-daily.md`.
+- Contradictions / flags: 无新闻/事件核验（websearch不可用）；因子为简化代理（非完整WQ101 rank/scale/industry neutral）；股票池/流动性过滤偏小；单日截面不代表未来收益。
