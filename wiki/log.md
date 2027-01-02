@@ -11765,3 +11765,13 @@
 - Updated: `wiki/index.md`（Synthesis 新增 tech-report-digest 2027-01-02 条目）, `wiki/log.md`
 - New pages: `wiki/synthesis/2027-01-02/tech-report-digest.md`
 - Contradictions / flags: 部分机构官网 JS/访问受限（Meta/xAI/Qwen/Baichuan/01.AI）仅给可验证基线；参数/训练数据/上下文未公开处已标注；指标均为厂商自报；arXiv 可能有 1-2 天索引滞后。
+
+## [2027-01-02] synthesis | investment-daily (2027-01-02, 全球科技/AI投资热点)
+- Summary: `wiki/synthesis/2027-01-02/investment-daily.md` — 投资日报（美股/港股/A股/中概ADR/新能源/AI主题）。
+- Method: `websearch` 不可用（cancelled）；行情使用 Yahoo Finance chart API（抓取 2027-01-02 02:50 UTC / 10:50 CST），美股/ADR 为 2026-12-31 最近可见收盘快照，港股/A股为 2026-12-31 收盘快照（元旦假期/非交易时段）；新闻线索使用 Google News RSS（US/HK/CN/EV/ADR 查询），仅标题级筛选，未逐条原文核验，存在旧闻混入风险。
+- Market snapshot: S&P 500 7265.61 (-0.90%), NASDAQ 24493.17 (-0.96%), Dow 49520.78 (-0.88%); HSI 22773.48 (+0.22%), 上证 3610.97 (+0.76%), 创业板 2227.20 (+1.45%), 科创50 1238.45 (+1.69%)。
+- Coverage: Mag 7（AAPL/MSFT/NVDA/GOOGL/AMZN/META/TSLA）+ AI链（AVGO/AMD/MU/PLTR/TSM/ORCL/CRM/SNOW/C3.ai）；港股科技（0700/9988/3690/1810/9618/9888/9999/1024/0981/0992/0020/1211/2015/9868/9866/9961）；A股AI/算力/光模块/设备/新能源（688256/688041/603019/688981/002230/601360/688111/300308/300502/300394/002463/300476/002371/688012/688008/603986/002415/300750/300274/601012/002594）；中概ADR（BABA/PDD/JD/BIDU/NTES/BEKE/TCOM/YMM/VIPS/BZ/RLX/TME/BILI/LI/XPEV/NIO/ZK）；新能源跨市场（TSLA/BYD/LI/XPEV/NIO/1810.HK/CATL/Sungrow/LONGi）。
+- Key observations: 美股科技年末回落、AI拥挤交易再平衡；A股AI应用/算力基建相对活跃（科大讯飞 +5.32%、360 +9.96%、中科曙光 +2.76%、中芯A +2.89%）；港股科技分化；EV 美股ADR反弹但港股承压（时段/流动性差异）；ZK行情缺失。
+- Updated: `wiki/index.md`（Sources + Synthesis 新增 2027-01-02 investment-daily 条目）, `wiki/log.md`
+- New pages: `wiki/synthesis/2027-01-02/investment-daily.md`
+- Contradictions / flags: 非实时交易日数据（最近可见收盘）；`websearch` 不可用导致新闻未深核；Google News RSS 含旧闻/噪声；ZK 无有效价格；不构成投资建议。
